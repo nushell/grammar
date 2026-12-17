@@ -488,15 +488,16 @@ Precedence (nu-protocol `ast/operator.rs:256`; higher binds tighter):
 <assignment>      ::= <assign-lhs> <assignment-op> <assign-rhs>
 <assign-lhs>      ::= <assign-pattern>          ; ONE item starting with "[" or "{"
                     | <full-cell-path>          ; re-parsed with parse_expression; must come out a FullCellPath
-<assign-pattern>  ::= <list-pattern> | <record-pattern>   ; a destructuring pattern (7.6)
+<assign-pattern>  ::= ( <list-pattern> | <record-pattern> ) [ "?" ]   ; a destructuring pattern (7.6)
 <assign-rhs>      ::= <block-tokens>            ; the absorbed tail (2), re-lexed and
                                                 ; parsed as a block
 ; The operator is the FIRST assignment-op item. Empty lhs / rhs are errors.
 ; A left side of one item that starts with "[" or "{" is a destructuring pattern
-; (`[$a, $b] = [$b, $a]`, `{$x, $y} = $point`): only "=" may assign to it ("Only `=`
-; can assign to a pattern"), and it follows the rules of a binding pattern (7.6: no
-; literal, each variable once), so `[1] = [2]` and `{a: 1} = {a: 2}` are errors and
-; `[1].0 = 2` and `{a: 1}.a = 2` unclosed patterns, while `[] = []` assigns nothing.
+; (`[$a, $b] = [$b, $a]`, `{$x, $y} = $point`; with a "?" it is optional:
+; `[$x]? = null`): only "=" may assign to it ("Only `=` can assign to a pattern"), and
+; it follows the rules of a binding pattern (7.6: no literal, each variable once), so
+; `[1] = [2]` and `{a: 1} = {a: 2}` are errors and `[1].0 = 2` and `{a: 1}.a = 2`
+; unclosed patterns, while `[] = []` assigns nothing.
 ; Each of its variables must be an existing `mut` variable (VariableNotFound,
 ; AssignmentRequiresMutableVar; `$env` is not one) and the value must fit the pattern:
 ; semantic.
@@ -538,10 +539,13 @@ Precedence (nu-protocol `ast/operator.rs:256`; higher binds tighter):
 ; and then calls parse_external_call, so every argument is an <ext-arg> and
 ; `git log 0b2d1f4..HEAD` is three external strings. Which heads name a declaration
 ; depends on the commands in scope, so telling this rule from <internal-call> needs them.
-; The bare word `else` as such a head is ElseOnNewLine: an `else` that starts a
-; statement, on a new line or after ";", belongs to no `if` (`if c {1}\nelse {2}`).
-; nu reports it and goes on with the external call. `^else` is an external command,
-; and inside "(" ")" a newline is whitespace, so `(if c {1}\nelse {2})` is one `if`.
+; The bare word `else` as such a head is ElseOnNewLine wherever the call is: a
+; statement (an "else" on a new line or after ";" belongs to no "if":
+; `if c {1}\nelse {2}`), a pipeline element, a subexpression, the right side of an
+; assignment or a "let", or an alias target (`ls | else`, `echo (else)`,
+; `alias x = else`). nu reports it and goes on with the external call. `^else` is an
+; external command, and inside "(" ")" a newline is whitespace, so
+; `(if c {1}\nelse {2})` is one `if`.
 ; nu: parse_calls.rs:2081 parse_call (the fall-through after find_longest_decl;
 ;     `else`: 2281), 2192 (an alias whose wrapped call is an ExternalCall)
 <ext-head>        ::= <var-item> | <paren-item>       ; parsed as an expression
@@ -761,7 +765,8 @@ Each rule describes the text of one item.
 <time-sep>        ::= "T" | "t"
 <time>            ::= 2*<digit> ":" 2*<digit> [ ":" 2*<digit> [ ( "." | "," ) 1*9<digit> ] ]
 <offset>          ::= "Z" | "z"
-                    | ( "+" | "-" ) 2*<digit> [ [ ":" ] 2*<digit> [ [ ":" ] 2*<digit> ] ]
+                    | ( "+" | "-" ) 2*<digit> [ ":" 2*<digit> [ ":" 2*<digit> ]
+                                              | 2*<digit> [ 2*<digit> ] ]
 <zone>            ::= "[" [ "!" ] <zone-name> "]" { "[" <annotation> "]" }
 <zone-name>       ::= <an IANA name with a "/", or a name the time zone database has>
                     | ( "+" | "-" ) 2*<digit> [ [ ":" ] 2*<digit> ]
@@ -774,10 +779,11 @@ Each rule describes the text of one item.
 ; and the fraction are optional; a fraction has at most 9 digits (in a list or a
 ; record, whose items "," separates, a "," fraction ends the item); month 1-12, a day
 ; valid for that month and year, hour < 24, minute < 60, second <= 60 (60 reads as
-; 59); an offset is at most a day from UTC (`+24:00`, not `+24:01`) and its minus is
-; ASCII ("−", U+2212, makes a string). A date with a zone is midnight there, a time
-; without an offset the wall-clock time there, and a time with an offset (or "Z")
-; that instant, shown in the zone.
+; 59); an offset is at most a day from UTC (`+24:00`, not `+24:01`), its minus is
+; ASCII ("−", U+2212, makes a string) and its colons are all there or all missing
+; ("+05:30:15", "+053015"; "+05:3015" and "+0530:15" make a string). A date with a
+; zone is midnight there, a time without an offset the wall-clock time there, and a
+; time with an offset (or "Z") that instant, shown in the zone.
 ; Hard errors (InvalidLiteral: the item is garbage, never a string): a word written
 ; like a date that names no day (`2023-02-29`, `2024-13-01`, also before a time or a
 ; zone: `2023-02-29T10:00`, `2024-02-30[UTC]`); a zone name with "/" the database
@@ -1498,8 +1504,9 @@ Vocabulary: `<expression>` is a `<pipeline-element>` (3.1); `<block>` is a
 ; alone: what follows it is an extra argument of `if` (`else {} * 3`, `else {} else
 ; {}` are errors) or a flag; a record then-block is a type error. An error in the
 ; condition or the then-block nu's call reports and goes on past (and so for `while`)
-; "else" must be an item of the `if` statement: one that starts a statement, after a
-; newline or ";", is ElseOnNewLine (4 <unknown-head>).
+; "else" must be an item of the `if` call: one at the head of any other call (a
+; statement after a newline or ";", a pipeline element, a subexpression, an
+; assignment's right side, an alias target) is ElseOnNewLine (4 <unknown-head>).
 ; nu: nu-cmd-lang if_.rs; parse_calls.rs:782 (Keyword + OneOf); ElseOnNewLine:
 ;     parse_calls.rs:2281 (commit 24f1ad746)
 
@@ -1607,7 +1614,7 @@ Vocabulary: `<expression>` is a `<pipeline-element>` (3.1); `<block>` is a
 <param-head>      ::= <positional-param> | <optional-param> | <rest-param>
                     | <long-flag-param> | <short-flag-param> | <short-alias>
                     | <pattern-param>
-<pattern-param>   ::= <list-pattern> | <record-pattern>    ; an item starting "[" or "{"
+<pattern-param>   ::= ( <list-pattern> | <record-pattern> ) [ "?" ]   ; an item starting "[" or "{"
 ; Only a closure's parameter may be a destructuring pattern (`{|acc, {$name, $size}|
 ; ...}`), with the rules of a binding pattern (7.6). It is a positional parameter of
 ; shape any, optional when the pattern is (`{$a}?`); a type or a default after it
@@ -1727,7 +1734,7 @@ parameters (5.13) get the same checks as a `def`'s.
 <var-decl>        ::= <decl-name>
                     | <decl-name> ":" <type-items>
                     | <binding-pattern> [ ":" <type-items> ]
-<binding-pattern> ::= <list-pattern> | <record-pattern>   ; an item starting "[" or "{" (7.6)
+<binding-pattern> ::= ( <list-pattern> | <record-pattern> ) [ "?" ]   ; an item starting "[" or "{" (7.6)
 <type-items>      ::= <shape>
 ; the ":" must be GLUED to the name or the pattern: `let x : int` and `let {$x} :
 ; record<x: int>` are ExtraTokens, and `x:int` (no space) is a variable called "x:int"
@@ -1739,8 +1746,9 @@ parameters (5.13) get the same checks as a `def`'s.
 ; first token is the type, so `for x: int --help in [] {}` and `let x: int --help =
 ; 1` are UnknownType("int --help"). Reserved names are NameIsBuiltinVar.
 ; A <binding-pattern> destructures the value: `let {$name, size: $bytes} = $file`,
-; `mut [$a, $b] = [1 2]`, `for [$k, $v] in $pairs {}`. Its variables are new (mutable
-; for `mut`), and it follows the binding rules of 7.6. A type after it covers the
+; `mut [$a, $b] = [1 2]`, `for [$k, $v] in $pairs {}`. With a "?" it is optional
+; (`let {$a}? = null` binds `$a` to nothing). Its variables are new (mutable for
+; `mut`), and it follows the binding rules of 7.6. A type after it covers the
 ; whole value, and its variables take their types from that type (`let {$x}:
 ; record<x: int> = $r`); without one they take theirs from the value's type. A value
 ; whose type can't fit the pattern (`let [$x] = 5`, `let {$a} = 5`) is a type error
@@ -1962,8 +1970,8 @@ submodule), and `2 | skip 0x[01 23 45 67]` is InvalidLiteral (`skip` takes an
 - The commands in scope (the declarations and the built-in commands): whether a
   head is an external command (4), with what follows from it (`^` required in an
   assignment rhs, external arguments, `cmd [a].0` unclosed), and whether `%name`
-  is a built-in. An `else` at the start of a statement is ElseOnNewLine only when
-  no command `else` is in scope: nu accepts `def else [] {}; else`.
+  is a built-in. An `else` at the head of a call is ElseOnNewLine only when no
+  command `else` is in scope: nu accepts `def else [] {}; else`.
 - The commands a `use`d module brings into scope (module resolution): after
   `use std/log` or `module m { export def f [] {} }; use m`, nu resolves
   `log info` and `m f` as calls (without the `use` they are external commands)
