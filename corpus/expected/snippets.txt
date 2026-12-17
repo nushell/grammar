@@ -1,4 +1,4 @@
-book.json#0	error SourcedFileNotFound: File not found: /nonexistent/home/.oh-my-posh.nu
+book.json#0	ok
 book.json#1	ok
 book.json#2	ok
 book.json#3	ok
@@ -7,7 +7,7 @@ book.json#5	ok
 book.json#6	ok
 book.json#7	ok
 book.json#8	ok
-book.json#9	ok
+book.json#9	error CantAliasExpression: aliasing a binary operation is not supported
 book.json#10	ok
 book.json#11	ok
 book.json#12	ok
@@ -39,7 +39,7 @@ book.json#37	ok
 book.json#38	ok
 book.json#39	ok
 book.json#40	ok
-book.json#41	error VariableNotFound: variable not found. 
+book.json#41	ok
 book.json#42	ok
 book.json#43	ok
 book.json#44	ok
@@ -57,27 +57,27 @@ book.json#55	ok
 book.json#56	ok
 book.json#57	ok
 book.json#58	ok
-book.json#59	ok
-book.json#60	ok
+book.json#59	error VariableNotFound: variable not found. 
+book.json#60	error VariableNotFound: variable not found. 
 book.json#61	ok
 book.json#62	ok
 book.json#63	ok
 book.json#64	ok
-book.json#65	error CaptureOfMutableVar: capture of mutable variable
-book.json#66	error SourcedFileNotFound: File not found: path/to/file.nu
+book.json#65	ok
+book.json#66	ok
 book.json#67	ok
 book.json#68	ok
 book.json#69	ok
-book.json#70	error ModuleNotFound: module greetings.nu not found
-book.json#71	error ModuleNotFound: module greetings.nu not found
+book.json#70	ok
+book.json#71	ok
 book.json#72	ok
 book.json#73	ok
 book.json#74	ok
 book.json#75	ok
 book.json#76	ok
-book.json#77	error LabeledErrorWithHelp: add a caret (^) before the command name if you intended to run and capture its output
-book.json#78	error LabeledErrorWithHelp: add a caret (^) before the command name if you intended to run and capture its output
-book.json#79	error Expected: expected operator
+book.json#77	ok
+book.json#78	ok
+book.json#79	ok
 book.json#80	ok
 book.json#81	ok
 book.json#82	ok
@@ -85,20 +85,20 @@ book.json#83	ok
 book.json#84	ok
 book.json#85	ok
 book.json#86	ok
-book.json#87	error Expected: expected operator
+book.json#87	ok
 book.json#88	ok
 book.json#89	ok
 book.json#90	ok
-book.json#91	ok
+book.json#91	error CaptureOfMutableVar: capture of mutable variable
 book.json#92	ok
-book.json#93	ok
-book.json#94	error LabeledErrorWithHelp: add a caret (^) before the command name if you intended to run and capture its output
+book.json#93	error SourcedFileNotFound: File not found: file.nu
+book.json#94	ok
 book.json#95	ok
 book.json#96	ok
 book.json#97	ok
-book.json#98	ok
+book.json#98	error ModuleNotFound: module greetings.nu not found
 book.json#99	ok
-book.json#100	ok
+book.json#100	error ModuleNotFound: module salutations.nu not found
 book.json#101	ok
 book.json#102	ok
 book.json#103	ok
@@ -111,26 +111,26 @@ book.json#109	ok
 book.json#110	ok
 book.json#111	ok
 book.json#112	ok
-book.json#113	error LabeledErrorWithHelp: add a caret (^) before the command name if you intended to run and capture its output
+book.json#113	ok
 book.json#114	ok
 book.json#115	ok
-book.json#116	error VariableNotFound: variable not found. 
-book.json#117	error SourcedFileNotFound: File not found: myfile.nu
-book.json#118	error SourcedFileNotFound: File not found: myscript.nu
+book.json#116	ok
+book.json#117	ok
+book.json#118	ok
 book.json#119	ok
 book.json#120	ok
 book.json#121	ok
 book.json#122	ok
-book.json#123	error VariableNotFound: variable not found. 
-book.json#124	error VariableNotFound: variable not found. 
-book.json#125	error VariableNotFound: variable not found. 
+book.json#123	ok
+book.json#124	ok
+book.json#125	ok
 book.json#126	ok
 book.json#127	ok
 book.json#128	ok
 book.json#129	ok
 book.json#130	ok
-book.json#131	error BuiltinCommandInPipeline: not allowed in pipeline
-book.json#132	error CaptureOfMutableVar: capture of mutable variable
+book.json#131	ok
+book.json#132	ok
 book.json#133	ok
 book.json#134	ok
 book.json#135	ok
@@ -146,8 +146,8 @@ book.json#144	ok
 book.json#145	ok
 book.json#146	ok
 book.json#147	ok
-book.json#148	error VariableNotFound: variable not found. 
-book.json#149	error VariableNotFound: variable not found. 
+book.json#148	ok
+book.json#149	ok
 book.json#150	ok
 book.json#151	ok
 book.json#152	ok
@@ -156,7 +156,7 @@ book.json#154	ok
 book.json#155	ok
 book.json#156	ok
 book.json#157	ok
-book.json#158	ok
+book.json#158	error ExtraPositional: extra positional argument
 book.json#159	ok
 book.json#160	ok
 book.json#161	ok
@@ -165,28 +165,28 @@ book.json#163	ok
 book.json#164	ok
 book.json#165	ok
 book.json#166	ok
-book.json#167	error UnknownState: Could not get string from string expression
+book.json#167	ok
 book.json#168	ok
-book.json#169	error ExtraPositional: extra positional argument
+book.json#169	ok
 book.json#170	ok
-book.json#171	error DuplicateCommandDef: defined more than once
-book.json#172	error MissingPositional: missing name2
+book.json#171	ok
+book.json#172	ok
 book.json#173	ok
 book.json#174	ok
 book.json#175	ok
 book.json#176	ok
 book.json#177	ok
-book.json#178	ok
-book.json#179	error Expected: expected int
-book.json#180	error Unclosed: unclosed — opens here (need `]`)
-book.json#181	ok
+book.json#178	error VariableNotFound: variable not found. 
+book.json#179	error SourcedFileNotFound: File not found: myfile.nu
+book.json#180	error SourcedFileNotFound: File not found: myscript.nu
+book.json#181	error ModuleNotFound: module greet.nu not found
 book.json#182	ok
 book.json#183	ok
 book.json#184	ok
 book.json#185	ok
 book.json#186	ok
 book.json#187	ok
-book.json#188	error LabeledError: Remove the `: bool` type annotation.
+book.json#188	ok
 book.json#189	ok
 book.json#190	ok
 book.json#191	ok
@@ -195,21 +195,21 @@ book.json#193	ok
 book.json#194	ok
 book.json#195	ok
 book.json#196	ok
-book.json#197	error OutputMismatch: expected record, but command outputs string
-book.json#198	error OutputMismatch: expected string, but command outputs list<any>
+book.json#197	ok
+book.json#198	ok
 book.json#199	ok
-book.json#200	ok
-book.json#201	error OutputMismatch: expected int, but command outputs nothing
-book.json#202	error InputMismatch: command doesn't support string input
+book.json#200	error ElseOnNewLine: `else` cannot start a new statement
+book.json#201	ok
+book.json#202	ok
 book.json#203	ok
 book.json#204	ok
 book.json#205	ok
 book.json#206	ok
 book.json#207	ok
-book.json#208	ok
-book.json#209	ok
+book.json#208	error BuiltinCommandInPipeline: not allowed in pipeline
+book.json#209	error CaptureOfMutableVar: capture of mutable variable
 book.json#210	ok
-book.json#211	error MissingPositional: missing animal
+book.json#211	ok
 book.json#212	ok
 book.json#213	ok
 book.json#214	ok
@@ -217,94 +217,94 @@ book.json#215	ok
 book.json#216	ok
 book.json#217	ok
 book.json#218	ok
-book.json#219	error UnknownCommand: unknown command
+book.json#219	ok
 book.json#220	ok
-book.json#221	error UnknownCommand: unknown command
-book.json#222	error VariableNotFound: variable not found. 
+book.json#221	ok
+book.json#222	ok
 book.json#223	ok
 book.json#224	ok
-book.json#225	error VariableNotFound: variable not found. 
-book.json#226	error VariableNotFound: variable not found. 
+book.json#225	ok
+book.json#226	ok
 book.json#227	ok
 book.json#228	ok
 book.json#229	ok
 book.json#230	ok
-book.json#231	ok
-book.json#232	ok
+book.json#231	error VariableNotFound: variable not found. 
+book.json#232	error VariableNotFound: variable not found. 
 book.json#233	ok
 book.json#234	ok
 book.json#235	ok
 book.json#236	ok
-book.json#237	error VariableNotFound: variable not found. 
-book.json#238	error VariableNotFound: variable not found. 
-book.json#239	error VariableNotFound: variable not found. 
-book.json#240	error VariableNotFound: variable not found. 
+book.json#237	ok
+book.json#238	ok
+book.json#239	ok
+book.json#240	ok
 book.json#241	ok
 book.json#242	ok
 book.json#243	ok
-book.json#244	error VariableNotFound: variable not found. 
-book.json#245	error VariableNotFound: variable not found. 
-book.json#246	error VariableNotFound: variable not found. 
-book.json#247	error VariableNotFound: variable not found. 
-book.json#248	error VariableNotFound: variable not found. 
+book.json#244	ok
+book.json#245	ok
+book.json#246	ok
+book.json#247	ok
+book.json#248	ok
 book.json#249	ok
-book.json#250	error VariableNotFound: variable not found. 
+book.json#250	ok
 book.json#251	ok
 book.json#252	ok
-book.json#253	error VariableNotFound: variable not found. 
-book.json#254	error VariableNotFound: variable not found. 
-book.json#255	error VariableNotFound: variable not found. 
-book.json#256	error VariableNotFound: variable not found. 
-book.json#257	error VariableNotFound: variable not found. 
-book.json#258	error VariableNotFound: variable not found. 
-book.json#259	error VariableNotFound: variable not found. 
-book.json#260	error VariableNotFound: variable not found. 
-book.json#261	error VariableNotFound: variable not found. 
-book.json#262	error VariableNotFound: variable not found. 
-book.json#263	error VariableNotFound: variable not found. 
-book.json#264	error VariableNotFound: variable not found. 
-book.json#265	error VariableNotFound: variable not found. 
-book.json#266	error VariableNotFound: variable not found. 
-book.json#267	error VariableNotFound: variable not found. 
-book.json#268	error VariableNotFound: variable not found. 
-book.json#269	error VariableNotFound: variable not found. 
-book.json#270	error VariableNotFound: variable not found. 
-book.json#271	error VariableNotFound: variable not found. 
-book.json#272	error VariableNotFound: variable not found. 
-book.json#273	error VariableNotFound: variable not found. 
-book.json#274	error VariableNotFound: variable not found. 
-book.json#275	ok
-book.json#276	error VariableNotFound: variable not found. 
-book.json#277	ok
-book.json#278	error VariableNotFound: variable not found. 
-book.json#279	ok
-book.json#280	error VariableNotFound: variable not found. 
-book.json#281	error VariableNotFound: variable not found. 
+book.json#253	ok
+book.json#254	ok
+book.json#255	ok
+book.json#256	ok
+book.json#257	ok
+book.json#258	ok
+book.json#259	ok
+book.json#260	ok
+book.json#261	ok
+book.json#262	ok
+book.json#263	ok
+book.json#264	ok
+book.json#265	ok
+book.json#266	ok
+book.json#267	ok
+book.json#268	ok
+book.json#269	ok
+book.json#270	ok
+book.json#271	ok
+book.json#272	ok
+book.json#273	ok
+book.json#274	ok
+book.json#275	error CommandDefNotValid: command name can't be a number, a filesize, a duration, a datetime, a binary literal or a range, contain #, ^, or %, or have whitespace other than single spaces between words
+book.json#276	error NameIsKeyword: 'if' is a parser keyword
+book.json#277	error UnknownState: Could not get string from string expression
+book.json#278	ok
+book.json#279	error ExtraPositional: extra positional argument
+book.json#280	ok
+book.json#281	ok
 book.json#282	ok
-book.json#283	ok
-book.json#284	ok
-book.json#285	ok
+book.json#283	error LabeledErrorWithHelp: unknown built-in command
+book.json#284	error DuplicateCommandDef: defined more than once
+book.json#285	error DuplicateCommandDef: defined more than once
 book.json#286	ok
 book.json#287	ok
 book.json#288	ok
 book.json#289	ok
 book.json#290	ok
-book.json#291	ok
+book.json#291	error MissingPositional: missing name2
 book.json#292	ok
 book.json#293	ok
-book.json#294	ok
+book.json#294	error RequiredAfterOptional: required parameter name after optional parameter
 book.json#295	ok
 book.json#296	ok
 book.json#297	ok
-book.json#298	ok
-book.json#299	ok
+book.json#298	error Expected: expected int
+book.json#299	error NonConstantDefaultValue: expected a constant value
 book.json#300	ok
 book.json#301	ok
 book.json#302	ok
 book.json#303	ok
 book.json#304	ok
 book.json#305	ok
-book.json#306	ok
+book.json#306	error TypeMismatch: expected record<x: float, y: float>, found record<x: int, y: int>
 book.json#307	ok
 book.json#308	ok
 book.json#309	ok
@@ -312,38 +312,38 @@ book.json#310	ok
 book.json#311	ok
 book.json#312	ok
 book.json#313	ok
-book.json#314	ok
-book.json#315	ok
+book.json#314	error LabeledError: Remove the `: bool` type annotation.
+book.json#315	error MissingFlagParam: flag missing int argument
 book.json#316	ok
-book.json#317	ok
+book.json#317	error DuplicateParameter: `all_caps` uses a name that is already taken
 book.json#318	ok
 book.json#319	ok
 book.json#320	ok
-book.json#321	error Unclosed: unclosed — opens here (need `)`)
+book.json#321	ok
 book.json#322	ok
-book.json#323	error OperatorUnsupportedType: does not support 'table<name: string, active: bool>'
+book.json#323	ok
 book.json#324	ok
 book.json#325	ok
-book.json#326	ok
+book.json#326	error PositionalAfterRest: parameter vip after the rest parameter
 book.json#327	ok
 book.json#328	ok
 book.json#329	ok
 book.json#330	ok
 book.json#331	ok
-book.json#332	error SourcedFileNotFound: File not found: foo.nu
+book.json#332	ok
 book.json#333	ok
-book.json#334	error SourcedFileNotFound: File not found: foo.nu
-book.json#335	error LabeledError: Encountered error during parse-time evaluation
-book.json#336	error SourcedFileNotFound: File not found: ~/nushell-files/common.nu
-book.json#337	error LabeledError: Encountered error during parse-time evaluation
-book.json#338	ok
-book.json#339	error ModuleNotFound: module my-mods/my-utils.nu not found
-book.json#340	ok
+book.json#334	ok
+book.json#335	ok
+book.json#336	ok
+book.json#337	ok
+book.json#338	error OutputMismatch: expected int, but command outputs nothing
+book.json#339	error InputMismatch: command doesn't support string input
+book.json#340	error LabeledErrorWithHelp: every command already has `--help`
 book.json#341	ok
-book.json#342	error Expected: expected operator
-book.json#343	ok
-book.json#344	error Unclosed: unclosed — opens here (need `}`)
-book.json#345	ok
+book.json#342	ok
+book.json#343	error AttributeRequiresDefinition: must be followed by a definition
+book.json#344	ok
+book.json#345	error AttributeRequiresDefinition: must be followed by a definition
 book.json#346	ok
 book.json#347	ok
 book.json#348	ok
@@ -356,11 +356,11 @@ book.json#354	ok
 book.json#355	ok
 book.json#356	ok
 book.json#357	ok
-book.json#358	error LabeledErrorWithHelp: expected `:`, found `EVENT`
+book.json#358	ok
 book.json#359	ok
 book.json#360	ok
 book.json#361	ok
-book.json#362	error LabeledErrorWithHelp: expected `:`, found `EDIT`
+book.json#362	ok
 book.json#363	ok
 book.json#364	ok
 book.json#365	ok
@@ -374,9 +374,9 @@ book.json#372	ok
 book.json#373	ok
 book.json#374	ok
 book.json#375	ok
-book.json#376	error InvalidLiteral: colon in bare word specifying record value
-book.json#377	ok
-book.json#378	error LabeledErrorWithHelp: expected `:`, found `gs`
+book.json#376	ok
+book.json#377	error UnknownCommand: unknown command
+book.json#378	ok
 book.json#379	ok
 book.json#380	ok
 book.json#381	ok
@@ -398,208 +398,208 @@ book.json#396	ok
 book.json#397	ok
 book.json#398	ok
 book.json#399	ok
-book.json#400	error ModuleNotFound: module inc.nu not found
-book.json#401	error ModuleNotFound: module increment.nu not found
+book.json#400	ok
+book.json#401	ok
 book.json#402	ok
-book.json#403	error ModuleNotFound: module ./increment.nu not found
-book.json#404	error Unclosed: unclosed — opens here (need `'`)
+book.json#403	ok
+book.json#404	ok
 book.json#405	ok
 book.json#406	ok
 book.json#407	ok
 book.json#408	ok
-book.json#409	error ModuleNotFound: module range-into-list.nu not found
-book.json#410	error ModuleNotFound: module ./increment.nu not found
-book.json#411	error ModuleNotFound: module my-utils not found
-book.json#412	error ModuleNotFound: module ./increment.nu not found
-book.json#413	error ModuleNotFound: module my-utils not found
-book.json#414	error ModuleNotFound: module ./increment.nu not found
-book.json#415	error ModuleNotFound: module my-utils not found
-book.json#416	error ModuleNotFound: module ./increment.nu not found
-book.json#417	error ModuleNotFound: module my-utils not found
+book.json#409	ok
+book.json#410	ok
+book.json#411	ok
+book.json#412	ok
+book.json#413	ok
+book.json#414	ok
+book.json#415	ok
+book.json#416	ok
+book.json#417	ok
 book.json#418	ok
-book.json#419	error ModuleNotFound: module my-utils not found
-book.json#420	error ModuleNotFound: module go.nu not found
-book.json#421	error ModuleNotFound: module my-utils not found
-book.json#422	error ModuleNotFound: module my-utils not found
-book.json#423	ok
-book.json#424	error ModuleNotFound: module is-alphanumeric.nu not found
+book.json#419	ok
+book.json#420	ok
+book.json#421	ok
+book.json#422	error VariableNotFound: variable not found. 
+book.json#423	error VariableNotFound: variable not found. 
+book.json#424	ok
 book.json#425	ok
-book.json#426	error ModuleNotFound: module my-utils/go.nu not found
-book.json#427	error ModuleNotFound: module ./go.nu not found
-book.json#428	error ModuleNotFound: module my-utils not found
-book.json#429	error ModuleNotFound: module ./go.nu not found
-book.json#430	error ModuleNotFound: module my-utils not found
-book.json#431	error ModuleNotFound: module <path/to/module> not found
+book.json#426	ok
+book.json#427	ok
+book.json#428	ok
+book.json#429	ok
+book.json#430	ok
+book.json#431	ok
 book.json#432	ok
-book.json#433	error ModuleNotFound: module ~/nushell/modules/nupm not found
-book.json#434	error ModuleNotFound: module nupm not found
-book.json#435	error ModuleNotFound: module ~/nushell/modules/std-rfc/bulk-rename.nu not found
+book.json#433	ok
+book.json#434	error VariableNotFound: variable not found. 
+book.json#435	error VariableNotFound: variable not found. 
 book.json#436	ok
 book.json#437	ok
 book.json#438	ok
 book.json#439	ok
 book.json#440	error VariableNotFound: variable not found. 
-book.json#441	ok
-book.json#442	ok
-book.json#443	ok
+book.json#441	error VariableNotFound: variable not found. 
+book.json#442	error VariableNotFound: variable not found. 
+book.json#443	error VariableNotFound: variable not found. 
 book.json#444	ok
-book.json#445	ok
+book.json#445	error VariableNotFound: variable not found. 
 book.json#446	ok
 book.json#447	ok
-book.json#448	ok
-book.json#449	ok
-book.json#450	ok
+book.json#448	error VariableNotFound: variable not found. 
+book.json#449	error VariableNotFound: variable not found. 
+book.json#450	error VariableNotFound: variable not found. 
 book.json#451	ok
 book.json#452	ok
 book.json#453	ok
-book.json#454	ok
-book.json#455	ok
-book.json#456	ok
-book.json#457	ok
-book.json#458	ok
-book.json#459	ok
+book.json#454	error VariableNotFound: variable not found. 
+book.json#455	error VariableNotFound: variable not found. 
+book.json#456	error VariableNotFound: variable not found. 
+book.json#457	error VariableNotFound: variable not found. 
+book.json#458	error VariableNotFound: variable not found. 
+book.json#459	error VariableNotFound: variable not found. 
 book.json#460	ok
-book.json#461	ok
+book.json#461	error VariableNotFound: variable not found. 
 book.json#462	ok
 book.json#463	ok
 book.json#464	ok
-book.json#465	error VariableNotFound: variable not found. 
-book.json#466	error VariableNotFound: variable not found. 
+book.json#465	ok
+book.json#466	ok
 book.json#467	error VariableNotFound: variable not found. 
 book.json#468	error VariableNotFound: variable not found. 
 book.json#469	error VariableNotFound: variable not found. 
 book.json#470	error VariableNotFound: variable not found. 
 book.json#471	error VariableNotFound: variable not found. 
-book.json#472	ok
-book.json#473	ok
+book.json#472	error VariableNotFound: variable not found. 
+book.json#473	error VariableNotFound: variable not found. 
 book.json#474	error VariableNotFound: variable not found. 
-book.json#475	ok
-book.json#476	ok
-book.json#477	error OperatorUnsupportedType: does not support 'string'
-book.json#478	ok
-book.json#479	ok
-book.json#480	ok
-book.json#481	ok
-book.json#482	ok
+book.json#475	error VariableNotFound: variable not found. 
+book.json#476	error VariableNotFound: variable not found. 
+book.json#477	error VariableNotFound: variable not found. 
+book.json#478	error VariableNotFound: variable not found. 
+book.json#479	error VariableNotFound: variable not found. 
+book.json#480	error VariableNotFound: variable not found. 
+book.json#481	error VariableNotFound: variable not found. 
+book.json#482	error VariableNotFound: variable not found. 
 book.json#483	error VariableNotFound: variable not found. 
-book.json#484	ok
-book.json#485	ok
+book.json#484	error VariableNotFound: variable not found. 
+book.json#485	error VariableNotFound: variable not found. 
 book.json#486	error VariableNotFound: variable not found. 
-book.json#487	ok
-book.json#488	ok
-book.json#489	ok
-book.json#490	ok
-book.json#491	ok
-book.json#492	ok
-book.json#493	ok
-book.json#494	error ModuleNotFound: module spam not found
-book.json#495	error Unclosed: unclosed — opens here (need `'`)
-book.json#496	error Expected: expected operator
-book.json#497	error Expected: expected operator
-book.json#498	error Unclosed: unclosed — opens here (need `'`)
-book.json#499	error Expected: expected operator
-book.json#500	error Expected: expected operator
-book.json#501	error Expected: expected operator
-book.json#502	error Expected: expected operator
-book.json#503	error Expected: expected operator
-book.json#504	error Expected: expected operator
-book.json#505	error Unclosed: unclosed — opens here (need `'`)
-book.json#506	error Expected: expected operator
-book.json#507	ok
+book.json#487	error VariableNotFound: variable not found. 
+book.json#488	error VariableNotFound: variable not found. 
+book.json#489	error VariableNotFound: variable not found. 
+book.json#490	error VariableNotFound: variable not found. 
+book.json#491	error VariableNotFound: variable not found. 
+book.json#492	error VariableNotFound: variable not found. 
+book.json#493	error VariableNotFound: variable not found. 
+book.json#494	error VariableNotFound: variable not found. 
+book.json#495	error VariableNotFound: variable not found. 
+book.json#496	error VariableNotFound: variable not found. 
+book.json#497	error VariableNotFound: variable not found. 
+book.json#498	ok
+book.json#499	error VariableNotFound: variable not found. 
+book.json#500	error VariableNotFound: variable not found. 
+book.json#501	error VariableNotFound: variable not found. 
+book.json#502	ok
+book.json#503	ok
+book.json#504	error VariableNotFound: variable not found. 
+book.json#505	ok
+book.json#506	error VariableNotFound: variable not found. 
+book.json#507	error VariableNotFound: variable not found. 
 book.json#508	ok
 book.json#509	ok
 book.json#510	ok
-book.json#511	ok
-book.json#512	ok
-book.json#513	ok
-book.json#514	ok
-book.json#515	ok
-book.json#516	ok
-book.json#517	ok
-book.json#518	ok
-book.json#519	ok
-book.json#520	ok
-book.json#521	ok
+book.json#511	error VariableNotFound: variable not found. 
+book.json#512	error VariableNotFound: variable not found. 
+book.json#513	error VariableNotFound: variable not found. 
+book.json#514	error VariableNotFound: variable not found. 
+book.json#515	error VariableNotFound: variable not found. 
+book.json#516	error VariableNotFound: variable not found. 
+book.json#517	error VariableNotFound: variable not found. 
+book.json#518	error VariableNotFound: variable not found. 
+book.json#519	error VariableNotFound: variable not found. 
+book.json#520	error VariableNotFound: variable not found. 
+book.json#521	error VariableNotFound: variable not found. 
 book.json#522	ok
-book.json#523	ok
-book.json#524	ok
-book.json#525	ok
+book.json#523	error VariableNotFound: variable not found. 
+book.json#524	error VariableNotFound: variable not found. 
+book.json#525	error VariableNotFound: variable not found. 
 book.json#526	ok
-book.json#527	ok
-book.json#528	ok
-book.json#529	ok
-book.json#530	error ExpectedWithStringMsg: expected one of a list of accepted shapes: [Int, Filesize]
-book.json#531	ok
-book.json#532	ok
-book.json#533	ok
-book.json#534	error MissingPositional: missing duration
+book.json#527	error VariableNotFound: variable not found. 
+book.json#528	error VariableNotFound: variable not found. 
+book.json#529	error VariableNotFound: variable not found. 
+book.json#530	error VariableNotFound: variable not found. 
+book.json#531	error VariableNotFound: variable not found. 
+book.json#532	error VariableNotFound: variable not found. 
+book.json#533	error VariableNotFound: variable not found. 
+book.json#534	ok
 book.json#535	ok
 book.json#536	ok
-book.json#537	ok
-book.json#538	ok
-book.json#539	ok
-book.json#540	ok
-book.json#541	ok
-book.json#542	ok
-book.json#543	ok
-book.json#544	error VariableNotFound: variable not found. Did you mean '$NU_LIB_DIRS'?
-book.json#545	ok
-book.json#546	ok
-book.json#547	error LabeledErrorWithHelp: can't load plugin without registry file
-book.json#548	ok
+book.json#537	error VariableNotFound: variable not found. 
+book.json#538	error VariableNotFound: variable not found. 
+book.json#539	error VariableNotFound: variable not found. 
+book.json#540	error VariableNotFound: variable not found. 
+book.json#541	error VariableNotFound: variable not found. 
+book.json#542	error VariableNotFound: variable not found. 
+book.json#543	error VariableNotFound: variable not found. 
+book.json#544	error VariableNotFound: variable not found. 
+book.json#545	error VariableNotFound: variable not found. 
+book.json#546	error VariableNotFound: variable not found. 
+book.json#547	error VariableNotFound: variable not found. 
+book.json#548	error VariableNotFound: variable not found. 
 book.json#549	ok
 book.json#550	ok
 book.json#551	ok
 book.json#552	ok
 book.json#553	ok
-book.json#554	error LabeledErrorWithHelp: can't load plugin without registry file
+book.json#554	ok
 book.json#555	ok
-book.json#556	error ExtraPositional: extra positional argument
+book.json#556	error VariableNotFound: variable not found. 
 book.json#557	ok
-book.json#558	error ExtraPositional: extra positional argument
+book.json#558	error VariableNotFound: variable not found. 
 book.json#559	ok
 book.json#560	ok
 book.json#561	ok
-book.json#562	ok
-book.json#563	ok
+book.json#562	error VariableNotFound: variable not found. 
+book.json#563	error VariableNotFound: variable not found. 
 book.json#564	ok
 book.json#565	ok
 book.json#566	ok
-book.json#567	ok
-book.json#568	ok
+book.json#567	error VariableNotFound: variable not found. 
+book.json#568	error VariableNotFound: variable not found. 
 book.json#569	ok
-book.json#570	ok
+book.json#570	error VariableNotFound: variable not found. 
 book.json#571	ok
-book.json#572	ok
+book.json#572	error VariableNotFound: variable not found. 
 book.json#573	ok
-book.json#574	ok
+book.json#574	error VariableNotFound: variable not found. 
 book.json#575	ok
 book.json#576	ok
 book.json#577	ok
-book.json#578	error SourcedFileNotFound: File not found: myscript.nu
+book.json#578	ok
 book.json#579	ok
 book.json#580	ok
 book.json#581	ok
 book.json#582	ok
-book.json#583	ok
-book.json#584	error DuplicateCommandDef: defined more than once
-book.json#585	ok
-book.json#586	ok
+book.json#583	error VariableNotFound: variable not found. 
+book.json#584	error VariableNotFound: variable not found. Did you mean '$cols'?
+book.json#585	error VariableNotFound: variable not found. 
+book.json#586	error VariableNotFound: variable not found. 
 book.json#587	ok
 book.json#588	ok
-book.json#589	ok
+book.json#589	error VariableNotFound: variable not found. 
 book.json#590	ok
 book.json#591	ok
-book.json#592	ok
+book.json#592	error VariableNotFound: variable not found. 
 book.json#593	ok
 book.json#594	ok
 book.json#595	ok
-book.json#596	ok
-book.json#597	ok
+book.json#596	error VariableNotFound: variable not found. 
+book.json#597	error VariableNotFound: variable not found. 
 book.json#598	ok
 book.json#599	ok
 book.json#600	ok
-book.json#601	ok
+book.json#601	error VariableNotFound: variable not found. 
 book.json#602	ok
 book.json#603	ok
 book.json#604	ok
@@ -608,7 +608,7 @@ book.json#606	ok
 book.json#607	ok
 book.json#608	ok
 book.json#609	ok
-book.json#610	ok
+book.json#610	error VariableNotFound: variable not found. 
 book.json#611	ok
 book.json#612	ok
 book.json#613	ok
@@ -618,23 +618,23 @@ book.json#616	ok
 book.json#617	ok
 book.json#618	ok
 book.json#619	ok
-book.json#620	ok
+book.json#620	error VariableNotFound: variable not found. 
 book.json#621	ok
 book.json#622	ok
-book.json#623	ok
-book.json#624	ok
+book.json#623	error VariableNotFound: variable not found. 
+book.json#624	error VariableNotFound: variable not found. 
 book.json#625	ok
-book.json#626	ok
-book.json#627	ok
+book.json#626	error VariableNotFound: variable not found. 
+book.json#627	error VariableNotFound: variable not found. 
 book.json#628	ok
-book.json#629	ok
-book.json#630	ok
+book.json#629	error VariableNotFound: variable not found. 
+book.json#630	error VariableNotFound: variable not found. 
 book.json#631	ok
-book.json#632	ok
-book.json#633	ok
-book.json#634	ok
+book.json#632	error VariableNotFound: variable not found. 
+book.json#633	error VariableNotFound: variable not found. 
+book.json#634	error VariableNotFound: variable not found. 
 book.json#635	ok
-book.json#636	ok
+book.json#636	error VariableNotFound: variable not found. 
 book.json#637	ok
 book.json#638	ok
 book.json#639	ok
@@ -642,17 +642,17 @@ book.json#640	ok
 book.json#641	ok
 book.json#642	ok
 book.json#643	ok
-book.json#644	error VariableNotFound: variable not found. 
-book.json#645	error VariableNotFound: variable not found. 
-book.json#646	error VariableNotFound: variable not found. 
-book.json#647	error VariableNotFound: variable not found. 
+book.json#644	ok
+book.json#645	ok
+book.json#646	ok
+book.json#647	ok
 book.json#648	ok
 book.json#649	ok
 book.json#650	ok
 book.json#651	ok
 book.json#652	ok
 book.json#653	ok
-book.json#654	error Expected: expected valid variable name
+book.json#654	ok
 book.json#655	ok
 book.json#656	ok
 book.json#657	ok
@@ -662,9 +662,9 @@ book.json#660	ok
 book.json#661	ok
 book.json#662	ok
 book.json#663	ok
-book.json#664	error Expected: expected colon (:) before type signature
-book.json#665	error ModuleNotFound: module math.nu not found
-book.json#666	error SourcedFileNotFound: File not found: fib.nu
+book.json#664	ok
+book.json#665	ok
+book.json#666	ok
 book.json#667	ok
 book.json#668	ok
 book.json#669	ok
@@ -678,11 +678,11 @@ book.json#676	ok
 book.json#677	ok
 book.json#678	ok
 book.json#679	ok
-book.json#680	error SourcedFileNotFound: File not found: output.nu
-book.json#681	error LabeledError: Encountered error during parse-time evaluation
-book.json#682	error SourcedFileNotFound: File not found: ~/nushell-files/common.nu
-book.json#683	error SourcedFileNotFound: File not found: foo.nu
-book.json#684	error SourcedFileNotFound: File not found: spam/foo.nu
+book.json#680	ok
+book.json#681	ok
+book.json#682	ok
+book.json#683	ok
+book.json#684	ok
 book.json#685	ok
 book.json#686	ok
 book.json#687	ok
@@ -699,15 +699,15 @@ book.json#697	ok
 book.json#698	ok
 book.json#699	ok
 book.json#700	ok
-book.json#701	ok
+book.json#701	error UnknownFlag: unknown flag
 book.json#702	ok
 book.json#703	ok
 book.json#704	ok
-book.json#705	error AssignmentRequiresMutableVar: needs to be a mutable variable
+book.json#705	ok
 book.json#706	ok
 book.json#707	ok
-book.json#708	error CaptureOfMutableVar: capture of mutable variable
-book.json#709	error SourcedFileNotFound: File not found: path/to/script.nu
+book.json#708	ok
+book.json#709	ok
 book.json#710	ok
 book.json#711	ok
 book.json#712	ok
@@ -739,29 +739,29 @@ book.json#737	ok
 book.json#738	ok
 book.json#739	ok
 book.json#740	ok
-book.json#741	ok
+book.json#741	error SourcedFileNotFound: File not found: foo.nu
 book.json#742	ok
-book.json#743	ok
+book.json#743	error SourcedFileNotFound: File not found: foo.nu
 book.json#744	ok
-book.json#745	ok
-book.json#746	ok
-book.json#747	ok
-book.json#748	ok
+book.json#745	error SourcedFileNotFound: File not found: foo.nu
+book.json#746	error ParseTimeEval: Encountered error during parse-time evaluation
+book.json#747	error SourcedFileNotFound: File not found: ~/nushell-files/common.nu
+book.json#748	error ParseTimeEval: Encountered error during parse-time evaluation
 book.json#749	ok
 book.json#750	ok
-book.json#751	ok
+book.json#751	error ModuleNotFound: module my-mods/my-utils.nu not found
 book.json#752	ok
 book.json#753	ok
 book.json#754	ok
 book.json#755	ok
 book.json#756	ok
-book.json#757	ok
-book.json#758	error ExtraTokensAfterClosingDelimiter: invalid characters
+book.json#757	error UnknownFlag: unknown flag
+book.json#758	ok
 book.json#759	ok
 book.json#760	ok
 book.json#761	ok
 book.json#762	ok
-book.json#763	ok
+book.json#763	error UnknownFlag: unknown flag
 book.json#764	ok
 book.json#765	ok
 book.json#766	ok
@@ -786,11 +786,11 @@ book.json#784	ok
 book.json#785	ok
 book.json#786	ok
 book.json#787	ok
-book.json#788	error VariableNotFound: variable not found. 
+book.json#788	ok
 book.json#789	ok
 book.json#790	ok
-book.json#791	error VariableNotFound: variable not found. 
-book.json#792	error VariableNotFound: variable not found. 
+book.json#791	ok
+book.json#792	ok
 book.json#793	ok
 book.json#794	ok
 book.json#795	ok
@@ -815,9 +815,9 @@ book.json#813	ok
 book.json#814	ok
 book.json#815	ok
 book.json#816	ok
-book.json#817	error VariableNotFound: variable not found. 
-book.json#818	error VariableNotFound: variable not found. 
-book.json#819	error VariableNotFound: variable not found. 
+book.json#817	ok
+book.json#818	ok
+book.json#819	ok
 book.json#820	ok
 book.json#821	ok
 book.json#822	ok
@@ -841,20 +841,20 @@ book.json#839	ok
 book.json#840	ok
 book.json#841	ok
 book.json#842	ok
-book.json#843	error LabeledErrorWithHelp: expected a variable name after `$`
-book.json#844	error LabeledErrorWithHelp: expected a variable name after `$`
+book.json#843	ok
+book.json#844	ok
 book.json#845	ok
-book.json#846	error AssignmentRequiresVar: needs to be a variable
+book.json#846	ok
 book.json#847	ok
-book.json#848	error LabeledErrorWithHelp: expected a variable name after `$`
+book.json#848	ok
 book.json#849	ok
 book.json#850	ok
 book.json#851	ok
 book.json#852	ok
 book.json#853	ok
 book.json#854	ok
-book.json#855	error VariableNotFound: variable not found. 
-book.json#856	error VariableNotFound: variable not found. 
+book.json#855	ok
+book.json#856	ok
 book.json#857	ok
 book.json#858	ok
 book.json#859	ok
@@ -868,9 +868,9 @@ book.json#866	ok
 book.json#867	ok
 book.json#868	ok
 book.json#869	ok
-book.json#870	error VariableNotFound: variable not found. 
+book.json#870	ok
 book.json#871	ok
-book.json#872	error VariableNotFound: variable not found. 
+book.json#872	ok
 book.json#873	ok
 book.json#874	ok
 book.json#875	ok
@@ -891,8 +891,8 @@ book.json#889	ok
 book.json#890	ok
 book.json#891	ok
 book.json#892	ok
-book.json#893	error Expected: expected block, closure or record
-book.json#894	error OperatorIncompatibleTypes: does not operate between 'record<keycode: string, modifiers: list<string>>' and 'record<type: string, key_type: string, code: string, modifiers: list<string>>'
+book.json#893	ok
+book.json#894	ok
 book.json#895	ok
 book.json#896	ok
 book.json#897	ok
@@ -904,89 +904,89 @@ book.json#902	ok
 book.json#903	ok
 book.json#904	ok
 book.json#905	ok
-book.json#906	ok
+book.json#906	error ModuleNotFound: module inc.nu not found
 book.json#907	ok
 book.json#908	ok
-book.json#909	ok
+book.json#909	error ModuleNotFound: module increment.nu not found
 book.json#910	ok
-book.json#911	ok
-book.json#912	ok
+book.json#911	error ModuleNotFound: module ./increment.nu not found
+book.json#912	error ModuleNotFound: module <module> not found
 book.json#913	ok
-book.json#914	ok
+book.json#914	error ModuleNotFound: module increment not found
 book.json#915	ok
 book.json#916	ok
 book.json#917	ok
 book.json#918	ok
-book.json#919	ok
-book.json#920	ok
+book.json#919	error ModuleNotFound: module range-into-list.nu not found
+book.json#920	error ModuleNotFound: module ./increment.nu not found
 book.json#921	ok
-book.json#922	error ModuleNotFound: module toolbox.nu not found
+book.json#922	error ModuleNotFound: module my-utils not found
 book.json#923	ok
-book.json#924	ok
-book.json#925	ok
-book.json#926	ok
-book.json#927	error ModuleNotFound: module ./env.nu not found
+book.json#924	error ModuleNotFound: module ./increment.nu not found
+book.json#925	error ModuleNotFound: module my-utils not found
+book.json#926	error ModuleNotFound: module my-utils not found
+book.json#927	error ModuleNotFound: module ./helpers.nu not found
 book.json#928	ok
-book.json#929	error ActiveOverlayNotFound: not an active overlay
-book.json#930	ok
-book.json#931	ok
+book.json#929	error ModuleNotFound: module shouty not found
+book.json#930	error ModuleNotFound: module ./increment.nu not found
+book.json#931	error ModuleNotFound: module my-utils not found
 book.json#932	ok
-book.json#933	ok
-book.json#934	ok
+book.json#933	error ModuleNotFound: module ./increment.nu not found
+book.json#934	error ModuleNotFound: module my-utils not found
 book.json#935	ok
-book.json#936	ok
-book.json#937	ok
-book.json#938	ok
-book.json#939	ok
-book.json#940	ok
-book.json#941	ok
+book.json#936	error ExpectedKeyword: expected def, const, extern, alias, type, use, module, export or export-env keyword
+book.json#937	error ModuleNotFound: module my-utils not found
+book.json#938	error ModuleNotFound: module go.nu not found
+book.json#939	error ModuleNotFound: module my-utils not found
+book.json#940	error ModuleNotFound: module my-utils not found
+book.json#941	error NamedAsModule: can't export from module spam
 book.json#942	ok
-book.json#943	ok
+book.json#943	error KeywordShadowModuleMain: `match` is a parser keyword
 book.json#944	ok
-book.json#945	ok
+book.json#945	error ModuleNotFound: module is-alphanumeric.nu not found
 book.json#946	ok
-book.json#947	ok
-book.json#948	ok
-book.json#949	ok
-book.json#950	ok
-book.json#951	ok
-book.json#952	ok
+book.json#947	error ModuleNotFound: module my-utils/go.nu not found
+book.json#948	error ModuleNotFound: module ./go.nu not found
+book.json#949	error ModuleNotFound: module my-utils not found
+book.json#950	error ModuleNotFound: module ./go.nu not found
+book.json#951	error ModuleNotFound: module my-utils not found
+book.json#952	error ModuleNotFound: module <path/to/module> not found
 book.json#953	ok
-book.json#954	ok
+book.json#954	error ModuleNotFound: module ~/nushell/modules/nupm not found
 book.json#955	ok
-book.json#956	ok
-book.json#957	ok
-book.json#958	error ExtraPositional: extra positional argument
-book.json#959	ok
-book.json#960	error VariableNotFound: variable not found. 
-book.json#961	error VariableNotFound: variable not found. 
-book.json#962	error VariableNotFound: variable not found. 
-book.json#963	error VariableNotFound: variable not found. 
-book.json#964	error VariableNotFound: variable not found. 
-book.json#965	error VariableNotFound: variable not found. 
-book.json#966	error VariableNotFound: variable not found. 
+book.json#956	error ModuleNotFound: module nupm not found
+book.json#957	error ModuleNotFound: module ~/nushell/modules/my-utils/bulk-rename.nu not found
+book.json#958	ok
+book.json#959	error ModuleNotFound: module my-utils/bulk-rename.nu not found
+book.json#960	ok
+book.json#961	ok
+book.json#962	error ModuleNotFound: module ./spam.nu not found
+book.json#963	ok
+book.json#964	ok
+book.json#965	ok
+book.json#966	ok
 book.json#967	ok
 book.json#968	ok
 book.json#969	ok
 book.json#970	ok
 book.json#971	ok
 book.json#972	ok
-book.json#973	ok
-book.json#974	ok
+book.json#973	error ModuleNotFound: module greetings.nu not found
+book.json#974	error ModuleNotFound: module greetings.nu not found
 book.json#975	ok
 book.json#976	ok
 book.json#977	ok
-book.json#978	ok
+book.json#978	error UnknownType: unknown type
 book.json#979	ok
 book.json#980	ok
 book.json#981	ok
-book.json#982	ok
+book.json#982	error ModuleNotFound: module greet not found
 book.json#983	ok
 book.json#984	ok
 book.json#985	ok
 book.json#986	ok
-book.json#987	error VariableNotFound: variable not found. 
-book.json#988	error VariableNotFound: variable not found. 
+book.json#987	ok
+book.json#988	ok
 book.json#989	ok
 book.json#990	ok
 book.json#991	ok
@@ -1001,38 +1001,38 @@ book.json#999	ok
 book.json#1000	ok
 book.json#1001	ok
 book.json#1002	ok
-book.json#1003	error MultipleRedirections: first redirection
+book.json#1003	ok
 book.json#1004	ok
 book.json#1005	ok
 book.json#1006	ok
 book.json#1007	ok
 book.json#1008	ok
 book.json#1009	ok
-book.json#1010	error Expected: expected directory
+book.json#1010	ok
 book.json#1011	ok
-book.json#1012	error Expected: expected colon (:) before type signature
-book.json#1013	error Expected: expected colon (:) before type signature
+book.json#1012	ok
+book.json#1013	ok
 book.json#1014	ok
-book.json#1015	error VariableNotFound: variable not found. 
-book.json#1016	error AssignmentRequiresVar: needs to be a variable
-book.json#1017	ok
+book.json#1015	ok
+book.json#1016	ok
+book.json#1017	error VariableNotFound: variable not found. 
 book.json#1018	error VariableNotFound: variable not found. 
-book.json#1019	ok
+book.json#1019	error VariableNotFound: variable not found. 
 book.json#1020	error VariableNotFound: variable not found. 
-book.json#1021	ok
-book.json#1022	ok
-book.json#1023	error CaptureOfMutableVar: capture of mutable variable
-book.json#1024	ok
+book.json#1021	error VariableNotFound: variable not found. 
+book.json#1022	error VariableNotFound: variable not found. 
+book.json#1023	error VariableNotFound: variable not found. 
+book.json#1024	error VariableNotFound: variable not found. 
 book.json#1025	ok
 book.json#1026	ok
 book.json#1027	ok
-book.json#1028	ok
+book.json#1028	error InvalidLiteral: colon in bare word specifying record value
 book.json#1029	ok
-book.json#1030	ok
+book.json#1030	error VariableNotFound: variable not found. 
 book.json#1031	ok
 book.json#1032	ok
 book.json#1033	ok
-book.json#1034	error Expected: expected operator
+book.json#1034	ok
 book.json#1035	ok
 book.json#1036	ok
 book.json#1037	ok
@@ -1043,40 +1043,1800 @@ book.json#1041	ok
 book.json#1042	ok
 book.json#1043	ok
 book.json#1044	ok
-book.json#1045	ok
-book.json#1046	ok
+book.json#1045	error OperatorUnsupportedType: does not support 'string'
+book.json#1046	error OperatorUnsupportedType: does not support 'int'
 book.json#1047	ok
 book.json#1048	ok
-book.json#1049	error AssignmentRequiresVar: needs to be a variable
-book.json#1050	error Unclosed: unclosed — opens here (need `]`)
+book.json#1049	ok
+book.json#1050	ok
 book.json#1051	ok
 book.json#1052	ok
 book.json#1053	ok
 book.json#1054	ok
 book.json#1055	ok
-book.json#1056	ok
+book.json#1056	error VariableNotFound: variable not found. 
 book.json#1057	ok
 book.json#1058	ok
 book.json#1059	ok
-book.json#1060	ok
+book.json#1060	error VariableNotFound: variable not found. 
 book.json#1061	ok
-book.json#1062	ok
+book.json#1062	error VariableNotFound: variable not found. 
 book.json#1063	ok
 book.json#1064	ok
 book.json#1065	ok
 book.json#1066	ok
-book.json#1067	error Unclosed: unclosed — opens here (need `]`)
+book.json#1067	ok
 book.json#1068	ok
 book.json#1069	ok
-book.json#1070	error CaptureOfMutableVar: capture of mutable variable
+book.json#1070	error UnexpectedSpreadArg: unexpected spread argument
 book.json#1071	ok
 book.json#1072	ok
 book.json#1073	ok
-book.json#1074	error Unclosed: unclosed — opens here (need `]`)
-book.json#1075	ok
-book.json#1076	ok
-book.json#1077	error DuplicateCommandDef: defined more than once
-book.json#1078	ok
+book.json#1074	error ModuleNotFound: module ./spam-file.nu not found
+book.json#1075	error ModuleNotFound: module spam not found
+book.json#1076	error ActiveOverlayNotFound: not an active overlay
+book.json#1077	ok
+book.json#1078	error ModuleNotFound: module spam not found
+book.json#1079	error ActiveOverlayNotFound: not an active overlay
+book.json#1080	error ModuleNotFound: module spam not found
+book.json#1081	ok
+book.json#1082	error ModuleNotFound: module spam not found
+book.json#1083	error ModuleNotFound: module spam not found
+book.json#1084	ok
+book.json#1085	ok
+book.json#1086	ok
+book.json#1087	error ActiveOverlayNotFound: not an active overlay
+book.json#1088	ok
+book.json#1089	error ModuleNotFound: module spam not found
+book.json#1090	ok
+book.json#1091	ok
+book.json#1092	error ModuleNotFound: module spam not found
+book.json#1093	ok
+book.json#1094	ok
+book.json#1095	ok
+book.json#1096	ok
+book.json#1097	ok
+book.json#1098	ok
+book.json#1099	ok
+book.json#1100	ok
+book.json#1101	ok
+book.json#1102	ok
+book.json#1103	ok
+book.json#1104	ok
+book.json#1105	ok
+book.json#1106	ok
+book.json#1107	ok
+book.json#1108	ok
+book.json#1109	ok
+book.json#1110	ok
+book.json#1111	ok
+book.json#1112	ok
+book.json#1113	ok
+book.json#1114	ok
+book.json#1115	ok
+book.json#1116	ok
+book.json#1117	ok
+book.json#1118	ok
+book.json#1119	ok
+book.json#1120	ok
+book.json#1121	ok
+book.json#1122	ok
+book.json#1123	ok
+book.json#1124	ok
+book.json#1125	ok
+book.json#1126	ok
+book.json#1127	ok
+book.json#1128	ok
+book.json#1129	ok
+book.json#1130	ok
+book.json#1131	ok
+book.json#1132	ok
+book.json#1133	ok
+book.json#1134	ok
+book.json#1135	ok
+book.json#1136	error MissingPositional: missing duration
+book.json#1137	ok
+book.json#1138	ok
+book.json#1139	ok
+book.json#1140	ok
+book.json#1141	ok
+book.json#1142	ok
+book.json#1143	ok
+book.json#1144	ok
+book.json#1145	ok
+book.json#1146	ok
+book.json#1147	error VariableNotFound: variable not found. Did you mean '$NU_LIB_DIRS'?
+book.json#1148	error VariableNotFound: variable not found. Did you mean '$NU_LIB_DIRS'?
+book.json#1149	ok
+book.json#1150	ok
+book.json#1151	error LabeledErrorWithHelp: can't load plugin without registry file
+book.json#1152	ok
+book.json#1153	ok
+book.json#1154	ok
+book.json#1155	ok
+book.json#1156	ok
+book.json#1157	ok
+book.json#1158	ok
+book.json#1159	ok
+book.json#1160	error LabeledErrorWithHelp: can't load plugin without registry file
+book.json#1161	ok
+book.json#1162	ok
+book.json#1163	ok
+book.json#1164	ok
+book.json#1165	ok
+book.json#1166	ok
+book.json#1167	ok
+book.json#1168	ok
+book.json#1169	ok
+book.json#1170	ok
+book.json#1171	ok
+book.json#1172	error ExtraPositional: extra positional argument
+book.json#1173	ok
+book.json#1174	ok
+book.json#1175	ok
+book.json#1176	ok
+book.json#1177	ok
+book.json#1178	ok
+book.json#1179	ok
+book.json#1180	ok
+book.json#1181	ok
+book.json#1182	error ExtraPositional: extra positional argument
+book.json#1183	error ExtraPositional: extra positional argument
+book.json#1184	error VariableNotFound: variable not found. 
+book.json#1185	error ExtraPositional: extra positional argument
+book.json#1186	error ExtraPositional: extra positional argument
+book.json#1187	error ExtraPositional: extra positional argument
+book.json#1188	error ExtraPositional: extra positional argument
+book.json#1189	error ExtraPositional: extra positional argument
+book.json#1190	error ExtraPositional: extra positional argument
+book.json#1191	ok
+book.json#1192	ok
+book.json#1193	error ExtraPositional: extra positional argument
+book.json#1194	error ExtraPositional: extra positional argument
+book.json#1195	error VariableNotFound: variable not found. 
+book.json#1196	error ExtraPositional: extra positional argument
+book.json#1197	error VariableNotFound: variable not found. 
+book.json#1198	error ExtraPositional: extra positional argument
+book.json#1199	error ExtraPositional: extra positional argument
+book.json#1200	error ExtraPositional: extra positional argument
+book.json#1201	error VariableNotFound: variable not found. 
+book.json#1202	error ExtraPositional: extra positional argument
+book.json#1203	error LabeledErrorWithHelp: can't load plugin without registry file
+book.json#1204	error LabeledErrorWithHelp: can't load plugin without registry file
+book.json#1205	ok
+book.json#1206	error LabeledErrorWithHelp: can't load plugin without registry file
+book.json#1207	ok
+book.json#1208	ok
+book.json#1209	ok
+book.json#1210	ok
+book.json#1211	ok
+book.json#1212	ok
+book.json#1213	ok
+book.json#1214	ok
+book.json#1215	ok
+book.json#1216	ok
+book.json#1217	ok
+book.json#1218	ok
+book.json#1219	ok
+book.json#1220	ok
+book.json#1221	ok
+book.json#1222	ok
+book.json#1223	ok
+book.json#1224	error VariableNotFound: variable not found. 
+book.json#1225	ok
+book.json#1226	ok
+book.json#1227	ok
+book.json#1228	ok
+book.json#1229	ok
+book.json#1230	ok
+book.json#1231	ok
+book.json#1232	ok
+book.json#1233	ok
+book.json#1234	error LabeledErrorWithHelp: unknown built-in command
+book.json#1235	ok
+book.json#1236	ok
+book.json#1237	ok
+book.json#1238	ok
+book.json#1239	ok
+book.json#1240	ok
+book.json#1241	ok
+book.json#1242	ok
+book.json#1243	ok
+book.json#1244	ok
+book.json#1245	error SourcedFileNotFound: File not found: myscript.nu
+book.json#1246	error ParseTimeEval: Encountered error during parse-time evaluation
+book.json#1247	ok
+book.json#1248	error SourcedFileNotFound: File not found: setup.nu
+book.json#1249	ok
+book.json#1250	ok
+book.json#1251	ok
+book.json#1252	ok
+book.json#1253	ok
+book.json#1254	ok
+book.json#1255	ok
+book.json#1256	ok
+book.json#1257	ok
+book.json#1258	ok
+book.json#1259	ok
+book.json#1260	ok
+book.json#1261	ok
+book.json#1262	ok
+book.json#1263	ok
+book.json#1264	ok
+book.json#1265	ok
+book.json#1266	ok
+book.json#1267	ok
+book.json#1268	ok
+book.json#1269	ok
+book.json#1270	ok
+book.json#1271	ok
+book.json#1272	ok
+book.json#1273	ok
+book.json#1274	error SourcedFileNotFound: File not found: shout.nu
+book.json#1275	ok
+book.json#1276	error SourcedFileNotFound: File not found: prefix.nu
+book.json#1277	error SourcedFileNotFound: File not found: prefix.nu
+book.json#1278	error SourcedFileNotFound: File not found: prefix.nu
+book.json#1279	error SourcedFileNotFound: File not found: greet.nu
+book.json#1280	error SourcedFileNotFound: File not found: ./test.nu
+book.json#1281	ok
+book.json#1282	ok
+book.json#1283	ok
+book.json#1284	ok
+book.json#1285	ok
+book.json#1286	error IncompleteMathExpression: incomplete math expression
+book.json#1287	ok
+book.json#1288	ok
+book.json#1289	ok
+book.json#1290	ok
+book.json#1291	ok
+book.json#1292	ok
+book.json#1293	ok
+book.json#1294	ok
+book.json#1295	ok
+book.json#1296	ok
+book.json#1297	ok
+book.json#1298	ok
+book.json#1299	ok
+book.json#1300	ok
+book.json#1301	ok
+book.json#1302	ok
+book.json#1303	ok
+book.json#1304	ok
+book.json#1305	ok
+book.json#1306	ok
+book.json#1307	ok
+book.json#1308	ok
+book.json#1309	ok
+book.json#1310	ok
+book.json#1311	error ParseTimeEval: Encountered error during parse-time evaluation
+book.json#1312	error ParseTimeEval: Encountered error during parse-time evaluation
+book.json#1313	ok
+book.json#1314	ok
+book.json#1315	ok
+book.json#1316	ok
+book.json#1317	ok
+book.json#1318	ok
+book.json#1319	ok
+book.json#1320	ok
+book.json#1321	ok
+book.json#1322	ok
+book.json#1323	ok
+book.json#1324	ok
+book.json#1325	ok
+book.json#1326	ok
+book.json#1327	ok
+book.json#1328	ok
+book.json#1329	ok
+book.json#1330	ok
+book.json#1331	ok
+book.json#1332	ok
+book.json#1333	ok
+book.json#1334	ok
+book.json#1335	ok
+book.json#1336	ok
+book.json#1337	ok
+book.json#1338	error ModuleNotFound: module go.nu not found
+book.json#1339	ok
+book.json#1340	ok
+book.json#1341	ok
+book.json#1342	ok
+book.json#1343	ok
+book.json#1344	ok
+book.json#1345	ok
+book.json#1346	ok
+book.json#1347	ok
+book.json#1348	ok
+book.json#1349	ok
+book.json#1350	ok
+book.json#1351	ok
+book.json#1352	ok
+book.json#1353	ok
+book.json#1354	ok
+book.json#1355	ok
+book.json#1356	ok
+book.json#1357	error ExtraPositional: extra positional argument
+book.json#1358	error ExtraPositional: extra positional argument
+book.json#1359	error ExtraPositional: extra positional argument
+book.json#1360	ok
+book.json#1361	ok
+book.json#1362	error ExtraPositional: extra positional argument
+book.json#1363	error ExtraPositional: extra positional argument
+book.json#1364	error ExtraPositional: extra positional argument
+book.json#1365	ok
+book.json#1366	ok
+book.json#1367	ok
+book.json#1368	ok
+book.json#1369	ok
+book.json#1370	ok
+book.json#1371	ok
+book.json#1372	error ExtraPositional: extra positional argument
+book.json#1373	ok
+book.json#1374	ok
+book.json#1375	ok
+book.json#1376	ok
+book.json#1377	ok
+book.json#1378	ok
+book.json#1379	ok
+book.json#1380	error UnknownFlag: unknown flag
+book.json#1381	error ExtraPositional: extra positional argument
+book.json#1382	ok
+book.json#1383	ok
+book.json#1384	ok
+book.json#1385	ok
+book.json#1386	ok
+book.json#1387	ok
+book.json#1388	ok
+book.json#1389	ok
+book.json#1390	ok
+book.json#1391	ok
+book.json#1392	ok
+book.json#1393	ok
+book.json#1394	ok
+book.json#1395	ok
+book.json#1396	ok
+book.json#1397	ok
+book.json#1398	ok
+book.json#1399	ok
+book.json#1400	ok
+book.json#1401	ok
+book.json#1402	ok
+book.json#1403	ok
+book.json#1404	ok
+book.json#1405	ok
+book.json#1406	error ExtraPositional: extra positional argument
+book.json#1407	error ExtraPositional: extra positional argument
+book.json#1408	ok
+book.json#1409	error ExtraPositional: extra positional argument
+book.json#1410	ok
+book.json#1411	ok
+book.json#1412	ok
+book.json#1413	ok
+book.json#1414	ok
+book.json#1415	ok
+book.json#1416	error ExtraPositional: extra positional argument
+book.json#1417	error ExtraPositional: extra positional argument
+book.json#1418	error ExtraPositional: extra positional argument
+book.json#1419	error ExtraPositional: extra positional argument
+book.json#1420	error ExtraPositional: extra positional argument
+book.json#1421	ok
+book.json#1422	ok
+book.json#1423	ok
+book.json#1424	ok
+book.json#1425	ok
+book.json#1426	ok
+book.json#1427	ok
+book.json#1428	ok
+book.json#1429	ok
+book.json#1430	ok
+book.json#1431	ok
+book.json#1432	ok
+book.json#1433	ok
+book.json#1434	ok
+book.json#1435	ok
+book.json#1436	ok
+book.json#1437	ok
+book.json#1438	ok
+book.json#1439	ok
+book.json#1440	error ExtraPositional: extra positional argument
+book.json#1441	error ExtraPositional: extra positional argument
+book.json#1442	error ExtraPositional: extra positional argument
+book.json#1443	ok
+book.json#1444	ok
+book.json#1445	ok
+book.json#1446	error ExtraPositional: extra positional argument
+book.json#1447	error ExtraPositional: extra positional argument
+book.json#1448	ok
+book.json#1449	error ExtraPositional: extra positional argument
+book.json#1450	error ExtraPositional: extra positional argument
+book.json#1451	error ExtraPositional: extra positional argument
+book.json#1452	error ExtraPositional: extra positional argument
+book.json#1453	error ExtraPositional: extra positional argument
+book.json#1454	error ExtraPositional: extra positional argument
+book.json#1455	error ExtraPositional: extra positional argument
+book.json#1456	ok
+book.json#1457	ok
+book.json#1458	error VariableNotFound: variable not found. 
+book.json#1459	error VariableNotFound: variable not found. 
+book.json#1460	error VariableNotFound: variable not found. 
+book.json#1461	error VariableNotFound: variable not found. 
+book.json#1462	ok
+book.json#1463	error VariableNotFound: variable not found. 
+book.json#1464	ok
+book.json#1465	error ExtraPositional: extra positional argument
+book.json#1466	error VariableNotFound: variable not found. 
+book.json#1467	ok
+book.json#1468	ok
+book.json#1469	ok
+book.json#1470	ok
+book.json#1471	ok
+book.json#1472	ok
+book.json#1473	ok
+book.json#1474	ok
+book.json#1475	ok
+book.json#1476	ok
+book.json#1477	ok
+book.json#1478	ok
+book.json#1479	ok
+book.json#1480	ok
+book.json#1481	ok
+book.json#1482	ok
+book.json#1483	ok
+book.json#1484	ok
+book.json#1485	ok
+book.json#1486	ok
+book.json#1487	ok
+book.json#1488	ok
+book.json#1489	ok
+book.json#1490	ok
+book.json#1491	ok
+book.json#1492	ok
+book.json#1493	ok
+book.json#1494	ok
+book.json#1495	ok
+book.json#1496	ok
+book.json#1497	ok
+book.json#1498	ok
+book.json#1499	ok
+book.json#1500	ok
+book.json#1501	ok
+book.json#1502	ok
+book.json#1503	ok
+book.json#1504	ok
+book.json#1505	ok
+book.json#1506	ok
+book.json#1507	error Expected: expected `|`.  Redirecting stdout to a pipe is the same as normal piping.
+book.json#1508	ok
+book.json#1509	error UnexpectedRedirection: redirecting nothing
+book.json#1510	error RedirectingBuiltinCommand: not allowed here
+book.json#1511	ok
+book.json#1512	ok
+book.json#1513	ok
+book.json#1514	ok
+book.json#1515	ok
+book.json#1516	ok
+book.json#1517	ok
+book.json#1518	ok
+book.json#1519	ok
+book.json#1520	ok
+book.json#1521	ok
+book.json#1522	ok
+book.json#1523	ok
+book.json#1524	ok
+book.json#1525	ok
+book.json#1526	ok
+book.json#1527	ok
+book.json#1528	ok
+book.json#1529	ok
+book.json#1530	ok
+book.json#1531	ok
+book.json#1532	ok
+book.json#1533	ok
+book.json#1534	ok
+book.json#1535	ok
+book.json#1536	ok
+book.json#1537	ok
+book.json#1538	ok
+book.json#1539	ok
+book.json#1540	ok
+book.json#1541	ok
+book.json#1542	ok
+book.json#1543	ok
+book.json#1544	ok
+book.json#1545	ok
+book.json#1546	ok
+book.json#1547	ok
+book.json#1548	ok
+book.json#1549	ok
+book.json#1550	ok
+book.json#1551	ok
+book.json#1552	ok
+book.json#1553	error ModuleNotFound: module math.nu not found
+book.json#1554	error SourcedFileNotFound: File not found: fib.nu
+book.json#1555	error ModuleNotFound: module ../math.nu not found
+book.json#1556	error ModuleNotFound: module testing.nu not found
+book.json#1557	ok
+book.json#1558	ok
+book.json#1559	ok
+book.json#1560	ok
+book.json#1561	ok
+book.json#1562	ok
+book.json#1563	error ShellAndAnd: instead of '&&', use ';' or 'and'
+book.json#1564	ok
+book.json#1565	ok
+book.json#1566	ok
+book.json#1567	ok
+book.json#1568	ok
+book.json#1569	ok
+book.json#1570	ok
+book.json#1571	ok
+book.json#1572	ok
+book.json#1573	ok
+book.json#1574	error SourcedFileNotFound: File not found: output.nu
+book.json#1575	error ParseTimeEval: Encountered error during parse-time evaluation
+book.json#1576	error SourcedFileNotFound: File not found: ~/nushell-files/common.nu
+book.json#1577	error SourcedFileNotFound: File not found: foo.nu
+book.json#1578	error SourcedFileNotFound: File not found: spam/foo.nu
+book.json#1579	ok
+book.json#1580	ok
+book.json#1581	ok
+book.json#1582	ok
+book.json#1583	ok
+book.json#1584	ok
+book.json#1585	ok
+book.json#1586	ok
+book.json#1587	ok
+book.json#1588	ok
+book.json#1589	ok
+book.json#1590	ok
+book.json#1591	ok
+book.json#1592	ok
+book.json#1593	ok
+book.json#1594	ok
+book.json#1595	ok
+book.json#1596	ok
+book.json#1597	ok
+book.json#1598	ok
+book.json#1599	ok
+book.json#1600	ok
+book.json#1601	ok
+book.json#1602	ok
+book.json#1603	ok
+book.json#1604	ok
+book.json#1605	ok
+book.json#1606	ok
+book.json#1607	ok
+book.json#1608	ok
+book.json#1609	ok
+book.json#1610	ok
+book.json#1611	ok
+book.json#1612	ok
+book.json#1613	ok
+book.json#1614	ok
+book.json#1615	ok
+book.json#1616	ok
+book.json#1617	ok
+book.json#1618	ok
+book.json#1619	ok
+book.json#1620	ok
+book.json#1621	ok
+book.json#1622	ok
+book.json#1623	ok
+book.json#1624	ok
+book.json#1625	ok
+book.json#1626	ok
+book.json#1627	ok
+book.json#1628	ok
+book.json#1629	ok
+book.json#1630	ok
+book.json#1631	ok
+book.json#1632	ok
+book.json#1633	ok
+book.json#1634	ok
+book.json#1635	ok
+book.json#1636	ok
+book.json#1637	ok
+book.json#1638	ok
+book.json#1639	ok
+book.json#1640	ok
+book.json#1641	ok
+book.json#1642	ok
+book.json#1643	ok
+book.json#1644	ok
+book.json#1645	ok
+book.json#1646	ok
+book.json#1647	ok
+book.json#1648	ok
+book.json#1649	ok
+book.json#1650	ok
+book.json#1651	ok
+book.json#1652	ok
+book.json#1653	ok
+book.json#1654	ok
+book.json#1655	ok
+book.json#1656	ok
+book.json#1657	ok
+book.json#1658	ok
+book.json#1659	ok
+book.json#1660	ok
+book.json#1661	ok
+book.json#1662	ok
+book.json#1663	ok
+book.json#1664	ok
+book.json#1665	ok
+book.json#1666	ok
+book.json#1667	ok
+book.json#1668	ok
+book.json#1669	ok
+book.json#1670	ok
+book.json#1671	ok
+book.json#1672	ok
+book.json#1673	ok
+book.json#1674	ok
+book.json#1675	ok
+book.json#1676	error AssignmentRequiresMutableVar: needs to be a mutable variable
+book.json#1677	ok
+book.json#1678	ok
+book.json#1679	ok
+book.json#1680	ok
+book.json#1681	ok
+book.json#1682	ok
+book.json#1683	error CaptureOfMutableVar: capture of mutable variable
+book.json#1684	error SourcedFileNotFound: File not found: hello.nu
+book.json#1685	ok
+book.json#1686	ok
+book.json#1687	ok
+book.json#1688	ok
+book.json#1689	ok
+book.json#1690	ok
+book.json#1691	ok
+book.json#1692	ok
+book.json#1693	ok
+book.json#1694	ok
+book.json#1695	ok
+book.json#1696	ok
+book.json#1697	ok
+book.json#1698	ok
+book.json#1699	ok
+book.json#1700	ok
+book.json#1701	ok
+book.json#1702	ok
+book.json#1703	ok
+book.json#1704	ok
+book.json#1705	ok
+book.json#1706	ok
+book.json#1707	ok
+book.json#1708	ok
+book.json#1709	ok
+book.json#1710	ok
+book.json#1711	ok
+book.json#1712	ok
+book.json#1713	ok
+book.json#1714	ok
+book.json#1715	ok
+book.json#1716	ok
+book.json#1717	ok
+book.json#1718	ok
+book.json#1719	ok
+book.json#1720	ok
+book.json#1721	ok
+book.json#1722	ok
+book.json#1723	ok
+book.json#1724	ok
+book.json#1725	ok
+book.json#1726	ok
+book.json#1727	ok
+book.json#1728	ok
+book.json#1729	ok
+book.json#1730	ok
+book.json#1731	ok
+book.json#1732	ok
+book.json#1733	ok
+book.json#1734	ok
+book.json#1735	ok
+book.json#1736	ok
+book.json#1737	ok
+book.json#1738	ok
+book.json#1739	ok
+book.json#1740	ok
+book.json#1741	ok
+book.json#1742	ok
+book.json#1743	ok
+book.json#1744	ok
+book.json#1745	ok
+book.json#1746	ok
+book.json#1747	ok
+book.json#1748	ok
+book.json#1749	ok
+book.json#1750	ok
+book.json#1751	ok
+book.json#1752	ok
+book.json#1753	ok
+book.json#1754	ok
+book.json#1755	ok
+book.json#1756	ok
+book.json#1757	ok
+book.json#1758	ok
+book.json#1759	ok
+book.json#1760	ok
+book.json#1761	ok
+book.json#1762	ok
+book.json#1763	ok
+book.json#1764	ok
+book.json#1765	ok
+book.json#1766	ok
+book.json#1767	ok
+book.json#1768	ok
+book.json#1769	ok
+book.json#1770	ok
+book.json#1771	ok
+book.json#1772	ok
+book.json#1773	ok
+book.json#1774	ok
+book.json#1775	ok
+book.json#1776	ok
+book.json#1777	ok
+book.json#1778	ok
+book.json#1779	ok
+book.json#1780	ok
+book.json#1781	ok
+book.json#1782	ok
+book.json#1783	ok
+book.json#1784	ok
+book.json#1785	ok
+book.json#1786	ok
+book.json#1787	ok
+book.json#1788	ok
+book.json#1789	ok
+book.json#1790	ok
+book.json#1791	ok
+book.json#1792	ok
+book.json#1793	ok
+book.json#1794	ok
+book.json#1795	ok
+book.json#1796	ok
+book.json#1797	ok
+book.json#1798	ok
+book.json#1799	ok
+book.json#1800	ok
+book.json#1801	ok
+book.json#1802	ok
+book.json#1803	ok
+book.json#1804	ok
+book.json#1805	ok
+book.json#1806	ok
+book.json#1807	ok
+book.json#1808	ok
+book.json#1809	ok
+book.json#1810	ok
+book.json#1811	ok
+book.json#1812	ok
+book.json#1813	ok
+book.json#1814	ok
+book.json#1815	ok
+book.json#1816	ok
+book.json#1817	ok
+book.json#1818	ok
+book.json#1819	ok
+book.json#1820	ok
+book.json#1821	ok
+book.json#1822	ok
+book.json#1823	ok
+book.json#1824	ok
+book.json#1825	ok
+book.json#1826	ok
+book.json#1827	ok
+book.json#1828	error ExtraTokensAfterClosingDelimiter: invalid characters
+book.json#1829	ok
+book.json#1830	ok
+book.json#1831	ok
+book.json#1832	ok
+book.json#1833	ok
+book.json#1834	ok
+book.json#1835	ok
+book.json#1836	ok
+book.json#1837	ok
+book.json#1838	ok
+book.json#1839	ok
+book.json#1840	ok
+book.json#1841	ok
+book.json#1842	ok
+book.json#1843	ok
+book.json#1844	ok
+book.json#1845	ok
+book.json#1846	ok
+book.json#1847	ok
+book.json#1848	ok
+book.json#1849	ok
+book.json#1850	ok
+book.json#1851	ok
+book.json#1852	error Unclosed: unclosed — opens here (need `)`)
+book.json#1853	ok
+book.json#1854	ok
+book.json#1855	ok
+book.json#1856	ok
+book.json#1857	ok
+book.json#1858	ok
+book.json#1859	ok
+book.json#1860	ok
+book.json#1861	ok
+book.json#1862	ok
+book.json#1863	ok
+book.json#1864	ok
+book.json#1865	ok
+book.json#1866	ok
+book.json#1867	ok
+book.json#1868	ok
+book.json#1869	ok
+book.json#1870	ok
+book.json#1871	ok
+book.json#1872	ok
+book.json#1873	ok
+book.json#1874	ok
+book.json#1875	ok
+book.json#1876	ok
+book.json#1877	ok
+book.json#1878	ok
+book.json#1879	ok
+book.json#1880	ok
+book.json#1881	ok
+book.json#1882	ok
+book.json#1883	ok
+book.json#1884	ok
+book.json#1885	ok
+book.json#1886	ok
+book.json#1887	ok
+book.json#1888	ok
+book.json#1889	ok
+book.json#1890	ok
+book.json#1891	ok
+book.json#1892	ok
+book.json#1893	ok
+book.json#1894	ok
+book.json#1895	ok
+book.json#1896	ok
+book.json#1897	ok
+book.json#1898	ok
+book.json#1899	ok
+book.json#1900	ok
+book.json#1901	ok
+book.json#1902	ok
+book.json#1903	ok
+book.json#1904	ok
+book.json#1905	ok
+book.json#1906	ok
+book.json#1907	ok
+book.json#1908	ok
+book.json#1909	ok
+book.json#1910	ok
+book.json#1911	ok
+book.json#1912	ok
+book.json#1913	ok
+book.json#1914	ok
+book.json#1915	ok
+book.json#1916	ok
+book.json#1917	ok
+book.json#1918	ok
+book.json#1919	ok
+book.json#1920	ok
+book.json#1921	ok
+book.json#1922	ok
+book.json#1923	ok
+book.json#1924	ok
+book.json#1925	ok
+book.json#1926	error VariableNotFound: variable not found. 
+book.json#1927	ok
+book.json#1928	ok
+book.json#1929	error VariableNotFound: variable not found. 
+book.json#1930	error VariableNotFound: variable not found. 
+book.json#1931	error VariableNotFound: variable not found. 
+book.json#1932	ok
+book.json#1933	error VariableNotFound: variable not found. 
+book.json#1934	ok
+book.json#1935	ok
+book.json#1936	ok
+book.json#1937	ok
+book.json#1938	ok
+book.json#1939	ok
+book.json#1940	ok
+book.json#1941	ok
+book.json#1942	ok
+book.json#1943	ok
+book.json#1944	ok
+book.json#1945	ok
+book.json#1946	ok
+book.json#1947	ok
+book.json#1948	ok
+book.json#1949	ok
+book.json#1950	ok
+book.json#1951	ok
+book.json#1952	ok
+book.json#1953	ok
+book.json#1954	ok
+book.json#1955	ok
+book.json#1956	ok
+book.json#1957	ok
+book.json#1958	ok
+book.json#1959	ok
+book.json#1960	ok
+book.json#1961	ok
+book.json#1962	ok
+book.json#1963	ok
+book.json#1964	error VariableNotFound: variable not found. 
+book.json#1965	error VariableNotFound: variable not found. 
+book.json#1966	error VariableNotFound: variable not found. 
+book.json#1967	error VariableNotFound: variable not found. 
+book.json#1968	ok
+book.json#1969	ok
+book.json#1970	ok
+book.json#1971	ok
+book.json#1972	ok
+book.json#1973	ok
+book.json#1974	ok
+book.json#1975	ok
+book.json#1976	ok
+book.json#1977	ok
+book.json#1978	ok
+book.json#1979	ok
+book.json#1980	ok
+book.json#1981	ok
+book.json#1982	ok
+book.json#1983	ok
+book.json#1984	ok
+book.json#1985	ok
+book.json#1986	ok
+book.json#1987	ok
+book.json#1988	ok
+book.json#1989	error LabeledErrorWithHelp: can't load plugin without registry file
+book.json#1990	ok
+book.json#1991	ok
+book.json#1992	ok
+book.json#1993	ok
+book.json#1994	ok
+book.json#1995	ok
+book.json#1996	error LabeledErrorWithHelp: can't load plugin without registry file
+book.json#1997	ok
+book.json#1998	ok
+book.json#1999	ok
+book.json#2000	ok
+book.json#2001	ok
+book.json#2002	ok
+book.json#2003	error VariableNotFound: variable not found. 
+book.json#2004	ok
+book.json#2005	error VariableNotFound: variable not found. 
+book.json#2006	ok
+book.json#2007	ok
+book.json#2008	ok
+book.json#2009	ok
+book.json#2010	ok
+book.json#2011	ok
+book.json#2012	ok
+book.json#2013	ok
+book.json#2014	ok
+book.json#2015	ok
+book.json#2016	ok
+book.json#2017	ok
+book.json#2018	ok
+book.json#2019	ok
+book.json#2020	ok
+book.json#2021	ok
+book.json#2022	ok
+book.json#2023	ok
+book.json#2024	ok
+book.json#2025	ok
+book.json#2026	ok
+book.json#2027	ok
+book.json#2028	ok
+book.json#2029	ok
+book.json#2030	ok
+book.json#2031	ok
+book.json#2032	ok
+book.json#2033	ok
+book.json#2034	ok
+book.json#2035	ok
+book.json#2036	ok
+book.json#2037	error VariableNotFound: variable not found. 
+book.json#2038	ok
+book.json#2039	error VariableNotFound: variable not found. 
+book.json#2040	ok
+book.json#2041	ok
+book.json#2042	ok
+book.json#2043	ok
+book.json#2044	ok
+book.json#2045	ok
+book.json#2046	ok
+book.json#2047	ok
+book.json#2048	ok
+book.json#2049	ok
+book.json#2050	ok
+book.json#2051	ok
+book.json#2052	ok
+book.json#2053	ok
+book.json#2054	ok
+book.json#2055	ok
+book.json#2056	ok
+book.json#2057	ok
+book.json#2058	ok
+book.json#2059	ok
+book.json#2060	ok
+book.json#2061	ok
+book.json#2062	ok
+book.json#2063	ok
+book.json#2064	ok
+book.json#2065	ok
+book.json#2066	ok
+book.json#2067	ok
+book.json#2068	ok
+book.json#2069	ok
+book.json#2070	ok
+book.json#2071	ok
+book.json#2072	ok
+book.json#2073	ok
+book.json#2074	ok
+book.json#2075	ok
+book.json#2076	ok
+book.json#2077	ok
+book.json#2078	ok
+book.json#2079	ok
+book.json#2080	ok
+book.json#2081	ok
+book.json#2082	ok
+book.json#2083	ok
+book.json#2084	ok
+book.json#2085	ok
+book.json#2086	ok
+book.json#2087	ok
+book.json#2088	ok
+book.json#2089	ok
+book.json#2090	ok
+book.json#2091	ok
+book.json#2092	ok
+book.json#2093	ok
+book.json#2094	ok
+book.json#2095	ok
+book.json#2096	ok
+book.json#2097	ok
+book.json#2098	ok
+book.json#2099	ok
+book.json#2100	ok
+book.json#2101	ok
+book.json#2102	ok
+book.json#2103	ok
+book.json#2104	ok
+book.json#2105	ok
+book.json#2106	ok
+book.json#2107	ok
+book.json#2108	ok
+book.json#2109	ok
+book.json#2110	ok
+book.json#2111	ok
+book.json#2112	ok
+book.json#2113	ok
+book.json#2114	ok
+book.json#2115	ok
+book.json#2116	ok
+book.json#2117	ok
+book.json#2118	ok
+book.json#2119	ok
+book.json#2120	ok
+book.json#2121	ok
+book.json#2122	ok
+book.json#2123	ok
+book.json#2124	ok
+book.json#2125	ok
+book.json#2126	ok
+book.json#2127	ok
+book.json#2128	ok
+book.json#2129	ok
+book.json#2130	ok
+book.json#2131	error ModuleNotFound: module toolbox.nu not found
+book.json#2132	ok
+book.json#2133	ok
+book.json#2134	ok
+book.json#2135	ok
+book.json#2136	ok
+book.json#2137	ok
+book.json#2138	ok
+book.json#2139	ok
+book.json#2140	ok
+book.json#2141	ok
+book.json#2142	ok
+book.json#2143	error ModuleNotFound: module toolbox.nu not found
+book.json#2144	ok
+book.json#2145	ok
+book.json#2146	ok
+book.json#2147	ok
+book.json#2148	ok
+book.json#2149	error ModuleNotFound: module ./env.nu not found
+book.json#2150	ok
+book.json#2151	error ActiveOverlayNotFound: not an active overlay
+book.json#2152	ok
+book.json#2153	ok
+book.json#2154	ok
+book.json#2155	ok
+book.json#2156	ok
+book.json#2157	ok
+book.json#2158	ok
+book.json#2159	ok
+book.json#2160	ok
+book.json#2161	ok
+book.json#2162	ok
+book.json#2163	ok
+book.json#2164	ok
+book.json#2165	ok
+book.json#2166	ok
+book.json#2167	ok
+book.json#2168	ok
+book.json#2169	ok
+book.json#2170	ok
+book.json#2171	error VariableNotFound: variable not found. 
+book.json#2172	error VariableNotFound: variable not found. 
+book.json#2173	ok
+book.json#2174	ok
+book.json#2175	ok
+book.json#2176	ok
+book.json#2177	ok
+book.json#2178	ok
+book.json#2179	ok
+book.json#2180	ok
+book.json#2181	ok
+book.json#2182	ok
+book.json#2183	ok
+book.json#2184	ok
+book.json#2185	ok
+book.json#2186	ok
+book.json#2187	error ExtraPositional: extra positional argument
+book.json#2188	ok
+book.json#2189	error VariableNotFound: variable not found. 
+book.json#2190	error VariableNotFound: variable not found. 
+book.json#2191	error VariableNotFound: variable not found. 
+book.json#2192	error VariableNotFound: variable not found. 
+book.json#2193	error VariableNotFound: variable not found. 
+book.json#2194	error VariableNotFound: variable not found. 
+book.json#2195	error VariableNotFound: variable not found. 
+book.json#2196	ok
+book.json#2197	ok
+book.json#2198	ok
+book.json#2199	ok
+book.json#2200	ok
+book.json#2201	ok
+book.json#2202	ok
+book.json#2203	ok
+book.json#2204	ok
+book.json#2205	ok
+book.json#2206	ok
+book.json#2207	ok
+book.json#2208	ok
+book.json#2209	ok
+book.json#2210	ok
+book.json#2211	ok
+book.json#2212	ok
+book.json#2213	ok
+book.json#2214	ok
+book.json#2215	ok
+book.json#2216	ok
+book.json#2217	ok
+book.json#2218	ok
+book.json#2219	ok
+book.json#2220	ok
+book.json#2221	ok
+book.json#2222	ok
+book.json#2223	ok
+book.json#2224	ok
+book.json#2225	ok
+book.json#2226	ok
+book.json#2227	ok
+book.json#2228	ok
+book.json#2229	ok
+book.json#2230	ok
+book.json#2231	ok
+book.json#2232	ok
+book.json#2233	ok
+book.json#2234	error ModuleNotFound: module rg-completions.nu not found
+book.json#2235	ok
+book.json#2236	ok
+book.json#2237	ok
+book.json#2238	ok
+book.json#2239	ok
+book.json#2240	ok
+book.json#2241	ok
+book.json#2242	error VariableNotFound: variable not found. 
+book.json#2243	error VariableNotFound: variable not found. 
+book.json#2244	ok
+book.json#2245	ok
+book.json#2246	ok
+book.json#2247	ok
+book.json#2248	ok
+book.json#2249	error InputMismatch: command doesn't support string input
+book.json#2250	ok
+book.json#2251	ok
+book.json#2252	ok
+book.json#2253	ok
+book.json#2254	ok
+book.json#2255	ok
+book.json#2256	error Expected: expected int
+book.json#2257	ok
+book.json#2258	ok
+book.json#2259	error TypeMismatch: expected int, found string
+book.json#2260	ok
+book.json#2261	ok
+book.json#2262	ok
+book.json#2263	error AssignmentRequiresVar: needs to be a variable
+book.json#2264	error AssignmentRequiresMutableVar: needs to be a mutable variable
+book.json#2265	ok
+book.json#2266	ok
+book.json#2267	ok
+book.json#2268	ok
+book.json#2269	ok
+book.json#2270	ok
+book.json#2271	ok
+book.json#2272	ok
+book.json#2273	error OperatorIncompatibleTypes: does not operate between 'int' and 'string'
+book.json#2274	ok
+book.json#2275	error ParseTimeEval: Encountered error during parse-time evaluation
+book.json#2276	ok
+book.json#2277	error ModuleNotFound: module greet.nu not found
+book.json#2278	ok
+book.json#2279	ok
+book.json#2280	ok
+book.json#2281	error UnknownType: unknown type
+book.json#2282	error TypeAliasUsedBeforeDefinition: used here
+book.json#2283	error NameIsBuiltinVar: already a builtin variable
+book.json#2284	ok
+book.json#2285	ok
+book.json#2286	ok
+book.json#2287	ok
+book.json#2288	ok
+book.json#2289	ok
+book.json#2290	ok
+book.json#2291	ok
+book.json#2292	ok
+book.json#2293	ok
+book.json#2294	ok
+book.json#2295	ok
+book.json#2296	ok
+book.json#2297	ok
+book.json#2298	ok
+book.json#2299	ok
+book.json#2300	ok
+book.json#2301	ok
+book.json#2302	ok
+book.json#2303	ok
+book.json#2304	ok
+book.json#2305	ok
+book.json#2306	ok
+book.json#2307	ok
+book.json#2308	ok
+book.json#2309	ok
+book.json#2310	ok
+book.json#2311	ok
+book.json#2312	ok
+book.json#2313	ok
+book.json#2314	ok
+book.json#2315	ok
+book.json#2316	ok
+book.json#2317	ok
+book.json#2318	ok
+book.json#2319	ok
+book.json#2320	ok
+book.json#2321	ok
+book.json#2322	ok
+book.json#2323	ok
+book.json#2324	ok
+book.json#2325	ok
+book.json#2326	ok
+book.json#2327	ok
+book.json#2328	ok
+book.json#2329	ok
+book.json#2330	ok
+book.json#2331	ok
+book.json#2332	ok
+book.json#2333	ok
+book.json#2334	ok
+book.json#2335	ok
+book.json#2336	ok
+book.json#2337	ok
+book.json#2338	ok
+book.json#2339	ok
+book.json#2340	ok
+book.json#2341	ok
+book.json#2342	error VariableNotFound: variable not found. 
+book.json#2343	error VariableNotFound: variable not found. 
+book.json#2344	ok
+book.json#2345	ok
+book.json#2346	ok
+book.json#2347	ok
+book.json#2348	ok
+book.json#2349	error VariableNotFound: variable not found. 
+book.json#2350	ok
+book.json#2351	ok
+book.json#2352	ok
+book.json#2353	ok
+book.json#2354	ok
+book.json#2355	ok
+book.json#2356	ok
+book.json#2357	ok
+book.json#2358	ok
+book.json#2359	ok
+book.json#2360	error VariableNotFound: variable not found. 
+book.json#2361	error VariableNotFound: variable not found. 
+book.json#2362	error VariableNotFound: variable not found. 
+book.json#2363	ok
+book.json#2364	ok
+book.json#2365	error VariableNotFound: variable not found. 
+book.json#2366	ok
+book.json#2367	ok
+book.json#2368	ok
+book.json#2369	ok
+book.json#2370	ok
+book.json#2371	ok
+book.json#2372	ok
+book.json#2373	ok
+book.json#2374	ok
+book.json#2375	ok
+book.json#2376	ok
+book.json#2377	ok
+book.json#2378	ok
+book.json#2379	ok
+book.json#2380	ok
+book.json#2381	ok
+book.json#2382	error VariableNotFound: variable not found. 
+book.json#2383	ok
+book.json#2384	ok
+book.json#2385	ok
+book.json#2386	ok
+book.json#2387	ok
+book.json#2388	ok
+book.json#2389	ok
+book.json#2390	ok
+book.json#2391	ok
+book.json#2392	ok
+book.json#2393	ok
+book.json#2394	ok
+book.json#2395	ok
+book.json#2396	ok
+book.json#2397	ok
+book.json#2398	ok
+book.json#2399	ok
+book.json#2400	ok
+book.json#2401	error InputMismatch: command doesn't support record<a: int> input
+book.json#2402	ok
+book.json#2403	ok
+book.json#2404	ok
+book.json#2405	ok
+book.json#2406	ok
+book.json#2407	ok
+book.json#2408	ok
+book.json#2409	ok
+book.json#2410	ok
+book.json#2411	ok
+book.json#2412	ok
+book.json#2413	error ExtraPositional: extra positional argument
+book.json#2414	ok
+book.json#2415	ok
+book.json#2416	ok
+book.json#2417	ok
+book.json#2418	ok
+book.json#2419	ok
+book.json#2420	ok
+book.json#2421	ok
+book.json#2422	ok
+book.json#2423	ok
+book.json#2424	ok
+book.json#2425	ok
+book.json#2426	ok
+book.json#2427	ok
+book.json#2428	ok
+book.json#2429	ok
+book.json#2430	ok
+book.json#2431	ok
+book.json#2432	ok
+book.json#2433	ok
+book.json#2434	ok
+book.json#2435	ok
+book.json#2436	ok
+book.json#2437	ok
+book.json#2438	error MissingPositional: missing cond
+book.json#2439	ok
+book.json#2440	error BuiltinCommandInPipeline: not allowed in pipeline
+book.json#2441	ok
+book.json#2442	error BuiltinCommandInPipeline: not allowed in pipeline
+book.json#2443	ok
+book.json#2444	ok
+book.json#2445	ok
+book.json#2446	ok
+book.json#2447	ok
+book.json#2448	ok
+book.json#2449	ok
+book.json#2450	ok
+book.json#2451	ok
+book.json#2452	ok
+book.json#2453	ok
+book.json#2454	error LabeledErrorWithHelp: this range has a step
+book.json#2455	ok
+book.json#2456	ok
+book.json#2457	ok
+book.json#2458	ok
+book.json#2459	ok
+book.json#2460	ok
+book.json#2461	ok
+book.json#2462	ok
+book.json#2463	ok
+book.json#2464	ok
+book.json#2465	ok
+book.json#2466	ok
+book.json#2467	ok
+book.json#2468	ok
+book.json#2469	ok
+book.json#2470	ok
+book.json#2471	error ExtraPositional: extra positional argument
+book.json#2472	ok
+book.json#2473	ok
+book.json#2474	ok
+book.json#2475	ok
+book.json#2476	error SourcedFileNotFound: File not found: setup.nu
+book.json#2477	ok
+book.json#2478	ok
+book.json#2479	ok
+book.json#2480	ok
+book.json#2481	ok
+book.json#2482	ok
+book.json#2483	ok
+book.json#2484	ok
+book.json#2485	ok
+book.json#2486	ok
+book.json#2487	ok
+book.json#2488	ok
+book.json#2489	ok
+book.json#2490	ok
+book.json#2491	error CaptureOfMutableVar: capture of mutable variable
+book.json#2492	ok
+book.json#2493	ok
+book.json#2494	ok
+book.json#2495	ok
+book.json#2496	ok
+book.json#2497	error IncompleteMathExpression: incomplete math expression
+book.json#2498	ok
+book.json#2499	ok
+book.json#2500	ok
+book.json#2501	ok
+book.json#2502	ok
+book.json#2503	ok
+book.json#2504	ok
+book.json#2505	error CaptureOfMutableVar: capture of mutable variable
+book.json#2506	ok
+book.json#2507	ok
+book.json#2508	ok
+book.json#2509	ok
+book.json#2510	ok
+book.json#2511	ok
+book.json#2512	ok
+book.json#2513	ok
+book.json#2514	ok
+book.json#2515	ok
+book.json#2516	ok
+book.json#2517	ok
+book.json#2518	ok
+book.json#2519	ok
+book.json#2520	ok
+book.json#2521	ok
+book.json#2522	ok
+book.json#2523	ok
+book.json#2524	ok
+book.json#2525	ok
+book.json#2526	ok
+book.json#2527	ok
+book.json#2528	ok
+book.json#2529	ok
+book.json#2530	ok
+book.json#2531	ok
+book.json#2532	ok
+book.json#2533	error ModuleNotFound: module hello.nu not found
+book.json#2534	ok
+book.json#2535	ok
+book.json#2536	ok
+book.json#2537	ok
+book.json#2538	ok
+book.json#2539	ok
+book.json#2540	ok
+book.json#2541	ok
+book.json#2542	ok
+book.json#2543	ok
+book.json#2544	ok
+book.json#2545	ok
+book.json#2546	ok
+book.json#2547	ok
+book.json#2548	ok
+book.json#2549	ok
+book.json#2550	error VariableNotFound: variable not found. 
+book.json#2551	error VariableNotFound: variable not found. 
+book.json#2552	ok
+book.json#2553	ok
+book.json#2554	ok
+book.json#2555	ok
+book.json#2556	error VariableNotFound: variable not found. 
+book.json#2557	ok
+book.json#2558	ok
+book.json#2559	ok
+book.json#2560	ok
+book.json#2561	ok
+book.json#2562	ok
+book.json#2563	ok
+book.json#2564	ok
+book.json#2565	ok
+book.json#2566	ok
+book.json#2567	ok
+book.json#2568	ok
+book.json#2569	ok
+book.json#2570	ok
+book.json#2571	ok
+book.json#2572	ok
+book.json#2573	ok
+book.json#2574	ok
+book.json#2575	ok
+book.json#2576	ok
+book.json#2577	ok
+book.json#2578	ok
+book.json#2579	ok
+book.json#2580	ok
+book.json#2581	ok
+book.json#2582	ok
+book.json#2583	error MultipleRedirections: first redirection
+book.json#2584	ok
+book.json#2585	ok
+book.json#2586	ok
+book.json#2587	ok
+book.json#2588	ok
+book.json#2589	ok
+book.json#2590	error Unclosed: unclosed — opens here (need ```)
+book.json#2591	ok
+book.json#2592	ok
+book.json#2593	error InvalidLiteral: unrecognized escape sequence '\P' in string
+book.json#2594	ok
+book.json#2595	ok
+book.json#2596	ok
+book.json#2597	ok
+book.json#2598	ok
+book.json#2599	ok
+book.json#2600	ok
+book.json#2601	ok
+book.json#2602	ok
+book.json#2603	error InvalidBinaryString: invalid binary string
+book.json#2604	ok
+book.json#2605	ok
+book.json#2606	ok
+book.json#2607	ok
+book.json#2608	ok
+book.json#2609	ok
+book.json#2610	ok
+book.json#2611	ok
+book.json#2612	ok
+book.json#2613	ok
+book.json#2614	ok
+book.json#2615	ok
+book.json#2616	ok
+book.json#2617	error VariableNotFound: variable not found. 
+book.json#2618	error VariableNotFound: variable not found. 
+book.json#2619	ok
+book.json#2620	ok
+book.json#2621	error InvalidLiteral: negative index is not supported in cell path
+book.json#2622	ok
+book.json#2623	error VariableNotFound: variable not found. 
+book.json#2624	error VariableNotFound: variable not found. 
+book.json#2625	ok
+book.json#2626	error VariableNotFound: variable not found. 
+book.json#2627	ok
+book.json#2628	ok
+book.json#2629	ok
+book.json#2630	ok
+book.json#2631	ok
+book.json#2632	ok
+book.json#2633	ok
+book.json#2634	error CaptureOfMutableVar: capture of mutable variable
+book.json#2635	ok
+book.json#2636	ok
+book.json#2637	ok
+book.json#2638	ok
+book.json#2639	ok
+book.json#2640	ok
+book.json#2641	ok
+book.json#2642	ok
+book.json#2643	ok
+book.json#2644	ok
+book.json#2645	ok
+book.json#2646	ok
+book.json#2647	ok
+book.json#2648	ok
+book.json#2649	error InvalidLiteral: not a valid date in datetime
+book.json#2650	ok
+book.json#2651	error OperatorIncompatibleTypes: does not operate between 'datetime' and 'duration'
+book.json#2652	ok
+book.json#2653	ok
+book.json#2654	ok
+book.json#2655	ok
+book.json#2656	ok
+book.json#2657	ok
+book.json#2658	ok
+book.json#2659	ok
+book.json#2660	ok
+book.json#2661	ok
+book.json#2662	ok
+book.json#2663	ok
+book.json#2664	ok
+book.json#2665	ok
+book.json#2666	ok
+book.json#2667	error LiteralTooLarge: duration too large
+book.json#2668	ok
+book.json#2669	ok
+book.json#2670	ok
+book.json#2671	ok
+book.json#2672	ok
+book.json#2673	ok
+book.json#2674	ok
+book.json#2675	ok
+book.json#2676	ok
+book.json#2677	error LiteralTooLarge: filesize too large
+book.json#2678	ok
+book.json#2679	ok
+book.json#2680	ok
+book.json#2681	ok
+book.json#2682	ok
+book.json#2683	ok
+book.json#2684	ok
+book.json#2685	ok
+book.json#2686	ok
+book.json#2687	ok
+book.json#2688	ok
+book.json#2689	ok
+book.json#2690	ok
+book.json#2691	ok
+book.json#2692	ok
+book.json#2693	ok
+book.json#2694	ok
+book.json#2695	ok
+book.json#2696	ok
+book.json#2697	ok
+book.json#2698	ok
+book.json#2699	ok
+book.json#2700	ok
+book.json#2701	ok
+book.json#2702	ok
+book.json#2703	ok
+book.json#2704	ok
+book.json#2705	error TypeMismatch: expected string, found glob
+book.json#2706	ok
+book.json#2707	ok
+book.json#2708	ok
+book.json#2709	ok
+book.json#2710	ok
+book.json#2711	error InvalidLiteral: number too large (add `.0` for a float) in int
+book.json#2712	ok
+book.json#2713	ok
+book.json#2714	ok
+book.json#2715	ok
+book.json#2716	ok
+book.json#2717	ok
+book.json#2718	ok
+book.json#2719	ok
+book.json#2720	ok
+book.json#2721	ok
+book.json#2722	ok
+book.json#2723	error LabeledErrorWithHelp: not a valid list separator
+book.json#2724	ok
+book.json#2725	ok
+book.json#2726	ok
+book.json#2727	ok
+book.json#2728	ok
+book.json#2729	ok
+book.json#2730	ok
+book.json#2731	ok
+book.json#2732	ok
+book.json#2733	ok
+book.json#2734	ok
+book.json#2735	ok
+book.json#2736	error TypeMismatch: expected number, found string
+book.json#2737	ok
+book.json#2738	ok
+book.json#2739	ok
+book.json#2740	ok
+book.json#2741	ok
+book.json#2742	ok
+book.json#2743	ok
+book.json#2744	ok
+book.json#2745	ok
+book.json#2746	ok
+book.json#2747	ok
+book.json#2748	ok
+book.json#2749	error OperatorUnsupportedType: does not support 'string'
+book.json#2750	ok
+book.json#2751	ok
+book.json#2752	ok
+book.json#2753	ok
+book.json#2754	ok
+book.json#2755	ok
+book.json#2756	ok
+book.json#2757	ok
+book.json#2758	ok
+book.json#2759	ok
+book.json#2760	ok
+book.json#2761	ok
+book.json#2762	error LabeledErrorWithHelp: expected `:`, found `1`
+book.json#2763	ok
+book.json#2764	ok
+book.json#2765	ok
+book.json#2766	ok
+book.json#2767	ok
+book.json#2768	ok
+book.json#2769	ok
+book.json#2770	ok
+book.json#2771	error MissingColumns: expected 2 columns
+book.json#2772	ok
+book.json#2773	ok
+book.json#2774	ok
+book.json#2775	ok
+book.json#2776	ok
+book.json#2777	error LabeledErrorWithHelp: blocks are not supported as values
+book.json#2778	ok
+book.json#2779	ok
+book.json#2780	error CaptureOfMutableVar: capture of mutable variable
+book.json#2781	ok
+book.json#2782	ok
+book.json#2783	ok
+book.json#2784	ok
+book.json#2785	ok
+book.json#2786	ok
+book.json#2787	ok
+book.json#2788	ok
+book.json#2789	ok
+book.json#2790	ok
+book.json#2791	ok
+book.json#2792	error TypeMismatch: expected semver, found string
+book.json#2793	ok
+book.json#2794	ok
+book.json#2795	ok
+book.json#2796	ok
+book.json#2797	ok
+book.json#2798	ok
+book.json#2799	ok
+book.json#2800	ok
+book.json#2801	ok
+book.json#2802	ok
+book.json#2803	ok
+book.json#2804	ok
+book.json#2805	ok
+book.json#2806	ok
+book.json#2807	ok
+book.json#2808	ok
+book.json#2809	ok
+book.json#2810	ok
+book.json#2811	ok
+book.json#2812	ok
+book.json#2813	ok
+book.json#2814	ok
+book.json#2815	ok
+book.json#2816	error TypeMismatch: expected record<name: string>, found record<title: string>
+book.json#2817	ok
+book.json#2818	ok
+book.json#2819	ok
+book.json#2820	error TypeAliasSelfReference: refers to itself
+book.json#2821	error TypeAliasShadowsBuiltin: built-in type
+book.json#2822	error LabeledErrorWithHelp: Type specifications do not support custom completers
+book.json#2823	ok
+book.json#2824	ok
+book.json#2825	ok
+book.json#2826	error VariableNotFound: variable not found. 
+book.json#2827	ok
+book.json#2828	ok
+book.json#2829	error CaptureOfMutableVar: capture of mutable variable
+book.json#2830	ok
+book.json#2831	ok
+book.json#2832	ok
+book.json#2833	ok
+book.json#2834	ok
+book.json#2835	ok
+book.json#2836	ok
+book.json#2837	ok
+book.json#2838	ok
 nu-command-examples.json#0	ok
 nu-command-examples.json#1	ok
 nu-command-examples.json#2	ok
@@ -1289,16 +3049,16 @@ nu-command-examples.json#208	ok
 nu-command-examples.json#209	ok
 nu-command-examples.json#210	ok
 nu-command-examples.json#211	ok
-nu-command-examples.json#212	error ModuleNotFound: module spam.nu not found
-nu-command-examples.json#213	error CantHideDefaultOverlay: can't hide overlay
+nu-command-examples.json#212	ok
+nu-command-examples.json#213	ok
 nu-command-examples.json#214	ok
 nu-command-examples.json#215	ok
 nu-command-examples.json#216	ok
 nu-command-examples.json#217	ok
 nu-command-examples.json#218	ok
 nu-command-examples.json#219	ok
-nu-command-examples.json#220	error ModuleNotFound: module spam not found
-nu-command-examples.json#221	error ModuleNotFound: module spam.nu not found
+nu-command-examples.json#220	ok
+nu-command-examples.json#221	ok
 nu-command-examples.json#222	ok
 nu-command-examples.json#223	ok
 nu-command-examples.json#224	ok
@@ -1310,7 +3070,7 @@ nu-command-examples.json#229	ok
 nu-command-examples.json#230	ok
 nu-command-examples.json#231	ok
 nu-command-examples.json#232	ok
-nu-command-examples.json#233	ok
+nu-command-examples.json#233	error ModuleNotFound: module spam.nu not found
 nu-command-examples.json#234	ok
 nu-command-examples.json#235	ok
 nu-command-examples.json#236	ok
@@ -1318,12 +3078,12 @@ nu-command-examples.json#237	ok
 nu-command-examples.json#238	ok
 nu-command-examples.json#239	ok
 nu-command-examples.json#240	ok
-nu-command-examples.json#241	ok
-nu-command-examples.json#242	ok
+nu-command-examples.json#241	error ModuleNotFound: module spam not found
+nu-command-examples.json#242	error ModuleNotFound: module spam.nu not found
 nu-command-examples.json#243	ok
 nu-command-examples.json#244	ok
 nu-command-examples.json#245	ok
-nu-command-examples.json#246	error LabeledErrorWithHelp: can't load plugin without registry file
+nu-command-examples.json#246	ok
 nu-command-examples.json#247	ok
 nu-command-examples.json#248	ok
 nu-command-examples.json#249	ok
@@ -1333,9 +3093,9 @@ nu-command-examples.json#252	ok
 nu-command-examples.json#253	ok
 nu-command-examples.json#254	ok
 nu-command-examples.json#255	ok
-nu-command-examples.json#256	error LabeledErrorWithHelp: can't load plugin without registry file
-nu-command-examples.json#257	error LabeledErrorWithHelp: can't load plugin without registry file
-nu-command-examples.json#258	error FileNotFound: File not found: local-plugins.msgpackz
+nu-command-examples.json#256	ok
+nu-command-examples.json#257	ok
+nu-command-examples.json#258	ok
 nu-command-examples.json#259	ok
 nu-command-examples.json#260	ok
 nu-command-examples.json#261	ok
@@ -1347,7 +3107,7 @@ nu-command-examples.json#266	ok
 nu-command-examples.json#267	ok
 nu-command-examples.json#268	ok
 nu-command-examples.json#269	ok
-nu-command-examples.json#270	ok
+nu-command-examples.json#270	error LabeledErrorWithHelp: can't load plugin without registry file
 nu-command-examples.json#271	ok
 nu-command-examples.json#272	ok
 nu-command-examples.json#273	ok
@@ -1357,9 +3117,9 @@ nu-command-examples.json#276	ok
 nu-command-examples.json#277	ok
 nu-command-examples.json#278	ok
 nu-command-examples.json#279	ok
-nu-command-examples.json#280	ok
-nu-command-examples.json#281	ok
-nu-command-examples.json#282	ok
+nu-command-examples.json#280	error LabeledErrorWithHelp: can't load plugin without registry file
+nu-command-examples.json#281	error LabeledErrorWithHelp: can't load plugin without registry file
+nu-command-examples.json#282	error FileNotFound: File not found: local-plugins.msgpackz
 nu-command-examples.json#283	ok
 nu-command-examples.json#284	ok
 nu-command-examples.json#285	ok
@@ -1546,8 +3306,8 @@ nu-command-examples.json#465	ok
 nu-command-examples.json#466	ok
 nu-command-examples.json#467	ok
 nu-command-examples.json#468	ok
-nu-command-examples.json#469	error SourcedFileNotFound: File not found: 
-nu-command-examples.json#470	error SourcedFileNotFound: File not found: 
+nu-command-examples.json#469	ok
+nu-command-examples.json#470	ok
 nu-command-examples.json#471	ok
 nu-command-examples.json#472	ok
 nu-command-examples.json#473	ok
@@ -1579,7 +3339,7 @@ nu-command-examples.json#498	ok
 nu-command-examples.json#499	ok
 nu-command-examples.json#500	ok
 nu-command-examples.json#501	ok
-nu-command-examples.json#502	error SourcedFileNotFound: File not found: foo.nu
+nu-command-examples.json#502	ok
 nu-command-examples.json#503	ok
 nu-command-examples.json#504	ok
 nu-command-examples.json#505	ok
@@ -1594,8 +3354,8 @@ nu-command-examples.json#513	ok
 nu-command-examples.json#514	ok
 nu-command-examples.json#515	ok
 nu-command-examples.json#516	ok
-nu-command-examples.json#517	ok
-nu-command-examples.json#518	ok
+nu-command-examples.json#517	error SourcedFileNotFound: File not found: 
+nu-command-examples.json#518	error SourcedFileNotFound: File not found: 
 nu-command-examples.json#519	ok
 nu-command-examples.json#520	ok
 nu-command-examples.json#521	ok
@@ -1631,7 +3391,7 @@ nu-command-examples.json#550	ok
 nu-command-examples.json#551	ok
 nu-command-examples.json#552	ok
 nu-command-examples.json#553	ok
-nu-command-examples.json#554	ok
+nu-command-examples.json#554	error SourcedFileNotFound: File not found: foo.nu
 nu-command-examples.json#555	ok
 nu-command-examples.json#556	ok
 nu-command-examples.json#557	ok
@@ -1706,7 +3466,7 @@ nu-command-examples.json#625	ok
 nu-command-examples.json#626	ok
 nu-command-examples.json#627	ok
 nu-command-examples.json#628	ok
-nu-command-examples.json#629	error Expected: expected duration with valid units
+nu-command-examples.json#629	ok
 nu-command-examples.json#630	ok
 nu-command-examples.json#631	ok
 nu-command-examples.json#632	ok
@@ -1770,7 +3530,7 @@ nu-command-examples.json#689	ok
 nu-command-examples.json#690	ok
 nu-command-examples.json#691	ok
 nu-command-examples.json#692	ok
-nu-command-examples.json#693	ok
+nu-command-examples.json#693	error Expected: expected duration with valid units
 nu-command-examples.json#694	ok
 nu-command-examples.json#695	ok
 nu-command-examples.json#696	ok
@@ -2307,12 +4067,12 @@ nu-command-examples.json#1226	ok
 nu-command-examples.json#1227	ok
 nu-command-examples.json#1228	ok
 nu-command-examples.json#1229	ok
-nu-command-examples.json#1230	error SourcedFileNotFound: File not found: transform.nu
-nu-command-examples.json#1231	error SourcedFileNotFound: File not found: format.nu
-nu-command-examples.json#1232	error SourcedFileNotFound: File not found: process.nu
-nu-command-examples.json#1233	error SourcedFileNotFound: File not found: ./test.nu
-nu-command-examples.json#1234	error SourcedFileNotFound: File not found: foo.nu
-nu-command-examples.json#1235	error SourcedFileNotFound: File not found: ./foo.nu
+nu-command-examples.json#1230	ok
+nu-command-examples.json#1231	ok
+nu-command-examples.json#1232	ok
+nu-command-examples.json#1233	ok
+nu-command-examples.json#1234	ok
+nu-command-examples.json#1235	ok
 nu-command-examples.json#1236	ok
 nu-command-examples.json#1237	ok
 nu-command-examples.json#1238	ok
@@ -2413,12 +4173,12 @@ nu-command-examples.json#1332	ok
 nu-command-examples.json#1333	ok
 nu-command-examples.json#1334	ok
 nu-command-examples.json#1335	ok
-nu-command-examples.json#1336	ok
-nu-command-examples.json#1337	ok
-nu-command-examples.json#1338	ok
-nu-command-examples.json#1339	ok
-nu-command-examples.json#1340	ok
-nu-command-examples.json#1341	ok
+nu-command-examples.json#1336	error SourcedFileNotFound: File not found: transform.nu
+nu-command-examples.json#1337	error SourcedFileNotFound: File not found: format.nu
+nu-command-examples.json#1338	error SourcedFileNotFound: File not found: process.nu
+nu-command-examples.json#1339	error SourcedFileNotFound: File not found: ./test.nu
+nu-command-examples.json#1340	error SourcedFileNotFound: File not found: foo.nu
+nu-command-examples.json#1341	error SourcedFileNotFound: File not found: ./foo.nu
 nu-command-examples.json#1342	ok
 nu-command-examples.json#1343	ok
 nu-command-examples.json#1344	ok
@@ -2439,10 +4199,10 @@ nu-command-examples.json#1358	ok
 nu-command-examples.json#1359	ok
 nu-command-examples.json#1360	ok
 nu-command-examples.json#1361	ok
-nu-command-examples.json#1362	error LabeledError: Encountered error during parse-time evaluation
-nu-command-examples.json#1363	error LabeledError: Encountered error during parse-time evaluation
-nu-command-examples.json#1364	error LabeledError: Encountered error during parse-time evaluation
-nu-command-examples.json#1365	error LabeledError: Encountered error during parse-time evaluation
+nu-command-examples.json#1362	ok
+nu-command-examples.json#1363	ok
+nu-command-examples.json#1364	ok
+nu-command-examples.json#1365	ok
 nu-command-examples.json#1366	ok
 nu-command-examples.json#1367	ok
 nu-command-examples.json#1368	ok
@@ -2550,10 +4310,10 @@ nu-command-examples.json#1469	ok
 nu-command-examples.json#1470	ok
 nu-command-examples.json#1471	ok
 nu-command-examples.json#1472	ok
-nu-command-examples.json#1473	ok
-nu-command-examples.json#1474	ok
-nu-command-examples.json#1475	ok
-nu-command-examples.json#1476	ok
+nu-command-examples.json#1473	error ParseTimeEval: Encountered error during parse-time evaluation
+nu-command-examples.json#1474	error ParseTimeEval: Encountered error during parse-time evaluation
+nu-command-examples.json#1475	error ParseTimeEval: Encountered error during parse-time evaluation
+nu-command-examples.json#1476	error ParseTimeEval: Encountered error during parse-time evaluation
 nu-command-examples.json#1477	ok
 nu-command-examples.json#1478	ok
 nu-command-examples.json#1479	ok
@@ -2806,3 +4566,161 @@ nu-command-examples.json#1725	ok
 nu-command-examples.json#1726	ok
 nu-command-examples.json#1727	ok
 nu-command-examples.json#1728	ok
+nu-command-examples.json#1729	ok
+nu-command-examples.json#1730	ok
+nu-command-examples.json#1731	ok
+nu-command-examples.json#1732	ok
+nu-command-examples.json#1733	ok
+nu-command-examples.json#1734	ok
+nu-command-examples.json#1735	ok
+nu-command-examples.json#1736	ok
+nu-command-examples.json#1737	ok
+nu-command-examples.json#1738	ok
+nu-command-examples.json#1739	ok
+nu-command-examples.json#1740	ok
+nu-command-examples.json#1741	ok
+nu-command-examples.json#1742	ok
+nu-command-examples.json#1743	ok
+nu-command-examples.json#1744	ok
+nu-command-examples.json#1745	ok
+nu-command-examples.json#1746	ok
+nu-command-examples.json#1747	ok
+nu-command-examples.json#1748	ok
+nu-command-examples.json#1749	ok
+nu-command-examples.json#1750	ok
+nu-command-examples.json#1751	ok
+nu-command-examples.json#1752	ok
+nu-command-examples.json#1753	ok
+nu-command-examples.json#1754	ok
+nu-command-examples.json#1755	ok
+nu-command-examples.json#1756	ok
+nu-command-examples.json#1757	ok
+nu-command-examples.json#1758	ok
+nu-command-examples.json#1759	ok
+nu-command-examples.json#1760	ok
+nu-command-examples.json#1761	ok
+nu-command-examples.json#1762	ok
+nu-command-examples.json#1763	ok
+nu-command-examples.json#1764	ok
+nu-command-examples.json#1765	ok
+nu-command-examples.json#1766	ok
+nu-command-examples.json#1767	ok
+nu-command-examples.json#1768	ok
+nu-command-examples.json#1769	ok
+nu-command-examples.json#1770	ok
+nu-command-examples.json#1771	ok
+nu-command-examples.json#1772	ok
+nu-command-examples.json#1773	ok
+nu-command-examples.json#1774	ok
+nu-command-examples.json#1775	ok
+nu-command-examples.json#1776	ok
+nu-command-examples.json#1777	ok
+nu-command-examples.json#1778	ok
+nu-command-examples.json#1779	ok
+nu-command-examples.json#1780	ok
+nu-command-examples.json#1781	ok
+nu-command-examples.json#1782	ok
+nu-command-examples.json#1783	ok
+nu-command-examples.json#1784	ok
+nu-command-examples.json#1785	ok
+nu-command-examples.json#1786	ok
+nu-command-examples.json#1787	ok
+nu-command-examples.json#1788	ok
+nu-command-examples.json#1789	ok
+nu-command-examples.json#1790	ok
+nu-command-examples.json#1791	ok
+nu-command-examples.json#1792	ok
+nu-command-examples.json#1793	ok
+nu-command-examples.json#1794	ok
+nu-command-examples.json#1795	ok
+nu-command-examples.json#1796	ok
+nu-command-examples.json#1797	ok
+nu-command-examples.json#1798	ok
+nu-command-examples.json#1799	ok
+nu-command-examples.json#1800	ok
+nu-command-examples.json#1801	ok
+nu-command-examples.json#1802	ok
+nu-command-examples.json#1803	ok
+nu-command-examples.json#1804	ok
+nu-command-examples.json#1805	ok
+nu-command-examples.json#1806	ok
+nu-command-examples.json#1807	ok
+nu-command-examples.json#1808	ok
+nu-command-examples.json#1809	ok
+nu-command-examples.json#1810	ok
+nu-command-examples.json#1811	ok
+nu-command-examples.json#1812	ok
+nu-command-examples.json#1813	ok
+nu-command-examples.json#1814	ok
+nu-command-examples.json#1815	ok
+nu-command-examples.json#1816	ok
+nu-command-examples.json#1817	ok
+nu-command-examples.json#1818	ok
+nu-command-examples.json#1819	ok
+nu-command-examples.json#1820	ok
+nu-command-examples.json#1821	ok
+nu-command-examples.json#1822	ok
+nu-command-examples.json#1823	ok
+nu-command-examples.json#1824	ok
+nu-command-examples.json#1825	ok
+nu-command-examples.json#1826	ok
+nu-command-examples.json#1827	ok
+nu-command-examples.json#1828	ok
+nu-command-examples.json#1829	ok
+nu-command-examples.json#1830	ok
+nu-command-examples.json#1831	ok
+nu-command-examples.json#1832	ok
+nu-command-examples.json#1833	ok
+nu-command-examples.json#1834	ok
+nu-command-examples.json#1835	ok
+nu-command-examples.json#1836	ok
+nu-command-examples.json#1837	ok
+nu-command-examples.json#1838	ok
+nu-command-examples.json#1839	ok
+nu-command-examples.json#1840	ok
+nu-command-examples.json#1841	ok
+nu-command-examples.json#1842	ok
+nu-command-examples.json#1843	ok
+nu-command-examples.json#1844	ok
+nu-command-examples.json#1845	ok
+nu-command-examples.json#1846	ok
+nu-command-examples.json#1847	ok
+nu-command-examples.json#1848	ok
+nu-command-examples.json#1849	ok
+nu-command-examples.json#1850	ok
+nu-command-examples.json#1851	ok
+nu-command-examples.json#1852	ok
+nu-command-examples.json#1853	ok
+nu-command-examples.json#1854	ok
+nu-command-examples.json#1855	ok
+nu-command-examples.json#1856	ok
+nu-command-examples.json#1857	ok
+nu-command-examples.json#1858	ok
+nu-command-examples.json#1859	ok
+nu-command-examples.json#1860	ok
+nu-command-examples.json#1861	ok
+nu-command-examples.json#1862	ok
+nu-command-examples.json#1863	ok
+nu-command-examples.json#1864	ok
+nu-command-examples.json#1865	ok
+nu-command-examples.json#1866	ok
+nu-command-examples.json#1867	ok
+nu-command-examples.json#1868	ok
+nu-command-examples.json#1869	ok
+nu-command-examples.json#1870	ok
+nu-command-examples.json#1871	ok
+nu-command-examples.json#1872	ok
+nu-command-examples.json#1873	ok
+nu-command-examples.json#1874	ok
+nu-command-examples.json#1875	ok
+nu-command-examples.json#1876	ok
+nu-command-examples.json#1877	ok
+nu-command-examples.json#1878	ok
+nu-command-examples.json#1879	ok
+nu-command-examples.json#1880	ok
+nu-command-examples.json#1881	ok
+nu-command-examples.json#1882	ok
+nu-command-examples.json#1883	ok
+nu-command-examples.json#1884	ok
+nu-command-examples.json#1885	ok
+nu-command-examples.json#1886	ok
