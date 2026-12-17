@@ -209,7 +209,7 @@
  },
  {
   "origin": "crates/nu-cmd-extra/src/extra/filters/update_cells.rs",
-  "snippet": "[\n        [\"2021-04-16\", \"2021-06-10\", \"2021-09-18\", \"2021-10-15\", \"2021-11-16\", \"2021-11-17\", \"2021-11-18\"];\n        [          37,            0,            0,            0,           37,            0,            0]\n    ] | update cells -c [\"2021-11-18\", \"2021-11-17\"] { |value|\n            if $value == 0 {\n              \"\"\n            } else {\n              $value\n            }\n    }"
+  "snippet": "[\n        [\"2021-04-16\", \"2021-06-10\", \"2021-09-18\", \"2021-10-15\", \"2021-11-16\", \"2021-11-17\", \"2021-11-18\"];\n        [          37,            0,            0,            0,           37,            0,            0]\n    ] | update cells { |value|\n            if $value == 0 {\n              \"\"\n            } else {\n              $value\n            }\n    } \"2021-11-18\" \"2021-11-17\""
  },
  {
   "origin": "crates/nu-cmd-extra/src/extra/filters/update_cells.rs",
@@ -289,6 +289,10 @@
  },
  {
   "origin": "crates/nu-cmd-extra/src/extra/math/exp.rs",
+  "snippet": "0..2..4 | math exp | math round --precision 4"
+ },
+ {
+  "origin": "crates/nu-cmd-extra/src/extra/math/exp.rs",
   "snippet": "0 | math exp"
  },
  {
@@ -297,7 +301,15 @@
  },
  {
   "origin": "crates/nu-cmd-extra/src/extra/math/ln.rs",
+  "snippet": "1..3..5 | math ln | math round --precision 4"
+ },
+ {
+  "origin": "crates/nu-cmd-extra/src/extra/math/ln.rs",
   "snippet": "2.7182818 | math ln | math round --precision 4"
+ },
+ {
+  "origin": "crates/nu-cmd-extra/src/extra/math/sin.rs",
+  "snippet": "0..90..180 | math sin --degrees | math round --precision 4"
  },
  {
   "origin": "crates/nu-cmd-extra/src/extra/math/sin.rs",
@@ -532,6 +544,30 @@
   "snippet": "# Double numbers\n    @search-terms multiply times\n    def double []: [number -> number] { $in * 2 }"
  },
  {
+  "origin": "crates/nu-cmd-lang/src/core_commands/attr/structured.rs",
+  "snippet": "@structured [--porcelain] { lines | parse --regex '^(?<status>..) (?<file>.+)$' }\n    extern \"git status\" []\n    git status | where status =~ M | get file"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/attr/structured.rs",
+  "snippet": "@structured [--format=json] { from json }\n    extern \"pip list\" []\n    pip list | where name starts-with num"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/attr/structured.rs",
+  "snippet": "@structured [--json=v2] { from json | get formulae }\n    extern \"brew outdated\" []\n    brew outdated | where pinned == false | get name"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/attr/structured.rs",
+  "snippet": "@structured [-o json] { from json | get items }\n    extern \"kubectl get\" [resource: string, --namespace(-n): string]: nothing -> table\n    kubectl get pods | where status.phase != Running"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/attr/structured.rs",
+  "snippet": "@structured [--json] { complete | get stdout | from json }\n    extern \"npm outdated\" []\n    npm outdated | columns"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/attr/structured.rs",
+  "snippet": "@structured --pipe-only [--format=json] { from json }\n    extern \"pip list\" []\n    pip list"
+ },
+ {
   "origin": "crates/nu-cmd-lang/src/core_commands/break_.rs",
   "snippet": "loop { break }"
  },
@@ -692,12 +728,20 @@
   "snippet": "module spam {\n        export module eggs {\n            export def foo [] { \"foo\" }\n        }\n    }\n    use spam eggs\n    eggs foo"
  },
  {
+  "origin": "crates/nu-cmd-lang/src/core_commands/export_type.rs",
+  "snippet": "module geo {\n        export type Point = record<x: int, y: int>\n        export def origin []: nothing -> Point { {x: 0, y: 0} }\n    }\n    use geo [Point origin]\n    let p: Point = origin\n    $p.y"
+ },
+ {
   "origin": "crates/nu-cmd-lang/src/core_commands/export_use.rs",
   "snippet": "module spam { export def foo [] { \"foo\" } }\n    module eggs { export use spam foo }\n    use eggs foo\n    foo\n            "
  },
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/extern_.rs",
   "snippet": "extern echo [text: string]"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/extern_.rs",
+  "snippet": "extern --strict \"git status\" [--short(-s)]"
  },
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/for_.rs",
@@ -712,12 +756,24 @@
   "snippet": "for $it in (['bob' 'fred'] | enumerate) { print $\"($it.index) is ($it.item)\" }"
  },
  {
+  "origin": "crates/nu-cmd-lang/src/core_commands/for_.rs",
+  "snippet": "for {$index, $item} in (['bob' 'fred'] | enumerate) { print $\"($index) is ($item)\" }"
+ },
+ {
   "origin": "crates/nu-cmd-lang/src/core_commands/hide.rs",
   "snippet": "alias lll = ls -l; hide lll"
  },
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/hide.rs",
   "snippet": "def say-hi [] { echo 'Hi!' }; hide say-hi"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/hide.rs",
+  "snippet": "type Id = int; hide Id"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/hide.rs",
+  "snippet": "module spam { export def foo [] { \"foo\" } }; use spam *; hide spam"
  },
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/hide_env.rs",
@@ -765,6 +821,26 @@
  },
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/let_.rs",
+  "snippet": "let {$name, size: $bytes} = {name: 'a.txt', size: 10}; $bytes"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/let_.rs",
+  "snippet": "let [$first, ..$rest] = [1 2 3]; $rest"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/let_.rs",
+  "snippet": "let [{$user, $host}] = \"alice@example.com\" | parse \"{user}@{host}\"; $host"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/let_.rs",
+  "snippet": "let {$a, $b?, ..$rest} = {a: 1, c: 3}; {b: $b, rest: $rest}"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/let_.rs",
+  "snippet": "let {$host, $port = 8080} = {host: 'localhost'}; $port"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/let_.rs",
   "snippet": "ls | let files"
  },
  {
@@ -793,6 +869,10 @@
  },
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/match_.rs",
+  "snippet": "match 2.5 { 0..<1 => 'low', 1..<5 => 'middle', _ => 'high' }"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/match_.rs",
   "snippet": "match 42 { (40 + 2) => 'yes!' }"
  },
  {
@@ -806,6 +886,10 @@
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/match_.rs",
   "snippet": "match [1, 2, 3] { [$a, $b, $c] => { $a + $b + $c }, _ => 0 }"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/match_.rs",
+  "snippet": "match [1, 2, 3, 4] { [$first, ..$middle, $last] => $middle }"
  },
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/match_.rs",
@@ -857,7 +941,7 @@
  },
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/overlay/hide.rs",
-  "snippet": "overlay new spam\n    cd some-dir\n    overlay hide --keep-env [ PWD ] spam"
+  "snippet": "overlay new spam\n    $env.FOO = \"foo\"\n    overlay hide --keep-env [ FOO ] spam"
  },
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/overlay/list.rs",
@@ -930,6 +1014,18 @@
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/try_.rs",
   "snippet": "try { 1 / 0 } catch { |err| print $err.msg } finally { 'clean' }"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/type_.rs",
+  "snippet": "type Point = record<x: int, y: int>\n    def shift [p: Point]: nothing -> Point { {x: ($p.x + 1), y: $p.y} }\n    (shift {x: 1, y: 2}).x"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/type_.rs",
+  "snippet": "type Point = record<x: int, y: int>\n    type Segment = record<from: Point, to: Point>\n    def width [s: Segment]: nothing -> int { $s.to.x - $s.from.x }\n    width {from: {x: 1, y: 0}, to: {x: 4, y: 2}}"
+ },
+ {
+  "origin": "crates/nu-cmd-lang/src/core_commands/type_.rs",
+  "snippet": "type Color = string\n    def paint [color: Color@[red green blue]] { $\"painting it ($color)\" }\n    paint red"
  },
  {
   "origin": "crates/nu-cmd-lang/src/core_commands/use_.rs",
@@ -1153,6 +1249,10 @@
  },
  {
   "origin": "crates/nu-command/src/bytes/remove.rs",
+  "snippet": "0x[10 11 12 13] | bytes remove --end 0x[AA BB]"
+ },
+ {
+  "origin": "crates/nu-command/src/bytes/remove.rs",
   "snippet": "[[ColA ColB ColC]; [0x[11 12 13] 0x[14 15 16] 0x[17 18 19]]] | bytes remove 0x[11] ColA ColC"
  },
  {
@@ -1222,6 +1322,10 @@
  {
   "origin": "crates/nu-command/src/conversions/fill.rs",
   "snippet": "'' | fill --character '─' --width 10"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/fill.rs",
+  "snippet": "'u{65e5}u{672c}' | fill --character '.' --width 8"
  },
  {
   "origin": "crates/nu-command/src/conversions/fill.rs",
@@ -1337,11 +1441,35 @@
  },
  {
   "origin": "crates/nu-command/src/conversions/into/datetime.rs",
+  "snippet": "'April 18th, 2025 4:04 PM +05:30' | into datetime"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/datetime.rs",
+  "snippet": "'2025-04-18 04:04:32 America/New_York' | into datetime"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/datetime.rs",
+  "snippet": "'26-11-2026 05:00:00' | into datetime --offset 8"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/datetime.rs",
+  "snippet": "'tomorrow 10am' | into datetime"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/datetime.rs",
+  "snippet": "into datetime --formats"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/datetime.rs",
   "snippet": "'20210227_135540+0000' | into datetime --format '%Y%m%d_%H%M%S%z'"
  },
  {
   "origin": "crates/nu-command/src/conversions/into/datetime.rs",
   "snippet": "'16.11.1984 8:00 am' | into datetime --format '%d.%m.%Y %H:%M %P'"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/datetime.rs",
+  "snippet": "'2024-07-01 12:00' | into datetime --format '%Y-%m-%d %H:%M' --timezone Europe/Berlin"
  },
  {
   "origin": "crates/nu-command/src/conversions/into/datetime.rs",
@@ -1353,11 +1481,23 @@
  },
  {
   "origin": "crates/nu-command/src/conversions/into/datetime.rs",
+  "snippet": "1614434140123 | into datetime --unit ms"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/datetime.rs",
+  "snippet": "1614434140123 | into duration --unit ms | into datetime"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/datetime.rs",
   "snippet": "2021-02-27T13:55:40 | into datetime"
  },
  {
   "origin": "crates/nu-command/src/conversions/into/datetime.rs",
   "snippet": "{year: 2025, month: 3, day: 30, hour: 12, minute: 15, second: 59, timezone: '+02:00'} | into datetime"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/datetime.rs",
+  "snippet": "{year: 2025, month: 3, day: 29, hour: 12, minute: 33, timezone: 'America/New_York'} | into datetime"
  },
  {
   "origin": "crates/nu-command/src/conversions/into/datetime.rs",
@@ -1402,6 +1542,10 @@
  {
   "origin": "crates/nu-command/src/conversions/into/duration.rs",
   "snippet": "1.234 | into duration --unit sec"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/duration.rs",
+  "snippet": "' 15 ' | into duration --unit sec"
  },
  {
   "origin": "crates/nu-command/src/conversions/into/duration.rs",
@@ -1549,6 +1693,10 @@
  },
  {
   "origin": "crates/nu-command/src/conversions/into/record.rs",
+  "snippet": "2025-11-02T01:30-05:00[America/New_York] | into record"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/record.rs",
   "snippet": "2020-04-12T22:10:57+02:00 | into record | transpose | transpose -r"
  },
  {
@@ -1629,6 +1777,10 @@
  },
  {
   "origin": "crates/nu-command/src/conversions/into/string.rs",
+  "snippet": "-119sec | into string"
+ },
+ {
+  "origin": "crates/nu-command/src/conversions/into/string.rs",
   "snippet": "$.name | into string"
  },
  {
@@ -1688,6 +1840,30 @@
   "snippet": "open foo.db | schema"
  },
  {
+  "origin": "crates/nu-command/src/date/diff.rs",
+  "snippet": "2023-05-07T04:08:45+12:00 | date diff 2019-05-10T09:59:12+12:00"
+ },
+ {
+  "origin": "crates/nu-command/src/date/diff.rs",
+  "snippet": "2025-03-01T00:00:00Z | date diff 2025-01-15T12:00:00Z --largest day --smallest hour"
+ },
+ {
+  "origin": "crates/nu-command/src/date/diff.rs",
+  "snippet": "2025-03-01 | date diff 2025-01-01 --largest week --smallest day"
+ },
+ {
+  "origin": "crates/nu-command/src/date/diff.rs",
+  "snippet": "2025-01-01 | date diff 2025-03-01 --smallest day"
+ },
+ {
+  "origin": "crates/nu-command/src/date/diff.rs",
+  "snippet": "2025-03-09T12:00:00-04:00 | date diff 2025-03-08T12:00:00-05:00 --time-zone America/New_York --largest day --smallest hour"
+ },
+ {
+  "origin": "crates/nu-command/src/date/diff.rs",
+  "snippet": "2025-03-09T12:00:00-04:00 | date diff 2025-03-08T12:00:00-05:00 --largest day --smallest hour"
+ },
+ {
   "origin": "crates/nu-command/src/date/from_human.rs",
   "snippet": "'Today at 18:30' | date from-human"
  },
@@ -1744,6 +1920,10 @@
   "snippet": "date now | debug"
  },
  {
+  "origin": "crates/nu-command/src/date/now.rs",
+  "snippet": "date now | format date '%:Q'"
+ },
+ {
   "origin": "crates/nu-command/src/date/to_timezone.rs",
   "snippet": "date now | date to-timezone '+0500'"
  },
@@ -1754,6 +1934,10 @@
  {
   "origin": "crates/nu-command/src/date/to_timezone.rs",
   "snippet": "date now | date to-timezone US/Hawaii"
+ },
+ {
+  "origin": "crates/nu-command/src/date/to_timezone.rs",
+  "snippet": "2025-03-29T16:33:00Z | date to-timezone America/New_York"
  },
  {
   "origin": "crates/nu-command/src/date/to_timezone.rs",
@@ -1770,6 +1954,10 @@
  {
   "origin": "crates/nu-command/src/date/to_timezone.rs",
   "snippet": "[\"2020-10-10 10:00:00 +02:00\", \"2020-10-10 12:00:00 +02:00\"] | date to-timezone \"+0500\""
+ },
+ {
+  "origin": "crates/nu-command/src/date/utils.rs",
+  "snippet": "1744972472500000000"
  },
  {
   "origin": "crates/nu-command/src/debug/ast.rs",
@@ -1846,6 +2034,10 @@
  {
   "origin": "crates/nu-command/src/debug/metadata.rs",
   "snippet": "ls | metadata"
+ },
+ {
+  "origin": "crates/nu-command/src/debug/metadata.rs",
+  "snippet": "[1] | each {|x| metadata $x } | columns"
  },
  {
   "origin": "crates/nu-command/src/debug/metadata_access.rs",
@@ -1956,6 +2148,14 @@
   "snippet": "some | pipeline | or | variable | debug --raw; view span 1 2"
  },
  {
+  "origin": "crates/nu-command/src/env/config/config_default.rs",
+  "snippet": "config default | get menus | first | get name"
+ },
+ {
+  "origin": "crates/nu-command/src/env/config/config_default.rs",
+  "snippet": "$env.config.keybindings = (config default).keybindings; $env.config.keybindings ++= [{ name: my_binding, modifier: control, keycode: char_t, mode: emacs, event: { send: clearscreen } }]"
+ },
+ {
   "origin": "crates/nu-command/src/env/config/config_env.rs",
   "snippet": "config env"
  },
@@ -2005,7 +2205,15 @@
  },
  {
   "origin": "crates/nu-command/src/env/load_env.rs",
-  "snippet": "$env.ENV_CONVERSIONS = {MY_ENV_VAR: {from_string: { split row ':' }}}; load-env {MY_ENV_VAR: 'foo:bar'}; $env.ENV_CONVERSIONS = $env.ENV_CONVERSIONS; $env.MY_ENV_VAR"
+  "snippet": "load-env {config: {show_banner: false}}; $env.config.show_banner"
+ },
+ {
+  "origin": "crates/nu-command/src/env/load_env.rs",
+  "snippet": "$env.ENV_CONVERSIONS = {MY_ENV_VAR: {from_string: { split row ':' }}}; load-env {MY_ENV_VAR: 'foo:bar'}; $env.MY_ENV_VAR"
+ },
+ {
+  "origin": "crates/nu-command/src/env/load_env.rs",
+  "snippet": "$env.ENV_CONVERSIONS = {MY_ENV_VAR: {from_string: { split row ':' }}}; load-env --no-convert {MY_ENV_VAR: 'foo:bar'}; $env.MY_ENV_VAR"
  },
  {
   "origin": "crates/nu-command/src/env/source_env.rs",
@@ -2018,6 +2226,18 @@
  {
   "origin": "crates/nu-command/src/env/with_env.rs",
   "snippet": "with-env {X: \"Y\", W: \"Z\"} { [$env.X $env.W] }"
+ },
+ {
+  "origin": "crates/nu-command/src/env/with_env.rs",
+  "snippet": "with-env {config: {float_precision: 4}} { $env.config.float_precision }"
+ },
+ {
+  "origin": "crates/nu-command/src/env/with_env.rs",
+  "snippet": "$env.ENV_CONVERSIONS = {MY_ENV_VAR: {from_string: { split row ':' }}}; with-env {MY_ENV_VAR: 'foo:bar'} { $env.MY_ENV_VAR }"
+ },
+ {
+  "origin": "crates/nu-command/src/env/with_env.rs",
+  "snippet": "$env.ENV_CONVERSIONS = {MY_ENV_VAR: {from_string: { split row ':' }}}; with-env --no-convert {MY_ENV_VAR: 'foo:bar'} { $env.MY_ENV_VAR }"
  },
  {
   "origin": "crates/nu-command/src/experimental/is_admin.rs",
@@ -2076,6 +2296,10 @@
   "snippet": "job spawn { sleep 5sec; rm evidence.pdf }"
  },
  {
+  "origin": "crates/nu-command/src/experimental/job_spawn.rs",
+  "snippet": "job spawn --auto-kill { loop { sleep 1sec } }"
+ },
+ {
   "origin": "crates/nu-command/src/experimental/job_unfreeze.rs",
   "snippet": "job unfreeze"
  },
@@ -2101,11 +2325,19 @@
  },
  {
   "origin": "crates/nu-command/src/filesystem/cd.rs",
+  "snippet": "cd d:"
+ },
+ {
+  "origin": "crates/nu-command/src/filesystem/cd.rs",
   "snippet": "/home"
  },
  {
   "origin": "crates/nu-command/src/filesystem/du.rs",
   "snippet": "du"
+ },
+ {
+  "origin": "crates/nu-command/src/filesystem/du.rs",
+  "snippet": "du | where apparent >= 1MB"
  },
  {
   "origin": "crates/nu-command/src/filesystem/glob.rs",
@@ -2129,7 +2361,7 @@
  },
  {
   "origin": "crates/nu-command/src/filesystem/glob.rs",
-  "snippet": "glob <a*:3>"
+  "snippet": "glob \"{src,tests}/**/*.rs\""
  },
  {
   "origin": "crates/nu-command/src/filesystem/glob.rs",
@@ -2138,6 +2370,10 @@
  {
   "origin": "crates/nu-command/src/filesystem/glob.rs",
   "snippet": "glob \"[A-Z]*\" --no-file --no-symlink"
+ },
+ {
+  "origin": "crates/nu-command/src/filesystem/glob.rs",
+  "snippet": "glob --relative-paths subdir/*.txt"
  },
  {
   "origin": "crates/nu-command/src/filesystem/glob.rs",
@@ -2190,6 +2426,14 @@
  {
   "origin": "crates/nu-command/src/filesystem/idx/init.rs",
   "snippet": "idx init . --no-watch"
+ },
+ {
+  "origin": "crates/nu-command/src/filesystem/idx/load.rs",
+  "snippet": "idx load project-index.fff project"
+ },
+ {
+  "origin": "crates/nu-command/src/filesystem/idx/save.rs",
+  "snippet": "idx init project --wait; idx save project-index.fff"
  },
  {
   "origin": "crates/nu-command/src/filesystem/idx/search.rs",
@@ -2269,7 +2513,7 @@
  },
  {
   "origin": "crates/nu-command/src/filesystem/ls.rs",
-  "snippet": "ls -as ~ | where type == dir and modified < ((date now) - 7day)"
+  "snippet": "ls -as ~ | where type == dir and modified older-than 7day"
  },
  {
   "origin": "crates/nu-command/src/filesystem/ls.rs",
@@ -2306,6 +2550,10 @@
  {
   "origin": "crates/nu-command/src/filesystem/open.rs",
   "snippet": "open myfile.json --raw"
+ },
+ {
+  "origin": "crates/nu-command/src/filesystem/open.rs",
+  "snippet": "open --raw first.txt second.txt"
  },
  {
   "origin": "crates/nu-command/src/filesystem/open.rs",
@@ -2425,6 +2673,10 @@
  },
  {
   "origin": "crates/nu-command/src/filesystem/ucp.rs",
+  "snippet": "cp -lr dir_a dir_b"
+ },
+ {
+  "origin": "crates/nu-command/src/filesystem/ucp.rs",
   "snippet": "cp myfile ...."
  },
  {
@@ -2462,6 +2714,10 @@
  {
   "origin": "crates/nu-command/src/filesystem/umv.rs",
   "snippet": "mv -v before.txt after.txt"
+ },
+ {
+  "origin": "crates/nu-command/src/filesystem/umv.rs",
+  "snippet": "mv --exact replacement existing-target-dir"
  },
  {
   "origin": "crates/nu-command/src/filesystem/utouch.rs",
@@ -2653,6 +2909,10 @@
  },
  {
   "origin": "crates/nu-command/src/filters/compact.rs",
+  "snippet": "[{labels: {c: 1}} {labels: {c: null}}] | compact labels.c"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/compact.rs",
   "snippet": "[1, null, 2] | compact"
  },
  {
@@ -2772,6 +3032,10 @@
   "snippet": "[0,1,2,3,4,5] | drop nth 3.."
  },
  {
+  "origin": "crates/nu-command/src/filters/drop/nth.rs",
+  "snippet": "[0,1,2,3,4,5] | drop nth 1..-2"
+ },
+ {
   "origin": "crates/nu-command/src/filters/each.rs",
   "snippet": "[1 2 3] | each {|e| 2 * $e }"
  },
@@ -2786,6 +3050,10 @@
  {
   "origin": "crates/nu-command/src/filters/each.rs",
   "snippet": "[1 2 3] | enumerate | each {|e| if $e.item == 2 { $\"found 2 at ($e.index)!\"} }"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/each.rs",
+  "snippet": "[1 2 3] | enumerate | each {|{$index, $item}| $\"($index): ($item)\" }"
  },
  {
   "origin": "crates/nu-command/src/filters/each.rs",
@@ -2814,26 +3082,6 @@
  {
   "origin": "crates/nu-command/src/filters/every.rs",
   "snippet": "[1 2 3 4 5] | every 2 --skip"
- },
- {
-  "origin": "crates/nu-command/src/filters/filter.rs",
-  "snippet": "[1 2] | filter {|x| $x > 1}"
- },
- {
-  "origin": "crates/nu-command/src/filters/filter.rs",
-  "snippet": "[{a: 1} {a: 2}] | filter {|x| $x.a > 1}"
- },
- {
-  "origin": "crates/nu-command/src/filters/filter.rs",
-  "snippet": "let cond = {|x| $x.a > 1}; [{a: 1} {a: 2}] | filter $cond"
- },
- {
-  "origin": "crates/nu-command/src/filters/filter.rs",
-  "snippet": "9..13 | filter {|el| $el mod 2 != 0}"
- },
- {
-  "origin": "crates/nu-command/src/filters/filter.rs",
-  "snippet": "let a = {$in > 3}; [1, 2, 5, 6] | filter $a"
  },
  {
   "origin": "crates/nu-command/src/filters/find.rs",
@@ -2896,12 +3144,36 @@
   "snippet": "'hello world hello' | find --rfind hello"
  },
  {
+  "origin": "crates/nu-command/src/filters/find.rs",
+  "snippet": "'abc abc' | find --only-matching ab"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/find.rs",
+  "snippet": "'abc abc' | find --only-matching --rfind ab"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/find.rs",
+  "snippet": "'ABC' | find --only-matching --ignore-case a"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/find.rs",
+  "snippet": "[5 35] | find --only-matching 5"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/find.rs",
+  "snippet": "[[name desc]; [foo bar]] | find --only-matching --columns [name] bar"
+ },
+ {
   "origin": "crates/nu-command/src/filters/first.rs",
   "snippet": "[1 2 3] | first"
  },
  {
   "origin": "crates/nu-command/src/filters/first.rs",
   "snippet": "[1 2 3] | first 2"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/first.rs",
+  "snippet": "0x[01 23 45] | first"
  },
  {
   "origin": "crates/nu-command/src/filters/first.rs",
@@ -2945,6 +3217,10 @@
  },
  {
   "origin": "crates/nu-command/src/filters/get.rs",
+  "snippet": "[0 1 2] | get"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/get.rs",
   "snippet": "[{A: A0}] | get A"
  },
  {
@@ -2958,6 +3234,26 @@
  {
   "origin": "crates/nu-command/src/filters/get.rs",
   "snippet": "[{A: A0}] | get 0.A"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/get.rs",
+  "snippet": "[[a b c]; [1 2 3]] | get ...[a c]"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/get.rs",
+  "snippet": "let cols = [a b]; [{a: 1, b: 2, c: 3}] | get ...$cols"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/get.rs",
+  "snippet": "let cols = [a]; [{a: 1, b: 2}] | get ...$cols"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/get.rs",
+  "snippet": "let cols = []; [{a: 1, b: 2}] | get ...$cols"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/get.rs",
+  "snippet": "let paths = [$.a.b]; {a: {b: 1}} | get ...$paths"
  },
  {
   "origin": "crates/nu-command/src/filters/get.rs",
@@ -2997,11 +3293,19 @@
  },
  {
   "origin": "crates/nu-command/src/filters/group_by.rs",
+  "snippet": "[{n: 1} {n: 2} {n: 1}] | group-by n --to-table"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/group_by.rs",
   "snippet": "['1' '3' '1' '3' '2' '1' '1'] | group-by --to-table"
  },
  {
   "origin": "crates/nu-command/src/filters/group_by.rs",
   "snippet": "[true \"true\" false \"false\"] | group-by"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/group_by.rs",
+  "snippet": "[true \"true\" false \"false\"] | group-by --to-table"
  },
  {
   "origin": "crates/nu-command/src/filters/group_by.rs",
@@ -3022,6 +3326,10 @@
  {
   "origin": "crates/nu-command/src/filters/headers.rs",
   "snippet": "\"a b c|1 2 3|1 2 3 4\" | split row \"|\" | split column \" \" | headers"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/headers.rs",
+  "snippet": "[[a b c]; [x x x] [1 2 3]] | headers"
  },
  {
   "origin": "crates/nu-command/src/filters/insert.rs",
@@ -3120,12 +3428,24 @@
   "snippet": "[{id: 1 x: 10}] | join --prefix r_ [{id: 1 x: 20}] id"
  },
  {
+  "origin": "crates/nu-command/src/filters/join.rs",
+  "snippet": "[{id: 1 x: 10}, {id: 2 x: 9}] | join --anti [{id: 1}] id"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/join.rs",
+  "snippet": "[{id: 1 x: 10}] | join --left ([{y: 20}] | default null id) id"
+ },
+ {
   "origin": "crates/nu-command/src/filters/last.rs",
   "snippet": "[1,2,3] | last 2"
  },
  {
   "origin": "crates/nu-command/src/filters/last.rs",
   "snippet": "[1,2,3] | last"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/last.rs",
+  "snippet": "0x[01 23 45] | last"
  },
  {
   "origin": "crates/nu-command/src/filters/last.rs",
@@ -3142,6 +3462,10 @@
  {
   "origin": "crates/nu-command/src/filters/length.rs",
   "snippet": "[1 2 3 4 5] | length"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/length.rs",
+  "snippet": "1..10 | length"
  },
  {
   "origin": "crates/nu-command/src/filters/length.rs",
@@ -3373,6 +3697,10 @@
  },
  {
   "origin": "crates/nu-command/src/filters/reverse.rs",
+  "snippet": "1..4 | reverse"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/reverse.rs",
   "snippet": "[{a: 1} {a: 2}] | reverse"
  },
  {
@@ -3458,6 +3786,14 @@
  {
   "origin": "crates/nu-command/src/filters/slice.rs",
   "snippet": "[0,1,2,3,4,5] | slice (-3)..-2"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/slice.rs",
+  "snippet": "[a b c d e f] | slice 0..2..5"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/slice.rs",
+  "snippet": "[a b c d e] | slice 1..3 | reverse"
  },
  {
   "origin": "crates/nu-command/src/filters/sort.rs",
@@ -3589,7 +3925,7 @@
  },
  {
   "origin": "crates/nu-command/src/filters/tee.rs",
-  "snippet": "10000 | tee { 1..$in | print } | $in * 5"
+  "snippet": "100 | tee { 1..$in | print } | $in * 5"
  },
  {
   "origin": "crates/nu-command/src/filters/transpose.rs",
@@ -3634,6 +3970,10 @@
  {
   "origin": "crates/nu-command/src/filters/uniq.rs",
   "snippet": "['hello' 'goodbye' 'Hello'] | uniq --ignore-case"
+ },
+ {
+  "origin": "crates/nu-command/src/filters/uniq.rs",
+  "snippet": "['Hello' 'HELLO' 'hello'] | uniq --ignore-case --keep-last"
  },
  {
   "origin": "crates/nu-command/src/filters/uniq.rs",
@@ -3733,7 +4073,7 @@
  },
  {
   "origin": "crates/nu-command/src/filters/where_.rs",
-  "snippet": "ls | where modified >= (date now) - 2wk"
+  "snippet": "ls | where modified newer-than 2wk"
  },
  {
   "origin": "crates/nu-command/src/filters/where_.rs",
@@ -3805,6 +4145,14 @@
  },
  {
   "origin": "crates/nu-command/src/formats/from/csv.rs",
+  "snippet": "\"ColA,ColB\n1,2.5\" | from csv --infer"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/from/csv.rs",
+  "snippet": "open --raw data.csv | from csv --infer"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/from/csv.rs",
   "snippet": "\"ColA,ColB\n1,2\n3,4,5\n6\" | from csv --flexible"
  },
  {
@@ -3830,6 +4178,22 @@
  {
   "origin": "crates/nu-command/src/formats/from/csv.rs",
   "snippet": "open data.txt | from csv --trim fields"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/from/dotenv.rs",
+  "snippet": "\"PORT=8080\nexport NAME='my app'\n# a comment\nGREETING=\\\"hello ${NAME}\\\"\" | from dotenv"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/from/dotenv.rs",
+  "snippet": "\"URL=http://${APP_HOST:-localhost}:8080\" | from dotenv"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/from/dotenv.rs",
+  "snippet": "open .env"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/from/dotenv.rs",
+  "snippet": "open .env | load-env"
  },
  {
   "origin": "crates/nu-command/src/formats/from/json.rs",
@@ -3932,6 +4296,10 @@
   "snippet": "'# Title' | from md --verbose | get 0.type"
  },
  {
+  "origin": "crates/nu-command/src/formats/from/md.rs",
+  "snippet": "[{a: 1, b: 2}, {a: 3, b: 4}] | to md | from md --verbose\n    | where type == table_cell\n    | group-by attrs.row | values\n    | each {get children | each {get attrs.value | str join} | wrap cell | transpose -id}\n    | headers"
+ },
+ {
   "origin": "crates/nu-command/src/formats/from/msgpack.rs",
   "snippet": "0x[93A3666F6F2AC2] | from msgpack"
  },
@@ -3989,6 +4357,14 @@
  },
  {
   "origin": "crates/nu-command/src/formats/from/tsv.rs",
+  "snippet": "\"ColA\tColB\n1\t2.5\" | from tsv --infer"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/from/tsv.rs",
+  "snippet": "open --raw data.tsv | from tsv --infer"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/from/tsv.rs",
   "snippet": "\"value 1\nvalue 2\tdescription 2\" | from tsv --flexible --noheaders"
  },
  {
@@ -4028,6 +4404,10 @@
   "snippet": "'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<note>\n  <remember>Event</remember>\n</note>' | from xml"
  },
  {
+  "origin": "crates/nu-command/src/formats/from/xml.rs",
+  "snippet": "'<root xmlns:dc=\"http://purl.org/dc/elements/1.1/\"><dc:title>Note</dc:title></root>' | from xml --namespaces"
+ },
+ {
   "origin": "crates/nu-command/src/formats/to/csv.rs",
   "snippet": "[[foo bar]; [1 2]] | to csv"
  },
@@ -4042,6 +4422,26 @@
  {
   "origin": "crates/nu-command/src/formats/to/csv.rs",
   "snippet": "[[foo bar baz]; [1 2 3]] | to csv --columns [baz foo]"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/to/csv.rs",
+  "snippet": "[[foo]; ['a,b']] | to csv --quote '|'"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/to/csv.rs",
+  "snippet": "[[foo]; ['say \"hi\"']] | to csv --escape '\\'"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/to/dotenv.rs",
+  "snippet": "{PORT: 8080, NAME: 'my app', GREETING: \"it's\"} | to dotenv"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/to/dotenv.rs",
+  "snippet": "{URL: 'http://${HOST}/', NOTE: \"two\\nlines\"} | to dotenv | from dotenv"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/to/dotenv.rs",
+  "snippet": "{PORT: 8080, NAME: 'my app'} | save .env"
  },
  {
   "origin": "crates/nu-command/src/formats/to/json.rs",
@@ -4242,6 +4642,14 @@
  {
   "origin": "crates/nu-command/src/formats/to/tsv.rs",
   "snippet": "[[foo bar baz]; [1 2 3]] | to tsv --columns [baz foo]"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/to/tsv.rs",
+  "snippet": "[[foo]; ['say \"hi\"']] | to tsv --escape '\\'"
+ },
+ {
+  "origin": "crates/nu-command/src/formats/to/tsv.rs",
+  "snippet": "[[foo]; [\"a\\tb\"]] | to tsv --quote '|'"
  },
  {
   "origin": "crates/nu-command/src/formats/to/xml.rs",
@@ -4705,11 +5113,23 @@
  },
  {
   "origin": "crates/nu-command/src/math/sum.rs",
+  "snippet": "[] | prepend 0 | math sum"
+ },
+ {
+  "origin": "crates/nu-command/src/math/sum.rs",
   "snippet": "ls | get size | math sum"
  },
  {
   "origin": "crates/nu-command/src/math/sum.rs",
+  "snippet": "ls | math sum size"
+ },
+ {
+  "origin": "crates/nu-command/src/math/sum.rs",
   "snippet": "[[a b]; [1 2] [3 4]] | math sum"
+ },
+ {
+  "origin": "crates/nu-command/src/math/sum.rs",
+  "snippet": "[[name a b]; [x 1 2] [y 3 4]] | math sum a"
  },
  {
   "origin": "crates/nu-command/src/math/sum.rs",
@@ -4742,6 +5162,10 @@
  {
   "origin": "crates/nu-command/src/math/variance.rs",
   "snippet": "[1KB 3KB] | math variance"
+ },
+ {
+  "origin": "crates/nu-command/src/math/variance.rs",
+  "snippet": "[506250000.0 506250001.0] | math variance"
  },
  {
   "origin": "crates/nu-command/src/matrix/add.rs",
@@ -4969,6 +5393,10 @@
  },
  {
   "origin": "crates/nu-command/src/misc/unlet.rs",
+  "snippet": "const x = 1; def f [] { $x }; unlet $x; f"
+ },
+ {
+  "origin": "crates/nu-command/src/misc/unlet.rs",
   "snippet": "unlet $nu"
  },
  {
@@ -5058,6 +5486,14 @@
  {
   "origin": "crates/nu-command/src/network/http/http_.rs",
   "snippet": "http get https://www.example.com"
+ },
+ {
+  "origin": "crates/nu-command/src/network/http/http_.rs",
+  "snippet": "let method = 'put'; http --method $method https://www.example.com 'body'"
+ },
+ {
+  "origin": "crates/nu-command/src/network/http/http_.rs",
+  "snippet": "{name: 'updated'} | to json | http --method patch https://www.example.com"
  },
  {
   "origin": "crates/nu-command/src/network/http/options.rs",
@@ -5240,12 +5676,20 @@
   "snippet": "{\n        \"scheme\": \"http\",\n        \"host\": \"www.pixiv.net\",\n        \"port\": \"1234\",\n        \"path\": \"user\",\n        \"fragment\": \"frag\"\n    } | url join"
  },
  {
+  "origin": "crates/nu-command/src/network/url/join.rs",
+  "snippet": "{scheme: 'https', host: 'example.org', path: '/docs', fragment: '##intro'} | url join"
+ },
+ {
   "origin": "crates/nu-command/src/network/url/parse.rs",
   "snippet": "'http://user123:pass567@www.example.com:8081/foo/bar?param1=section&p2=&f[name]=vldc&f[no]=42#hello' | url parse"
  },
  {
   "origin": "crates/nu-command/src/network/url/parse.rs",
   "snippet": "\"../images/logo.png\" | url parse --base \"https://example.com/products/item1\""
+ },
+ {
+  "origin": "crates/nu-command/src/network/url/parse.rs",
+  "snippet": "[[url]; ['https://example.com/a']] | url parse url"
  },
  {
   "origin": "crates/nu-command/src/network/url/split_query.rs",
@@ -5629,7 +6073,7 @@
  },
  {
   "origin": "crates/nu-command/src/platform/kill.rs",
-  "snippet": "ps | sort-by mem | last | kill $in.pid"
+  "snippet": "ps | compact mem | sort-by mem | last | kill $in.pid"
  },
  {
   "origin": "crates/nu-command/src/platform/kill.rs",
@@ -5776,6 +6220,10 @@
   "snippet": "random int (-10)..10"
  },
  {
+  "origin": "crates/nu-command/src/random/int.rs",
+  "snippet": "random int 0..2..10"
+ },
+ {
   "origin": "crates/nu-command/src/random/pass.rs",
   "snippet": "random pass"
  },
@@ -5818,6 +6266,78 @@
  {
   "origin": "crates/nu-command/src/random/uuid.rs",
   "snippet": "random uuid -v 7"
+ },
+ {
+  "origin": "crates/nu-command/src/record/apply.rs",
+  "snippet": "{name: ' alice ', age: '42'} | record apply {name: {str trim}, age: {into int}}"
+ },
+ {
+  "origin": "crates/nu-command/src/record/apply.rs",
+  "snippet": "{server: {host: localhost, port: '8080'}} | record apply {server: {port: {into int}}}"
+ },
+ {
+  "origin": "crates/nu-command/src/record/apply.rs",
+  "snippet": "{a: 1} | record apply {a: {|x| $x + 1}, b: {|x| $x * 2}}"
+ },
+ {
+  "origin": "crates/nu-command/src/record/apply.rs",
+  "snippet": "[{name: a, size: '1'} {name: b, size: '2'}] | record apply {size: {into int}}"
+ },
+ {
+  "origin": "crates/nu-command/src/record/each.rs",
+  "snippet": "{a: 1, b: 2} | record each {|key, value| {($key | str uppercase): ($value * 10)}}"
+ },
+ {
+  "origin": "crates/nu-command/src/record/each.rs",
+  "snippet": "{a: x, b: y} | record each {|key, value| [$value $key]}"
+ },
+ {
+  "origin": "crates/nu-command/src/record/each.rs",
+  "snippet": "{user: ' alice ', password: secret} | record each {|key, value| if $key != password { {$key: ($value | str trim)} } }"
+ },
+ {
+  "origin": "crates/nu-command/src/record/each.rs",
+  "snippet": "[{Name: a, Size: 1} {Name: b, Size: 2}] | record each {|key, value| {($key | str lowercase): $value}}"
+ },
+ {
+  "origin": "crates/nu-command/src/record/walk.rs",
+  "snippet": "{a: 1, b: {c: 2, d: [3, 4]}} | record walk {|value| $value * 10}"
+ },
+ {
+  "origin": "crates/nu-command/src/record/walk.rs",
+  "snippet": "{user: alice, auth: {password: abc, expires: 2026}} | record walk {|value, path| if ($path | to text) =~ password { '***' } else { $value } }"
+ },
+ {
+  "origin": "crates/nu-command/src/record/walk.rs",
+  "snippet": "{a: {value: 1}, b: {c: {value: {value: 2}}}} | record walk --containers {|value| match $value { {value: $x} if ($value | columns) == [value] => $x, _ => $value } }"
+ },
+ {
+  "origin": "crates/nu-command/src/record/walk.rs",
+  "snippet": "{tags: [c a b], nested: {ids: [3 1 2]}} | record walk --no-lists {|value| if ($value | describe) starts-with list { $value | sort } else { $value } }"
+ },
+ {
+  "origin": "crates/nu-command/src/record/walk.rs",
+  "snippet": "[{a: 1, b: {c: 2}} {a: 3, b: {c: 4}}] | record walk {|value| $value * 2}"
+ },
+ {
+  "origin": "crates/nu-command/src/record/where_.rs",
+  "snippet": "{a: 1, b: 2, c: 3} | record where value > 1"
+ },
+ {
+  "origin": "crates/nu-command/src/record/where_.rs",
+  "snippet": "{NU_LOG: debug, HOME: /home/me, NU_THEME: dark} | record where key starts-with NU_"
+ },
+ {
+  "origin": "crates/nu-command/src/record/where_.rs",
+  "snippet": "{a: 1, b: 2, c: 3} | record where {|key, value| $value > 1}"
+ },
+ {
+  "origin": "crates/nu-command/src/record/where_.rs",
+  "snippet": "{name: app, desc: '', tags: []} | record where --values { is-not-empty }"
+ },
+ {
+  "origin": "crates/nu-command/src/record/where_.rs",
+  "snippet": "[{a: 1, b: ''} {a: '', b: 2}] | record where --values { is-not-empty }"
  },
  {
   "origin": "crates/nu-command/src/semver/bump.rs",
@@ -5986,6 +6506,54 @@
  {
   "origin": "crates/nu-command/src/strings/ansi/link.rs",
   "snippet": "[[url text]; [https://example.com Text]] | ansi link url"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "$'(ansi reset)(ansi reset)(ansi red)hi(ansi reset)' | ansi opt"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "^ls --color=always | ansi opt"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "$'(ansi reset)(ansi reset)(ansi red)hi(ansi reset)' | ansi opt --show"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "\"\\e[0m\\e[31mfoo \\e[0m \\e[31mbar\\e[0m\" | ansi opt --visual --show"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "'────────' | ansi opt --rep --show"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "\"\\e[0m\\e[31m──── \\e[0m \\e[31m────\\e[0m\" | ansi opt --visual --rep --show"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "$'(ansi reset)(ansi reset)(ansi red)hi(ansi reset)' | ansi opt --compat --show"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "$'(ansi reset)(ansi reset)(ansi red)hi(ansi reset)' | ansi opt --stats | get input output saved"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "$'(ansi reset)(ansi reset)(ansi red)hi(ansi reset)' | ansi opt --diff"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "$'(ansi reset)(ansi reset)(ansi red)hi(ansi reset)' | ansi opt --explain"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "^ls --color=always | ansi opt --hotspot | sort-by escapes_in --reverse | first 5"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/ansi/opt.rs",
+  "snippet": "open --raw capture.ansi | ansi opt --html | save report.html"
  },
  {
   "origin": "crates/nu-command/src/strings/ansi/strip.rs",
@@ -6205,7 +6773,19 @@
  },
  {
   "origin": "crates/nu-command/src/strings/detect_type.rs",
+  "snippet": "'5ns' | detect type"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/detect_type.rs",
   "snippet": "'not-a-number' | detect type"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/detect_type.rs",
+  "snippet": "' 42' | detect type"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/detect_type.rs",
+  "snippet": "'9223372036854775808' | detect type"
  },
  {
   "origin": "crates/nu-command/src/strings/encode_decode/decode.rs",
@@ -6713,19 +7293,35 @@
  },
  {
   "origin": "crates/nu-command/src/strings/str_/substring.rs",
-  "snippet": " 'good nushell' | str substring 5..11"
+  "snippet": "'good nushell' | str substring 5..11"
  },
  {
   "origin": "crates/nu-command/src/strings/str_/substring.rs",
-  "snippet": " '🇯🇵ほげ ふが ぴよ' | str substring --grapheme-clusters 4..5"
+  "snippet": "'🇯🇵ほげ ふが ぴよ' | str substring --grapheme-clusters 4..5"
  },
  {
   "origin": "crates/nu-command/src/strings/str_/substring.rs",
-  "snippet": " 'good nushell' | str substring 5..-2"
+  "snippet": "'good nushell' | str substring 5..-2"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/str_/substring.rs",
+  "snippet": "{ name: 'Paul Smith', number: 13 } | str substring 0..3 name"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/str_/substring.rs",
+  "snippet": "[{name: 'Alice', age: 24}, {name: 'Robert', age: 23}] | str substring 0..2 name"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/str_/substring.rs",
+  "snippet": "['good nushell' 'hello world'] | str substring 0..3"
  },
  {
   "origin": "crates/nu-command/src/strings/str_/trim/trim_.rs",
   "snippet": "'Nu shell ' | str trim"
+ },
+ {
+  "origin": "crates/nu-command/src/strings/str_/trim/trim_.rs",
+  "snippet": "\"\\u{a0}Nu shell\\u{3000}\" | str trim"
  },
  {
   "origin": "crates/nu-command/src/strings/str_/trim/trim_.rs",
@@ -6756,6 +7352,26 @@
   "snippet": "exec nautilus"
  },
  {
+  "origin": "crates/nu-command/src/system/generate_completions/mod.rs",
+  "snippet": "let dir = $nu.user-autoload-dirs | first; mkdir $dir; generate completions git | save --force ($dir | path join git.nu)"
+ },
+ {
+  "origin": "crates/nu-command/src/system/generate_completions/mod.rs",
+  "snippet": "generate completions 'cargo build' --source help"
+ },
+ {
+  "origin": "crates/nu-command/src/system/generate_completions/mod.rs",
+  "snippet": "generate completions git --source all"
+ },
+ {
+  "origin": "crates/nu-command/src/system/generate_completions/mod.rs",
+  "snippet": "'  -s, --short   show status concisely' | generate completions 'git status' --source help"
+ },
+ {
+  "origin": "crates/nu-command/src/system/generate_completions/mod.rs",
+  "snippet": "\"  -s, --short  show status concisely\\n  -h, --help   show help\" | generate completions 'git status' --source help --tool-help"
+ },
+ {
   "origin": "crates/nu-command/src/system/nu_check.rs",
   "snippet": "nu-check script.nu"
  },
@@ -6780,16 +7396,28 @@
   "snippet": "$'two(char nl)lines' | nu-check "
  },
  {
+  "origin": "crates/nu-command/src/system/nu_check_examples.rs",
+  "snippet": "nu-check examples std/iter"
+ },
+ {
+  "origin": "crates/nu-command/src/system/nu_check_examples.rs",
+  "snippet": "nu-check examples mymodule.nu | where status != pass"
+ },
+ {
   "origin": "crates/nu-command/src/system/ps.rs",
   "snippet": "ps"
  },
  {
   "origin": "crates/nu-command/src/system/ps.rs",
-  "snippet": "ps | sort-by mem | last 5"
+  "snippet": "ps | compact mem | sort-by mem | last 5"
  },
  {
   "origin": "crates/nu-command/src/system/ps.rs",
-  "snippet": "ps | sort-by cpu | last 3"
+  "snippet": "ps | compact cpu | sort-by cpu | last 3"
+ },
+ {
+  "origin": "crates/nu-command/src/system/ps.rs",
+  "snippet": "ps | compact cpu_time | sort-by cpu_time | last 3"
  },
  {
   "origin": "crates/nu-command/src/system/ps.rs",
@@ -6914,5 +7542,9 @@
  {
   "origin": "crates/nu-command/src/viewers/table.rs",
   "snippet": "[[a b]; [1 2] [3 [4 4]]] | table -i false"
+ },
+ {
+  "origin": "crates/nu-command/src/viewers/table.rs",
+  "snippet": "[[a b]; [1 2] [3 4]] | table --no-headers"
  }
 ]

@@ -8,7 +8,7 @@ use std::fmt;
 
 use miette::Diagnostic;
 use nu_protocol::{
-    ParseError, Span, Type, Value,
+    ParseError, ParseWarning, Span, Type, Value,
     engine::{EngineState, StateWorkingSet},
 };
 
@@ -118,6 +118,9 @@ fn add_lib_dirs_constant(engine_state: &mut EngineState) {
 
 /// Parse `source` as a script, as `nu-check` does, and report the first parse error.
 ///
+/// As in `nu-check`, an error in the code of an `@example`, which nu-parser reports only as a
+/// warning so that the command still loads, counts when there is no other error.
+///
 /// # Arguments
 ///
 /// * `engine_state` - The engine from [`engine`]; it is only read, so one engine can serve
@@ -139,10 +142,23 @@ fn add_lib_dirs_constant(engine_state: &mut EngineState) {
 pub fn verdict(engine_state: &EngineState, name: &str, source: &[u8]) -> Verdict {
     let mut working_set = StateWorkingSet::new(engine_state);
     nu_parser::parse(&mut working_set, Some(name), source, false);
-    working_set
-        .parse_errors
-        .first()
-        .map_or(Verdict::Ok, Verdict::from_error)
+    first_failure(&working_set).map_or(Verdict::Ok, Verdict::from_error)
+}
+
+/// The error `nu-check` fails on: the first parse error, or else the first error in an
+/// `@example`.
+fn first_failure<'a>(working_set: &'a StateWorkingSet) -> Option<&'a ParseError> {
+    working_set.parse_errors.first().or_else(|| {
+        working_set
+            .parse_warnings
+            .iter()
+            .find_map(|warning| match warning {
+                ParseWarning::InvalidExample { error, .. } => Some(error.as_ref()),
+                ParseWarning::Deprecated { .. }
+                | ParseWarning::RangeCountsDown { .. }
+                | ParseWarning::RangePatternWithoutStart { .. } => None,
+            })
+    })
 }
 
 #[cfg(test)]
@@ -167,6 +183,20 @@ mod tests {
         assert_eq!(
             result.to_string(),
             "error AssignmentRequiresMutableVar: needs to be a mutable variable"
+        );
+    }
+
+    #[test]
+    fn error_in_an_example_fails_like_nu_check() {
+        let result = verdict(
+            &ENGINE,
+            "example.nu",
+            b"@example \"broken\" { 1 + }\ndef f [] {}",
+        );
+
+        assert!(
+            matches!(result, Verdict::Error { .. }),
+            "an error in an @example should fail the verdict, got {result}"
         );
     }
 

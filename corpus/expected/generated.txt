@@ -829,7 +829,7 @@ alias-missing-positional/targets.json#827	error CantAliasExpression: aliasing a 
 alias-missing-positional/targets.json#828	error CantAliasExpression: aliasing a binary operation is not supported
 alias-missing-positional/targets.json#829	error CantAliasExpression: aliasing a datetime is not supported
 alias-missing-positional/targets.json#830	error CantAliasExpression: aliasing a datetime is not supported
-alias-missing-positional/targets.json#831	error CantAliasExpression: aliasing a datetime is not supported
+alias-missing-positional/targets.json#831	ok
 alias-missing-positional/targets.json#832	ok
 alias-missing-positional/targets.json#833	ok
 alias-missing-positional/targets.json#834	ok
@@ -3106,8 +3106,8 @@ alias-missing-positional/targets.json#3104	error Unclosed: unclosed — opens he
 alias-missing-positional/targets.json#3105	error CantAliasKeyword: not supported in alias
 alias-missing-positional/targets.json#3106	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3107	error Unclosed: unclosed — opens here (need `]`)
-alias-missing-positional/targets.json#3108	error CantAliasKeyword: not supported in alias
-alias-missing-positional/targets.json#3109	error CantAliasKeyword: not supported in alias
+alias-missing-positional/targets.json#3108	error Expected: expected parameter or flag
+alias-missing-positional/targets.json#3109	error Expected: expected parameter or flag
 alias-missing-positional/targets.json#3110	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3111	error UnknownType: unknown type
 alias-missing-positional/targets.json#3112	error Unclosed: unclosed — opens here (need `}`)
@@ -3126,10 +3126,10 @@ alias-missing-positional/targets.json#3124	error Unclosed: unclosed — opens he
 alias-missing-positional/targets.json#3125	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3126	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3127	error Unclosed: unclosed — opens here (need `]`)
-alias-missing-positional/targets.json#3128	error Expected: expected at least one range bound set
+alias-missing-positional/targets.json#3128	error LabeledErrorWithHelp: extra default value
 alias-missing-positional/targets.json#3129	error Unclosed: unclosed — opens here (need `}`)
 alias-missing-positional/targets.json#3130	error Unclosed: unclosed — opens here (need `}`)
-alias-missing-positional/targets.json#3131	error Expected: expected at least one range bound set
+alias-missing-positional/targets.json#3131	error LabeledErrorWithHelp: extra default value
 alias-missing-positional/targets.json#3132	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3133	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3134	error Unclosed: unclosed — opens here (need `]`)
@@ -3137,10 +3137,10 @@ alias-missing-positional/targets.json#3135	error Unclosed: unclosed — opens he
 alias-missing-positional/targets.json#3136	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3137	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3138	error Unclosed: unclosed — opens here (need `]`)
-alias-missing-positional/targets.json#3139	error CantAliasKeyword: not supported in alias
+alias-missing-positional/targets.json#3139	error LabeledErrorWithHelp: extra default value
 alias-missing-positional/targets.json#3140	error Unclosed: unclosed — opens here (need `}`)
 alias-missing-positional/targets.json#3141	error Unclosed: unclosed — opens here (need `}`)
-alias-missing-positional/targets.json#3142	error CantAliasKeyword: not supported in alias
+alias-missing-positional/targets.json#3142	error LabeledErrorWithHelp: extra default value
 alias-missing-positional/targets.json#3143	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3144	error CantAliasKeyword: not supported in alias
 alias-missing-positional/targets.json#3145	error CantAliasKeyword: not supported in alias
@@ -3300,9 +3300,9 @@ alias-missing-positional/targets.json#3298	error CantAliasKeyword: not supported
 alias-missing-positional/targets.json#3299	error Unclosed: unclosed — opens here (need `}`)
 alias-missing-positional/targets.json#3300	error CantAliasKeyword: not supported in alias
 alias-missing-positional/targets.json#3301	error Unclosed: unclosed — opens here (need `]`)
-alias-missing-positional/targets.json#3302	error CantAliasKeyword: not supported in alias
+alias-missing-positional/targets.json#3302	error Expected: expected parameter or flag
 alias-missing-positional/targets.json#3303	error Unclosed: unclosed — opens here (need `}`)
-alias-missing-positional/targets.json#3304	error CantAliasKeyword: not supported in alias
+alias-missing-positional/targets.json#3304	error Expected: expected parameter or flag
 alias-missing-positional/targets.json#3305	error CantAliasKeyword: not supported in alias
 alias-missing-positional/targets.json#3306	error CantAliasKeyword: not supported in alias
 alias-missing-positional/targets.json#3307	error Expected: expected block, closure or record
@@ -3357,16 +3357,16 @@ alias-missing-positional/targets.json#3355	error Unclosed: unclosed — opens he
 alias-missing-positional/targets.json#3356	error Unclosed: unclosed — opens here (need `] or )`)
 alias-missing-positional/targets.json#3357	error Expected: expected arrow (->)
 alias-missing-positional/targets.json#3358	error MissingType: expected type
-alias-missing-positional/targets.json#3359	error LabeledError: Type specifications do not support custom completers
+alias-missing-positional/targets.json#3359	error LabeledErrorWithHelp: Type specifications do not support custom completers
 alias-missing-positional/targets.json#3360	error MissingType: expected type
-alias-missing-positional/targets.json#3361	error LabeledError: Type specifications do not support custom completers
+alias-missing-positional/targets.json#3361	error LabeledErrorWithHelp: Type specifications do not support custom completers
 alias-missing-positional/targets.json#3362	error Unclosed: unclosed — opens here (need `}`)
 alias-missing-positional/targets.json#3363	error Unclosed: unclosed — opens here (need `}`)
 alias-missing-positional/targets.json#3364	error MissingType: expected type
 alias-missing-positional/targets.json#3365	error Unclosed: unclosed — opens here (need `}`)
 alias-missing-positional/targets.json#3366	error Unclosed: unclosed — opens here (need `}`)
 alias-missing-positional/targets.json#3367	error Expected: expected arrow (->)
-alias-missing-positional/targets.json#3368	error Unclosed: unclosed — opens here (need `] or )`)
+alias-missing-positional/targets.json#3368	error MissingSpaceBeforeBlock: add a space before this block
 alias-missing-positional/targets.json#3369	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3370	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3371	error Unclosed: unclosed — opens here (need `]`)
@@ -3469,8 +3469,8 @@ alias-missing-positional/targets.json#3467	error Unclosed: unclosed — opens he
 alias-missing-positional/targets.json#3468	error UnknownType: unknown type
 alias-missing-positional/targets.json#3469	error UnknownType: unknown type
 alias-missing-positional/targets.json#3470	error Unclosed: unclosed — opens here (need `]`)
-alias-missing-positional/targets.json#3471	error Unclosed: unclosed — opens here (need `>`)
-alias-missing-positional/targets.json#3472	error Unclosed: unclosed — opens here (need `>`)
+alias-missing-positional/targets.json#3471	error CantAliasKeyword: not supported in alias
+alias-missing-positional/targets.json#3472	error CantAliasKeyword: not supported in alias
 alias-missing-positional/targets.json#3473	error Unclosed: unclosed — opens here (need `]`)
 alias-missing-positional/targets.json#3474	error ExpectedWithStringMsg: expected string
 alias-missing-positional/targets.json#3475	error ExpectedWithStringMsg: expected string
@@ -4899,7 +4899,7 @@ alias-missing-positional/targets.json#4897	error Unclosed: unclosed — opens he
 alias-missing-positional/targets.json#4898	ok
 alias-missing-positional/targets.json#4899	error Unclosed: unclosed — opens here (need `}`)
 alias-missing-positional/targets.json#4900	error TypeMismatch: expected block, found record<a: int>
-alias-missing-positional/targets.json#4901	ok
+alias-missing-positional/targets.json#4901	error TypeMismatch: expected block, found int
 alias-missing-positional/targets.json#4902	ok
 alias-missing-positional/targets.json#4903	error KeywordMissingArgument: missing oneof<block, expression> value that follows else
 alias-missing-positional/targets.json#4904	error Unclosed: unclosed — opens here (need `}`)
@@ -5408,9 +5408,9 @@ alias-missing-positional/targets.json#5406	error MissingType: expected type
 alias-missing-positional/targets.json#5407	error UnknownType: unknown type
 alias-missing-positional/targets.json#5408	error UnknownType: unknown type
 alias-missing-positional/targets.json#5409	error UnknownType: unknown type
-alias-missing-positional/targets.json#5410	error LabeledError: Type specifications do not support custom completers
-alias-missing-positional/targets.json#5411	error LabeledError: Type specifications do not support custom completers
-alias-missing-positional/targets.json#5412	error LabeledError: Type specifications do not support custom completers
+alias-missing-positional/targets.json#5410	error LabeledErrorWithHelp: Type specifications do not support custom completers
+alias-missing-positional/targets.json#5411	error LabeledErrorWithHelp: Type specifications do not support custom completers
+alias-missing-positional/targets.json#5412	error LabeledErrorWithHelp: Type specifications do not support custom completers
 alias-missing-positional/targets.json#5413	error Unclosed: unclosed — opens here (need `>`)
 alias-missing-positional/targets.json#5414	error Unclosed: unclosed — opens here (need `>`)
 alias-missing-positional/targets.json#5415	error Unbalanced: unexpected `]` (unbalanced with `<`)
@@ -6327,8 +6327,8 @@ alias-missing-positional/targets.json#6325	error Unclosed: unclosed — opens he
 alias-missing-positional/targets.json#6326	error Unclosed: unclosed — opens here (need `'##`)
 alias-missing-positional/targets.json#6327	error Unclosed: unclosed — opens here (need `'##`)
 alias-missing-positional/targets.json#6328	error CantAliasExpression: aliasing a raw string is not supported
-alias-missing-positional/targets.json#6329	error CantAliasExpression: aliasing a raw string is not supported
-alias-missing-positional/targets.json#6330	error Unclosed: unclosed — opens here (need `'`)
+alias-missing-positional/targets.json#6329	error Unclosed: unclosed — opens here (need `'`)
+alias-missing-positional/targets.json#6330	error CantAliasExpression: aliasing a raw string is not supported
 alias-missing-positional/targets.json#6331	error CantAliasExpression: aliasing a garbage expression is not supported
 alias-missing-positional/targets.json#6332	error Unclosed: unclosed — opens here (need `'#`)
 alias-missing-positional/targets.json#6333	error Unclosed: unclosed — opens here (need `'#`)
@@ -6505,7 +6505,7 @@ alias-missing-positional/targets.json#6503	error Unclosed: unclosed — opens he
 alias-missing-positional/targets.json#6504	ok
 alias-missing-positional/targets.json#6505	error Unclosed: unclosed — opens here (need `}`)
 alias-missing-positional/targets.json#6506	error TypeMismatch: expected block, found record<a: int>
-alias-missing-positional/targets.json#6507	ok
+alias-missing-positional/targets.json#6507	error TypeMismatch: expected block, found int
 alias-missing-positional/targets.json#6508	ok
 alias-missing-positional/targets.json#6509	ok
 alias-missing-positional/targets.json#6510	error KeywordMissingArgument: missing oneof<closure(), closure(any)> value that follows catch
@@ -6528,7 +6528,7 @@ alias-missing-positional/targets.json#6526	ok
 alias-missing-positional/targets.json#6527	error KeywordMissingArgument: missing oneof<closure(), closure(any)> value that follows finally
 alias-missing-positional/targets.json#6528	error Unclosed: unclosed — opens here (need `}`)
 alias-missing-positional/targets.json#6529	error TypeMismatch: expected oneof<closure>, found record<a: int>
-alias-missing-positional/targets.json#6530	ok
+alias-missing-positional/targets.json#6530	error TypeMismatch: expected oneof<closure>, found int
 alias-missing-positional/targets.json#6531	error CantAliasKeyword: not supported in alias
 alias-missing-positional/targets.json#6532	error CantAliasKeyword: not supported in alias
 alias-missing-positional/targets.json#6533	error CantAliasKeyword: not supported in alias
@@ -9950,36 +9950,36 @@ range-bounds/ranges.json#56	ok
 range-bounds/ranges.json#57	error OperatorUnsupportedType: does not support 'string'
 range-bounds/ranges.json#58	error OperatorUnsupportedType: does not support 'string'
 range-bounds/ranges.json#59	error OperatorUnsupportedType: does not support 'string'
-range-bounds/ranges.json#60	ok
+range-bounds/ranges.json#60	error OperatorUnsupportedType: does not support 'record'
 range-bounds/ranges.json#61	error Expected: expected . or ! or ?
-range-bounds/ranges.json#62	ok
-range-bounds/ranges.json#63	ok
-range-bounds/ranges.json#64	ok
-range-bounds/ranges.json#65	ok
+range-bounds/ranges.json#62	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#63	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#64	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#65	error OperatorUnsupportedType: does not support 'record'
 range-bounds/ranges.json#66	ok
-range-bounds/ranges.json#67	ok
-range-bounds/ranges.json#68	ok
-range-bounds/ranges.json#69	ok
-range-bounds/ranges.json#70	ok
+range-bounds/ranges.json#67	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#68	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#69	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#70	error OperatorUnsupportedType: does not support 'record'
 range-bounds/ranges.json#71	ok
-range-bounds/ranges.json#72	ok
-range-bounds/ranges.json#73	ok
-range-bounds/ranges.json#74	ok
-range-bounds/ranges.json#75	ok
+range-bounds/ranges.json#72	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#73	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#74	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#75	error OperatorUnsupportedType: does not support 'record'
 range-bounds/ranges.json#76	error Expected: expected . or ! or ?
-range-bounds/ranges.json#77	ok
-range-bounds/ranges.json#78	ok
-range-bounds/ranges.json#79	ok
-range-bounds/ranges.json#80	ok
+range-bounds/ranges.json#77	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#78	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#79	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#80	error OperatorUnsupportedType: does not support 'record'
 range-bounds/ranges.json#81	ok
-range-bounds/ranges.json#82	ok
-range-bounds/ranges.json#83	ok
-range-bounds/ranges.json#84	ok
-range-bounds/ranges.json#85	ok
+range-bounds/ranges.json#82	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#83	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#84	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#85	error OperatorUnsupportedType: does not support 'record'
 range-bounds/ranges.json#86	error Expected: expected . or ! or ?
-range-bounds/ranges.json#87	ok
-range-bounds/ranges.json#88	ok
-range-bounds/ranges.json#89	ok
+range-bounds/ranges.json#87	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#88	error OperatorUnsupportedType: does not support 'record'
+range-bounds/ranges.json#89	error OperatorUnsupportedType: does not support 'record'
 range-bounds/ranges.json#90	ok
 range-bounds/ranges.json#91	error Expected: expected . or ! or ?
 range-bounds/ranges.json#92	ok

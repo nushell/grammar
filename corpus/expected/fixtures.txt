@@ -32,12 +32,11 @@ accept/alias/with-args.nu	ok
 accept/alias/with-in.nu	ok
 accept/assignments/cell-path-target.nu	ok
 accept/assignments/compound.nu	ok
+accept/assignments/empty-patterns.nu	ok
 accept/assignments/env.nu	ok
 accept/assignments/in-closure-and-block.nu	ok
-accept/assignments/list-cell-path-target.nu	ok
-accept/assignments/list-target.nu	ok
-accept/assignments/record-cell-path-target.nu	ok
-accept/assignments/record-target.nu	ok
+accept/assignments/list-pattern-swap.nu	ok
+accept/assignments/record-pattern.nu	ok
 accept/assignments/rhs-caret-external.nu	ok
 accept/assignments/rhs-external-after-first-element.nu	ok
 accept/assignments/rhs-external-quoted.nu	ok
@@ -81,7 +80,7 @@ accept/attributes/structured-missing-decode-needs-context.nu	error MissingPositi
 accept/attributes/structured.nu	ok
 accept/attributes/trailing-comment-and-doc-before.nu	ok
 accept/attributes/unknown-attribute-name-needs-context.nu	error UnknownCommand: unknown command
-accept/attributes/user-defined-attribute.nu	error LabeledError: Encountered error during parse-time evaluation
+accept/attributes/user-defined-attribute.nu	error ParseTimeEval: Encountered error during parse-time evaluation
 accept/attributes/values-of-every-kind.nu	ok
 accept/attributes/with-args.nu	ok
 accept/bindings/binding-without-value-forms-needs-context.nu	error MissingPositional: missing initial_value
@@ -92,7 +91,7 @@ accept/bindings/export-const-without-value-needs-context.nu	error MissingPositio
 accept/bindings/let-after-pipe.nu	ok
 accept/bindings/let-bare-dollar-name.nu	ok
 accept/bindings/let-closure-value.nu	ok
-accept/bindings/let-completer-in-type-needs-context.nu	error LabeledError: Type specifications do not support custom completers
+accept/bindings/let-completer-in-type-needs-context.nu	error LabeledErrorWithHelp: Type specifications do not support custom completers
 accept/bindings/let-dollar-name.nu	ok
 accept/bindings/let-double-dash-without-value.nu	ok
 accept/bindings/let-equals-attached-to-type-needs-context.nu	error UnknownType: unknown type
@@ -101,33 +100,50 @@ accept/bindings/let-help.nu	ok
 accept/bindings/let-if-value.nu	ok
 accept/bindings/let-in-block-and-closure.nu	ok
 accept/bindings/let-keyword-like-names.nu	ok
+accept/bindings/let-list-pattern-with-rest.nu	ok
 accept/bindings/let-match-value.nu	ok
 accept/bindings/let-multiline-value.nu	ok
 accept/bindings/let-name-then-help.nu	ok
 accept/bindings/let-name-with-attached-type.nu	ok
 accept/bindings/let-no-name-needs-context.nu	error MissingPositional: missing var_name
+accept/bindings/let-pattern-annotated.nu	ok
+accept/bindings/let-pattern-default-is-a-word-string.nu	ok
+accept/bindings/let-pattern-defaults.nu	ok
+accept/bindings/let-pattern-nested.nu	ok
+accept/bindings/let-pattern-optional-and-rest.nu	ok
+accept/bindings/let-pattern-quoted-keys.nu	ok
+accept/bindings/let-pattern-wildcards.nu	ok
 accept/bindings/let-pipeline-value.nu	ok
+accept/bindings/let-record-pattern.nu	ok
 accept/bindings/let-simple.nu	ok
+accept/bindings/let-table-pattern.nu	ok
 accept/bindings/let-type-alias.nu	ok
 accept/bindings/let-type-with-spaces-in-generic.nu	ok
 accept/bindings/let-typed.nu	ok
 accept/bindings/let-unicode.nu	ok
 accept/bindings/let-value-with-comment.nu	ok
 accept/bindings/let-with-in.nu	ok
+accept/bindings/mut-and-const-patterns.nu	ok
 accept/bindings/mut-forms.nu	ok
 accept/bindings/mut-no-name-needs-context.nu	error MissingPositional: missing var_name
 accept/bindings/mut-without-value-needs-context.nu	error MissingPositional: missing initial_value
+accept/calls/alias-ending-with-flag-value.nu	ok
+accept/calls/alias-flag-missing-value-needs-context.nu	error MissingFlagParam: flag missing number argument
 accept/calls/args-of-every-kind.nu	ok
 accept/calls/attribute-with-pipe-needs-context.nu	error ExtraPositional: extra positional argument
 accept/calls/attribute-with-redirect-needs-context.nu	error ExtraPositional: extra positional argument
 accept/calls/bare-word-operators-as-args.nu	ok
 accept/calls/binary-with-pipe-is-command-name.nu	ok
 accept/calls/call-with-trailing-comment.nu	ok
+accept/calls/caret-else-is-external.nu	ok
 accept/calls/closure-arg-without-pipes.nu	ok
 accept/calls/command-named-like-spread.nu	ok
 accept/calls/dash-args.nu	ok
+accept/calls/else-on-new-line-in-parens.nu	ok
+accept/calls/empty-braces-for-cell-path-or-closure.nu	ok
 accept/calls/end-of-options.nu	ok
 accept/calls/flag-followed-by-value.nu	ok
+accept/calls/flag-value-null.nu	ok
 accept/calls/flag-with-equals-value.nu	ok
 accept/calls/flag-with-equals-various-values.nu	ok
 accept/calls/help-and-describe.nu	ok
@@ -261,6 +277,8 @@ accept/closures/param-trailing-equals.nu	ok
 accept/closures/params-on-second-line.nu	ok
 accept/closures/params-with-comments.nu	ok
 accept/closures/params-with-defaults.nu	ok
+accept/closures/pattern-param-optional-default-annotated.nu	ok
+accept/closures/pattern-params.nu	ok
 accept/closures/pipes-after-comment-line-are-body.nu	ok
 accept/closures/semicolons-in-body.nu	ok
 accept/closures/type-alias-parameter.nu	ok
@@ -297,7 +315,6 @@ accept/def/blank-line-before-leading-pipe-keeps-doc.nu	ok
 accept/def/block-before-body-ignored.nu	ok
 accept/def/body-forms.nu	ok
 accept/def/body-record-shaped-is-code.nu	ok
-accept/def/body-with-closure-params.nu	ok
 accept/def/both-flags.nu	ok
 accept/def/comment-after-semicolon-documents-next.nu	ok
 accept/def/completer-quoted-name.nu	ok
@@ -308,7 +325,6 @@ accept/def/def-with-dangling-pipe-is-declared.nu	ok
 accept/def/def-with-doc-comments-and-blank-line.nu	ok
 accept/def/dollar-params.nu	ok
 accept/def/env-flag.nu	ok
-accept/def/export-body-with-closure-params.nu	ok
 accept/def/extern-missing-signature-needs-context.nu	error MissingPositional: missing params
 accept/def/flag-defaults.nu	ok
 accept/def/flag-value-not-bool-needs-context.nu	error ExpectedWithStringMsg: expected bool
@@ -328,8 +344,8 @@ accept/def/help-twice-then-signature.nu	ok
 accept/def/help-with-dropped-glued-braces.nu	ok
 accept/def/help-with-io-types.nu	ok
 accept/def/io-colon-then-nothing.nu	ok
-accept/def/io-completer-needs-context.nu	error LabeledError: Type specifications do not support custom completers
-accept/def/io-list-completer-needs-context.nu	error LabeledError: Type specifications do not support custom completers
+accept/def/io-completer-needs-context.nu	error LabeledErrorWithHelp: Type specifications do not support custom completers
+accept/def/io-list-completer-needs-context.nu	error LabeledErrorWithHelp: Type specifications do not support custom completers
 accept/def/io-types-list.nu	ok
 accept/def/io-types-pass-through.nu	ok
 accept/def/io-types-single.nu	ok
@@ -361,8 +377,7 @@ accept/def/shadow-builtin-name.nu	ok
 accept/def/signature-multiline-with-trailing-commas.nu	ok
 accept/def/signature-newlines-between-parts.nu	ok
 accept/def/stray-colon-is-ignored.nu	ok
-accept/def/stray-equals-is-ignored.nu	ok
-accept/def/type-alias-completer-needs-context.nu	error LabeledError: Type specifications do not support custom completers
+accept/def/type-alias-completer-needs-context.nu	error LabeledErrorWithHelp: Type specifications do not support custom completers
 accept/def/type-alias-in-generic.nu	ok
 accept/def/type-alias-name-like-generic.nu	ok
 accept/def/type-alias-with-completer-on-parameter.nu	ok
@@ -393,6 +408,7 @@ accept/env-shorthand/run-after-shorthand.nu	ok
 accept/env-shorthand/single.nu	ok
 accept/env-shorthand/value-that-does-not-parse-is-command.nu	ok
 accept/env-shorthand/where-after-shorthand.nu	ok
+accept/extern/attached-short-flag-value.nu	ok
 accept/extern/basic.nu	ok
 accept/extern/body-ignored.nu	ok
 accept/extern/completer-flag.nu	ok
@@ -475,7 +491,7 @@ accept/if/no-condition-needs-context.nu	error MissingPositional: missing cond
 accept/if/operator-after-else-block-needs-context.nu	error ExtraPositional: extra positional argument
 accept/if/pipe-in-condition-needs-context.nu	error MissingPositional: missing cond
 accept/if/simple.nu	ok
-accept/if/then-record-cell-path.nu	ok
+accept/if/then-record-cell-path-needs-context.nu	error TypeMismatch: expected block, found int
 accept/if/then-record-raw-string-key.nu	ok
 accept/if/then-record-with-variable-key.nu	ok
 accept/if/then-value-variable.nu	ok
@@ -512,7 +528,7 @@ accept/lists/closure-items.nu	ok
 accept/lists/comma-separated.nu	ok
 accept/lists/deeply-nested.nu	ok
 accept/lists/empty.nu	ok
-accept/lists/err-pipe-separates.nu	ok
+accept/lists/err-pipe-word-is-an-item.nu	ok
 accept/lists/mixed-separators.nu	ok
 accept/lists/mixed-values.nu	ok
 accept/lists/multiline.nu	ok
@@ -522,9 +538,9 @@ accept/lists/operators-are-words.nu	ok
 accept/lists/pipes-tolerated.nu	ok
 accept/lists/quoted-url-with-equals.nu	ok
 accept/lists/redirection-before-comma.nu	ok
-accept/lists/redirection-dropped-then-item.nu	ok
-accept/lists/redirection-dropped.nu	ok
-accept/lists/separate-redirections-dropped.nu	ok
+accept/lists/redirection-word-is-an-item.nu	ok
+accept/lists/redirection-word-then-items.nu	ok
+accept/lists/redirection-words-are-items.nu	ok
 accept/lists/space-separated.nu	ok
 accept/lists/spread-bare-word-is-not-spread.nu	ok
 accept/lists/spread-empty.nu	ok
@@ -532,6 +548,7 @@ accept/lists/spread-list-and-subexpr.nu	ok
 accept/lists/spread-nested.nu	ok
 accept/lists/spread-variable.nu	ok
 accept/lists/trailing-comma.nu	ok
+accept/lists/two-redirection-words-are-items.nu	ok
 accept/lists/unit-like-bare-word.nu	ok
 accept/literals/bare-words-look-like-numbers.nu	ok
 accept/literals/binary-bits.nu	ok
@@ -543,16 +560,18 @@ accept/literals/binary-hex.nu	ok
 accept/literals/binary-octal.nu	ok
 accept/literals/binary-without-closing-bracket-is-word.nu	ok
 accept/literals/bool-true-false.nu	ok
+accept/literals/datetime-compact-offset.nu	ok
 accept/literals/datetime-date.nu	ok
 accept/literals/datetime-fraction-utc.nu	ok
 accept/literals/datetime-in-record.nu	ok
 accept/literals/datetime-leap-day.nu	ok
 accept/literals/datetime-leap-second.nu	ok
-accept/literals/datetime-long-fraction.nu	ok
 accept/literals/datetime-lowercase-t-and-z.nu	ok
-accept/literals/datetime-offset-unicode-minus.nu	ok
+accept/literals/datetime-offset-24.nu	ok
 accept/literals/datetime-offset.nu	ok
+accept/literals/datetime-time-zone.nu	ok
 accept/literals/datetime-time.nu	ok
+accept/literals/datetime-without-seconds.nu	ok
 accept/literals/duration-underscores.nu	ok
 accept/literals/duration-units.nu	ok
 accept/literals/duration-uppercase-unit-is-word.nu	ok
@@ -584,7 +603,10 @@ accept/literals/int-signed-radix-limits.nu	ok
 accept/literals/int-signed-radix.nu	ok
 accept/literals/int-underscores.nu	ok
 accept/literals/int-zero.nu	ok
-accept/literals/not-a-datetime-offset-24.nu	ok
+accept/literals/not-a-datetime-bracketed-word.nu	ok
+accept/literals/not-a-datetime-fraction-ten-digits.nu	ok
+accept/literals/not-a-datetime-hour-only.nu	ok
+accept/literals/not-a-datetime-offset-unicode-minus.nu	ok
 accept/literals/not-a-datetime-second-61.nu	ok
 accept/literals/null.nu	ok
 accept/literals/semver-string-not-number.nu	ok
@@ -606,10 +628,13 @@ accept/loops/for-extra-tokens-needs-context.nu	error ExtraPositional: extra posi
 accept/loops/for-help-after-var.nu	ok
 accept/loops/for-help-then-extra-needs-context.nu	error ExtraPositional: extra positional argument
 accept/loops/for-iterable-forms.nu	ok
+accept/loops/for-list-pattern.nu	ok
 accept/loops/for-list.nu	ok
 accept/loops/for-missing-var-needs-context.nu	error MissingPositional: missing var_name
 accept/loops/for-multiline.nu	ok
+accept/loops/for-pattern-annotated.nu	ok
 accept/loops/for-range.nu	ok
+accept/loops/for-record-pattern.nu	ok
 accept/loops/for-typed-record-with-spaces.nu	ok
 accept/loops/for-typed-then-help-needs-context.nu	error UnknownType: unknown type
 accept/loops/for-typed.nu	ok
@@ -662,6 +687,7 @@ accept/match/help-then-extra-needs-context.nu	error ExtraPositional: extra posit
 accept/match/in-pipeline.nu	ok
 accept/match/list-pattern-assignment-mode.nu	ok
 accept/match/list-pattern-dotdot-word-is-string.nu	ok
+accept/match/list-pattern-equals-is-a-string.nu	ok
 accept/match/list-pattern-ignore-rest-then-items.nu	ok
 accept/match/list-pattern-items-after-rest.nu	ok
 accept/match/list-pattern-nested-rests.nu	ok
@@ -674,10 +700,15 @@ accept/match/literal-arms.nu	ok
 accept/match/missing-block-needs-context.nu	error MissingPositional: missing match_block
 accept/match/negative-number-value-needs-context.nu	error UnknownFlag: unknown flag
 accept/match/nested-match.nu	ok
+accept/match/optional-patterns.nu	ok
 accept/match/or-patterns.nu	ok
+accept/match/pattern-defaults.nu	ok
 accept/match/pattern-that-lexes-as-operator.nu	ok
+accept/match/record-pattern-optional-field.nu	ok
 accept/match/record-pattern-pipe-value.nu	ok
-accept/match/record-pattern-quoted-field-verbatim.nu	ok
+accept/match/record-pattern-quoted-field.nu	ok
+accept/match/record-pattern-quoted-key.nu	ok
+accept/match/record-pattern-rest.nu	ok
 accept/match/record-pattern-semicolon-field.nu	ok
 accept/match/record-patterns.nu	ok
 accept/match/separators.nu	ok
@@ -784,6 +815,7 @@ accept/operators/not-after-boolean-operator.nu	ok
 accept/operators/not-before-membership.nu	ok
 accept/operators/not-binds-looser-than-comparison.nu	ok
 accept/operators/not-binds-tighter-than-and.nu	ok
+accept/operators/not-if-and-match.nu	ok
 accept/operators/not-in-if-condition.nu	ok
 accept/operators/not-not-before-comparison.nu	ok
 accept/operators/not-on-rhs.nu	ok
@@ -880,9 +912,9 @@ accept/ranges/invalid-variable-bound-head-is-external.nu	ok
 accept/ranges/left-unbounded.nu	ok
 accept/ranges/negative-bounds.nu	ok
 accept/ranges/not-ranges.nu	ok
-accept/ranges/paren-bound-with-cell-path.nu	ok
+accept/ranges/paren-bound-with-cell-path-needs-context.nu	error OperatorUnsupportedType: does not support 'record'
 accept/ranges/paren-bound-with-text-needs-context.nu	error OperatorUnsupportedType: does not support 'string'
-accept/ranges/paren-bounds-with-cell-paths.nu	ok
+accept/ranges/paren-bounds-with-cell-paths-needs-context.nu	error OperatorUnsupportedType: does not support 'record'
 accept/ranges/raw-string-bound-needs-context.nu	error OperatorUnsupportedType: does not support 'string'
 accept/ranges/record-bound-head-needs-context.nu	error OperatorUnsupportedType: does not support 'record<a: int>'
 accept/ranges/record-bound-needs-context.nu	error OperatorUnsupportedType: does not support 'record<a: int>'
@@ -939,9 +971,11 @@ accept/redirections/stdout.nu	ok
 accept/redirections/target-expressions.nu	ok
 accept/redirections/then-pipe.nu	ok
 accept/signatures/all-types.nu	ok
+accept/signatures/at-sign-in-record-field-name.nu	ok
 accept/signatures/cell-path-default-without-dollar.nu	ok
 accept/signatures/closure-param-list-forms.nu	ok
 accept/signatures/colon-then-comment-only.nu	ok
+accept/signatures/commented-out-flag-line.nu	ok
 accept/signatures/completer-command-being-defined.nu	ok
 accept/signatures/completer-empty-list.nu	ok
 accept/signatures/completer-int-needs-context.nu	error UnknownCommand: unknown command
@@ -976,11 +1010,8 @@ accept/signatures/record-type-double-comma.nu	ok
 accept/signatures/record-type-key-with-equals.nu	ok
 accept/signatures/record-type-leading-comma.nu	ok
 accept/signatures/record-type-untyped-field-no-comma.nu	ok
-accept/signatures/redirection-then-stray-default.nu	ok
 accept/signatures/redirection-token-ignored.nu	ok
 accept/signatures/repeated-underscore-parameters.nu	ok
-accept/signatures/second-default-of-another-type-needs-context.nu	error Expected: expected at least one range bound set
-accept/signatures/second-default-without-type.nu	ok
 accept/signatures/separators.nu	ok
 accept/signatures/short-flag-i.nu	ok
 accept/signatures/stray-colon-before-rest.nu	ok
@@ -1008,7 +1039,8 @@ accept/strings/multiline-single.nu	ok
 accept/strings/quote-escape-not-env-shorthand.nu	ok
 accept/strings/quotes-with-equals.nu	ok
 accept/strings/raw-string-256-hashes.nu	ok
-accept/strings/raw-string-closed-by-its-opening-quote.nu	ok
+accept/strings/raw-string-body-starts-with-hash.nu	ok
+accept/strings/raw-string-body-starts-with-hashes.nu	ok
 accept/strings/raw-string-hashes.nu	ok
 accept/strings/raw-string-multiline.nu	ok
 accept/strings/raw-string-with-equals.nu	ok
@@ -1043,11 +1075,12 @@ accept/tables/no-rows-is-list.nu	ok
 accept/tables/null-column-name.nu	ok
 accept/tables/number-column-names.nu	ok
 accept/tables/quoted-columns.nu	ok
+accept/tables/redirection-words-are-items.nu	ok
 accept/tables/single-row.nu	ok
 accept/tables/variable-column.nu	ok
 accept/try/alone-needs-context.nu	error MissingPositional: missing try_block
 accept/try/basic.nu	ok
-accept/try/body-record-cell-path.nu	ok
+accept/try/body-record-cell-path-needs-context.nu	error TypeMismatch: expected block, found int
 accept/try/body-value-variable.nu	ok
 accept/try/catch-finally.nu	ok
 accept/try/catch-record-with-variable-key.nu	ok
@@ -1058,7 +1091,7 @@ accept/try/double-dash-after-catch.nu	ok
 accept/try/double-dash-then-help-before-catch.nu	ok
 accept/try/duplicate-handlers.nu	ok
 accept/try/finally-catch-order.nu	ok
-accept/try/finally-record-cell-path.nu	ok
+accept/try/finally-record-cell-path-needs-context.nu	error TypeMismatch: expected oneof<closure>, found int
 accept/try/finally.nu	ok
 accept/try/help-after-block.nu	ok
 accept/try/in-pipeline.nu	ok
@@ -1118,7 +1151,14 @@ reject/alias/target-try-catch-without-argument.nu	error KeywordMissingArgument: 
 reject/alias/target-where.nu	error CantAliasKeyword: not supported in alias
 reject/alias/variable-as-name.nu	error AliasNotValid: alias name must not be a number, a filesize, a duration, a datetime, a binary literal or a range, contain #, ^, or %, or use whitespace other than single spaces between words
 reject/assignments/env-rhs-bare-external.nu	error LabeledErrorWithHelp: add a caret (^) before the command name if you intended to run and capture its output
+reject/assignments/list-pattern-with-cell-path.nu	error Unclosed: unclosed — opens here (need `]`)
+reject/assignments/list-pattern-with-literal.nu	error LabeledErrorWithHelp: a literal value
 reject/assignments/missing-rhs.nu	error Expected: expected right hand side of assignment
+reject/assignments/pattern-binds-twice.nu	error LabeledErrorWithHelp: bound again here
+reject/assignments/pattern-cell-path-member.nu	error Expected: expected valid variable name
+reject/assignments/pattern-compound-operator.nu	error LabeledErrorWithHelp: not `=`
+reject/assignments/record-pattern-with-cell-path.nu	error Unclosed: unclosed — opens here (need `}`)
+reject/assignments/record-pattern-with-literal.nu	error LabeledErrorWithHelp: a literal value
 reject/assignments/rhs-bare-external-with-args.nu	error LabeledErrorWithHelp: add a caret (^) before the command name if you intended to run and capture its output
 reject/assignments/rhs-bare-external.nu	error LabeledErrorWithHelp: add a caret (^) before the command name if you intended to run and capture its output
 reject/assignments/rhs-external-in-pipeline.nu	error LabeledErrorWithHelp: add a caret (^) before the command name if you intended to run and capture its output
@@ -1133,6 +1173,7 @@ reject/attributes/before-export-use.nu	error AttributeRequiresDefinition: must b
 reject/attributes/blank-line-before-def.nu	error AttributeRequiresDefinition: must be followed by a definition
 reject/attributes/comment-line-before-def.nu	error AttributeRequiresDefinition: must be followed by a definition
 reject/attributes/comment-line-then-blank-line-then-pipe.nu	error AttributeRequiresDefinition: must be followed by a definition
+reject/attributes/example-with-error.nu	error IncompleteMathExpression: incomplete math expression
 reject/attributes/semicolon-then-blank-line-then-pipe.nu	error AttributeRequiresDefinition: must be followed by a definition
 reject/attributes/two-blank-lines-then-pipe.nu	error AttributeRequiresDefinition: must be followed by a definition
 reject/bindings/const-help-then-word.nu	error ExpectedKeyword: expected =
@@ -1160,11 +1201,28 @@ reject/bindings/let-type-stray-bracket.nu	error Unbalanced: unexpected `]` (unba
 reject/bindings/let-unclosed-generic.nu	error Unclosed: unclosed — opens here (need `>`)
 reject/bindings/let-unknown-type.nu	error UnknownType: unknown type
 reject/bindings/let-word-where-equals-goes.nu	error ExpectedKeyword: expected =
+reject/bindings/list-pattern-two-rests.nu	error LabeledErrorWithHelp: extra rest pattern
 reject/bindings/mut-missing-colon.nu	error ExtraTokens: extra tokens
 reject/bindings/mut-semi-open-brace-pipe.nu	error Unbalanced: unexpected `}` (unbalanced with `{`)
+reject/bindings/pattern-binds-twice.nu	error LabeledErrorWithHelp: bound again here
+reject/bindings/pattern-missing-default.nu	error Expected: expected default value
+reject/bindings/pattern-missing-type.nu	error MissingType: expected type
+reject/bindings/pattern-optional-and-rest.nu	error LabeledErrorWithHelp: optional item
+reject/bindings/pattern-optional-with-default.nu	error LabeledErrorWithHelp: already optional
+reject/bindings/pattern-required-after-default.nu	error LabeledErrorWithHelp: required item after an optional one
+reject/bindings/pattern-required-after-optional.nu	error LabeledErrorWithHelp: required item after an optional one
+reject/bindings/pattern-reserved-name.nu	error NameIsBuiltinVar: already a builtin variable
+reject/bindings/pattern-semicolon.nu	error LabeledErrorWithHelp: not a valid list separator
+reject/bindings/pattern-with-bare-word.nu	error LabeledErrorWithHelp: the string "x"
+reject/bindings/pattern-with-literal.nu	error LabeledErrorWithHelp: a literal value
+reject/bindings/pattern-with-range.nu	error LabeledErrorWithHelp: a range
+reject/bindings/record-pattern-ignore-rest.nu	error LabeledErrorWithHelp: not needed
+reject/bindings/record-pattern-two-rests.nu	error LabeledErrorWithHelp: extra rest pattern
 reject/calls/attributes-at-eof.nu	error MissingPositional: missing example
 reject/calls/attributes-before-command.nu	error MissingPositional: missing example
 reject/calls/attributes-before-let.nu	error UnknownCommand: unknown command
+reject/calls/else-after-semicolon.nu	error ElseOnNewLine: `else` cannot start a new statement
+reject/calls/else-on-new-line.nu	error ElseOnNewLine: `else` cannot start a new statement
 reject/calls/flag-equals-no-value.nu	error UnknownFlag: unknown flag
 reject/calls/flag-value-refused-by-type.nu	error Expected: expected int
 reject/calls/hide-member-not-a-name.nu	error WrongImportPattern: Wrong type of import pattern, only String and List<String> are allowed.
@@ -1192,6 +1250,7 @@ reject/closures/empty-params-in-block-position.nu	error Mismatch: expected block
 reject/closures/for-body-closure.nu	error Mismatch: expected block, found closure
 reject/closures/newline-then-double-pipe.nu	error ShellOrOr: instead of '||', use 'try' or 'or'
 reject/closures/params-then-semicolon.nu	error ExtraTokens: extra tokens
+reject/closures/pattern-param-binds-twice.nu	error LabeledErrorWithHelp: bound again here
 reject/closures/reserved-param-dollar.nu	error NameIsBuiltinVar: already a builtin variable
 reject/closures/reserved-param-in.nu	error NameIsBuiltinVar: already a builtin variable
 reject/closures/unclosed-params.nu	error Unclosed: unclosed — opens here (need `|`)
@@ -1207,12 +1266,14 @@ reject/def/alias-to-variable.nu	error CantAliasExpression: aliasing a cell path 
 reject/def/bad-short-flag.nu	error Expected: expected short flag
 reject/def/block-type.nu	error LabeledErrorWithHelp: blocks are not supported as values
 reject/def/body-is-list.nu	error Unbalanced: unexpected `}` (unbalanced with `{`)
+reject/def/body-with-closure-params.nu	error IncorrectValue: unexpected closure parameters
 reject/def/def-no-space-bracket.nu	error LabeledErrorWithHelp: expected space
 reject/def/default-missing.nu	error Expected: expected default value
 reject/def/double-comma.nu	error Expected: expected parameter or flag
 reject/def/duplicate-def-and-extern.nu	error DuplicateCommandDef: defined more than once
 reject/def/duplicate-in-block.nu	error DuplicateCommandDef: defined more than once
 reject/def/duplicate-on-lines.nu	error DuplicateCommandDef: defined more than once
+reject/def/export-body-with-closure-params.nu	error IncorrectValue: unexpected closure parameters
 reject/def/extern-keyword-name.nu	error NameIsKeyword: 'while' is a parser keyword
 reject/def/extern-name-with-tab.nu	error CommandDefNotValid: command name can't be a number, a filesize, a duration, a datetime, a binary literal or a range, contain #, ^, or %, or have whitespace other than single spaces between words
 reject/def/extern-no-space-bracket.nu	error LabeledErrorWithHelp: expected space
@@ -1259,8 +1320,10 @@ reject/def/name-with-caret.nu	error CommandDefNotValid: command name can't be a 
 reject/def/name-with-double-space.nu	error CommandDefNotValid: command name can't be a number, a filesize, a duration, a datetime, a binary literal or a range, contain #, ^, or %, or have whitespace other than single spaces between words
 reject/def/name-with-hash.nu	error CommandDefNotValid: command name can't be a number, a filesize, a duration, a datetime, a binary literal or a range, contain #, ^, or %, or have whitespace other than single spaces between words
 reject/def/name-with-percent.nu	error CommandDefNotValid: command name can't be a number, a filesize, a duration, a datetime, a binary literal or a range, contain #, ^, or %, or have whitespace other than single spaces between words
-reject/def/no-space-before-body.nu	error Unclosed: unclosed — opens here (need `] or )`)
+reject/def/no-space-before-body-paren-signature.nu	error MissingSpaceBeforeBlock: add a space before this block
+reject/def/no-space-before-body.nu	error MissingSpaceBeforeBlock: add a space before this block
 reject/def/optional-param-with-dot.nu	error Expected: expected valid variable name for this optional parameter
+reject/def/param-is-a-pattern.nu	error LabeledErrorWithHelp: destructuring pattern
 reject/def/param-trailing-equals.nu	error Expected: expected default value
 reject/def/param-with-dot.nu	error Expected: expected valid variable name for this parameter
 reject/def/quoted-name-with-paren.nu	error LabeledErrorWithHelp: expected space
@@ -1274,6 +1337,7 @@ reject/def/short-flag-multi-char.nu	error Expected: expected short flag
 reject/def/signature-error-call-fails.nu	error ExpectedWithStringMsg: expected bool
 reject/def/signature-is-word.nu	error Expected: expected [ or (
 reject/def/spread-as-name.nu	error Expected: expected [ or (
+reject/def/stray-equals.nu	error Expected: expected parameter or flag
 reject/def/type-alias-builtin-name.nu	error TypeAliasShadowsBuiltin: built-in type
 reject/def/type-alias-equals-attached.nu	error IncorrectValue: unexpected type alias
 reject/def/type-alias-invalid-name.nu	error TypeAliasNameNotValid: a type alias name starts with a letter or `_` and continues with letters, digits, `_` and `-`
@@ -1299,6 +1363,7 @@ reject/env-shorthand/shorthand-alone.nu	error UnknownCommand: unknown command
 reject/env-shorthand/use-after-shorthand.nu	error BuiltinCommandInPipeline: not allowed in pipeline
 reject/extern/duplicate-extern.nu	error DuplicateCommandDef: defined more than once
 reject/extern/lone-dash-then-signature-error.nu	error Expected: expected [ or (
+reject/extern/no-space-before-body.nu	error MissingSpaceBeforeBlock: add a space before this block
 reject/extern/strict-flag-after-signature.nu	error Expected: expected colon (:) before type signature
 reject/externals/brace-comment-with-cell-path.nu	error Unclosed: unclosed — opens here (need `}`)
 reject/externals/list-then-cell-path.nu	error Unclosed: unclosed — opens here (need `]`)
@@ -1377,6 +1442,8 @@ reject/literals/binary-invalid-hex-digit.nu	error InvalidBinaryString: invalid b
 reject/literals/binary-invalid-octal-digit.nu	error InvalidBinaryString: invalid binary string
 reject/literals/binary-octal-overflow.nu	error InvalidBinaryString: invalid binary string
 reject/literals/binary-with-pipe-as-argument.nu	error InvalidLiteral: invalid digits for radix 2 in int
+reject/literals/datetime-unknown-time-zone.nu	error InvalidLiteral: unknown time zone `Mars/Base` in datetime
+reject/literals/datetime-zone-offset-mismatch.nu	error InvalidLiteral: offset doesn't match the time zone in datetime
 reject/literals/duration-below-smallest.nu	error LiteralTooLarge: duration too large
 reject/literals/duration-days-too-large.nu	error LiteralTooLarge: duration too large
 reject/literals/duration-faulty-number.nu	error LabeledError: not a number
@@ -1397,6 +1464,7 @@ reject/literals/invalid-date-at-pipeline-head.nu	error InvalidLiteral: not a val
 reject/literals/invalid-date-feb-29-common-year.nu	error InvalidLiteral: not a valid date in datetime
 reject/literals/invalid-date-feb-30.nu	error InvalidLiteral: not a valid date in datetime
 reject/literals/invalid-date-in-list.nu	error InvalidLiteral: not a valid date in datetime
+reject/literals/invalid-date-with-time-zone.nu	error InvalidLiteral: not a valid date in datetime
 reject/literals/invalid-date-with-time.nu	error InvalidLiteral: not a valid date in datetime
 reject/literals/radix-prefix-after-underscore.nu	error InvalidLiteral: invalid digits for radix 16 in int
 reject/literals/radix-prefix-bracket-then-word.nu	error InvalidLiteral: invalid digits for radix 16 in int
@@ -1430,6 +1498,7 @@ reject/match/empty-guard.nu	error LabeledErrorWithHelp: expected an expression
 reject/match/help-then-non-block.nu	error ExpectedWithStringMsg: expected match-block
 reject/match/interpolation-pattern.nu	error Expected: expected valid variable name
 reject/match/list-pattern-invalid-item-after-rest.nu	error InvalidLiteral: invalid digits for radix 16 in int
+reject/match/list-pattern-required-after-optional.nu	error LabeledErrorWithHelp: required item after an optional one
 reject/match/list-pattern-second-rest-binding.nu	error LabeledErrorWithHelp: extra rest pattern
 reject/match/list-pattern-second-rest.nu	error LabeledErrorWithHelp: extra rest pattern
 reject/match/list-pattern-variable-in.nu	error NameIsBuiltinVar: already a builtin variable
@@ -1438,7 +1507,11 @@ reject/match/missing-value.nu	error Expected: expected expression
 reject/match/nested-match-without-parens.nu	error Expected: expected expression
 reject/match/no-arrow.nu	error Mismatch: expected =>, found end of input
 reject/match/pattern-after-pipe-missing.nu	error Mismatch: expected =>, found end of input
+reject/match/range-pattern-counting-down.nu	error ParseTimeEval: Encountered error during parse-time evaluation
+reject/match/range-pattern-with-step.nu	error LabeledErrorWithHelp: this range has a step
+reject/match/record-pattern-ignore-rest.nu	error LabeledErrorWithHelp: not needed
 reject/match/record-pattern-missing-colon.nu	error Expected: expected record
+reject/match/record-pattern-missing-default.nu	error Expected: expected default value
 reject/match/record-pattern-semicolon.nu	error Expected: expected record
 reject/match/record-pattern-variable-env.nu	error NameIsBuiltinVar: already a builtin variable
 reject/match/variable-pattern-in.nu	error NameIsBuiltinVar: already a builtin variable
@@ -1457,6 +1530,7 @@ reject/modules/use-member-interpolation.nu	error WrongImportPattern: Wrong type 
 reject/modules/use-member-null.nu	error WrongImportPattern: Wrong type of import pattern, only String and List<String> are allowed.
 reject/modules/use-member-range.nu	error WrongImportPattern: Wrong type of import pattern, only String and List<String> are allowed.
 reject/modules/use-raw-string-member.nu	error WrongImportPattern: Wrong type of import pattern, only String and List<String> are allowed.
+reject/modules/use-spread-member.nu	error WrongImportPattern: cannot spread in an import pattern
 reject/operators/ampersand.nu	error UnknownOperator: Operator '&' not supported
 reject/operators/bang.nu	error Expected: expected operator
 reject/operators/bits-and.nu	error UnknownOperator: Operator 'bits-and' not supported
@@ -1547,7 +1621,7 @@ reject/redirections/source-redirected.nu	error RedirectingBuiltinCommand: not al
 reject/redirections/target-is-pipe.nu	error Expected: expected redirection target
 reject/signatures/bool-typed-switch.nu	error LabeledError: Remove the `: bool` type annotation.
 reject/signatures/colon-last-token.nu	error Expected: expected type
-reject/signatures/completer-inside-record-type.nu	error Unclosed: unclosed — opens here (need `>`)
+reject/signatures/completer-inside-generic-type.nu	error LabeledErrorWithHelp: Type specifications do not support custom completers
 reject/signatures/completer-record.nu	error OperatorUnsupportedType: does not support 'record<a: int>'
 reject/signatures/completer-subexpression.nu	error OperatorUnsupportedType: does not support 'int'
 reject/signatures/default-filesize-for-int.nu	error Expected: expected int
@@ -1577,11 +1651,14 @@ reject/signatures/parameter-after-rest.nu	error PositionalAfterRest: parameter a
 reject/signatures/record-field-named-true.nu	error ExpectedWithStringMsg: expected string
 reject/signatures/record-type-key-is-operator.nu	error LabeledError: must be a string
 reject/signatures/record-type-semicolon.nu	error LabeledError: must be a string
+reject/signatures/redirection-then-stray-default.nu	error Expected: expected parameter or flag
 reject/signatures/required-after-optional.nu	error RequiredAfterOptional: required parameter y after optional parameter
 reject/signatures/reserved-flag-env.nu	error NameIsBuiltinVar: already a builtin variable
 reject/signatures/reserved-flag-in.nu	error NameIsBuiltinVar: already a builtin variable
 reject/signatures/reserved-param-in.nu	error NameIsBuiltinVar: already a builtin variable
 reject/signatures/rest-with-default.nu	error AssignmentMismatch: can't have default value
+reject/signatures/second-default-of-another-type.nu	error LabeledErrorWithHelp: extra default value
+reject/signatures/second-default-without-type.nu	error LabeledErrorWithHelp: extra default value
 reject/signatures/short-flag-dot.nu	error Expected: expected valid variable name for this short flag
 reject/signatures/two-rest-params.nu	error MultipleRestParams: multiple rest params
 reject/strings/hex-escape-before-multibyte-character.nu	error InvalidLiteral: invalid hex escape '\xHH', expected exactly 2 hex digits in string
@@ -1589,7 +1666,7 @@ reject/strings/hex-escape-non-ascii.nu	error InvalidLiteral: invalid UTF-8 from 
 reject/strings/hex-escape-non-hex.nu	error InvalidLiteral: invalid hex escape '\xHH', expected exactly 2 hex digits in string
 reject/strings/hex-escape-short.nu	error InvalidLiteral: incomplete hex escape '\xHH', expected 2 hex digits in string
 reject/strings/raw-string-multibyte-after-closing-hash.nu	error Unbalanced: unexpected `postfix #` (unbalanced with `prefix #`)
-reject/strings/raw-string-opening-quote-closes-it.nu	error Unclosed: unclosed — opens here (need `'`)
+reject/strings/raw-string-quote-after-body-hash-unclosed.nu	error Unclosed: unclosed — opens here (need `'`)
 reject/strings/unicode-escape-before-multibyte-character.nu	error InvalidLiteral: invalid unicode escape '\u{...}', must be 1-6 hex digits, max codepoint 0x10FFFF in string
 reject/strings/unicode-escape-no-brace.nu	error InvalidLiteral: invalid unicode escape '\u{...}', must be 1-6 hex digits, max codepoint 0x10FFFF in string
 reject/strings/unicode-escape-too-large.nu	error InvalidLiteral: invalid unicode escape '\u{...}', must be 1-6 hex digits, max codepoint 0x10FFFF in string
