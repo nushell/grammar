@@ -2,7 +2,7 @@
 
 Nushell has no official grammar. The language is whatever `nu-parser` accepts. This repository
 writes that down as a BNF grammar, derived rule by rule from nu-parser's source. It also holds
-17,230 Nushell inputs and nu-parser's verdict on each one, so you can check the grammar against
+17,239 Nushell inputs and nu-parser's verdict on each one, so you can check the grammar against
 the parser and notice when the parser changes.
 
 The grammar describes nu-parser only. Other parsers, formatters and editor tools can use it and
@@ -52,14 +52,14 @@ cd harness; cargo test                          # nu-parser's verdicts match cor
 ```
 
 The first `cargo test` builds nushell's command crates and takes a few minutes. After that the
-harness parses all 17,230 inputs in about two seconds.
+harness parses all 17,239 inputs in about two seconds.
 
 ## The corpus
 
 | set | inputs | what it is |
 | --- | ---: | --- |
-| `corpus/fixtures/accept/` | 1,129 | One construct per file that the syntactic rules accept. |
-| `corpus/fixtures/reject/` | 569 | One construct per file that the syntactic rules reject. |
+| `corpus/fixtures/accept/` | 1,134 | One construct per file that the syntactic rules accept. |
+| `corpus/fixtures/reject/` | 573 | One construct per file that the syntactic rules reject. |
 | `corpus/files/` | 14 | Real files: std modules, the default config and env, `kitchen_sink.nu` and others. |
 | `corpus/snippets/` | 4,726 | All 1,887 built-in command examples and all 2,839 Nushell code blocks in the book. |
 | `corpus/generated/flag-values/` | 2,720 | 48 keyword statements with a help flag or a flag value in each slot, plus switch values and short-flag batches. |

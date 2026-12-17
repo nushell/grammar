@@ -36,6 +36,7 @@ accept/assignments/empty-patterns.nu	ok
 accept/assignments/env.nu	ok
 accept/assignments/in-closure-and-block.nu	ok
 accept/assignments/list-pattern-swap.nu	ok
+accept/assignments/optional-pattern.nu	ok
 accept/assignments/record-pattern.nu	ok
 accept/assignments/rhs-caret-external.nu	ok
 accept/assignments/rhs-external-after-first-element.nu	ok
@@ -111,6 +112,7 @@ accept/bindings/let-pattern-default-is-a-word-string.nu	ok
 accept/bindings/let-pattern-defaults.nu	ok
 accept/bindings/let-pattern-nested.nu	ok
 accept/bindings/let-pattern-optional-and-rest.nu	ok
+accept/bindings/let-pattern-optional-whole.nu	ok
 accept/bindings/let-pattern-quoted-keys.nu	ok
 accept/bindings/let-pattern-wildcards.nu	ok
 accept/bindings/let-pipeline-value.nu	ok
@@ -568,6 +570,7 @@ accept/literals/datetime-leap-day.nu	ok
 accept/literals/datetime-leap-second.nu	ok
 accept/literals/datetime-lowercase-t-and-z.nu	ok
 accept/literals/datetime-offset-24.nu	ok
+accept/literals/datetime-offset-seconds.nu	ok
 accept/literals/datetime-offset.nu	ok
 accept/literals/datetime-time-zone.nu	ok
 accept/literals/datetime-time.nu	ok
@@ -606,6 +609,7 @@ accept/literals/int-zero.nu	ok
 accept/literals/not-a-datetime-bracketed-word.nu	ok
 accept/literals/not-a-datetime-fraction-ten-digits.nu	ok
 accept/literals/not-a-datetime-hour-only.nu	ok
+accept/literals/not-a-datetime-offset-mixed-colons.nu	ok
 accept/literals/not-a-datetime-offset-unicode-minus.nu	ok
 accept/literals/not-a-datetime-second-61.nu	ok
 accept/literals/null.nu	ok
@@ -633,6 +637,7 @@ accept/loops/for-list.nu	ok
 accept/loops/for-missing-var-needs-context.nu	error MissingPositional: missing var_name
 accept/loops/for-multiline.nu	ok
 accept/loops/for-pattern-annotated.nu	ok
+accept/loops/for-pattern-optional.nu	ok
 accept/loops/for-range.nu	ok
 accept/loops/for-record-pattern.nu	ok
 accept/loops/for-typed-record-with-spaces.nu	ok
@@ -1221,7 +1226,11 @@ reject/bindings/record-pattern-two-rests.nu	error LabeledErrorWithHelp: extra re
 reject/calls/attributes-at-eof.nu	error MissingPositional: missing example
 reject/calls/attributes-before-command.nu	error MissingPositional: missing example
 reject/calls/attributes-before-let.nu	error UnknownCommand: unknown command
+reject/calls/else-after-pipe.nu	error ElseOnNewLine: `else` cannot start a new statement
 reject/calls/else-after-semicolon.nu	error ElseOnNewLine: `else` cannot start a new statement
+reject/calls/else-as-alias-target.nu	error ElseOnNewLine: `else` cannot start a new statement
+reject/calls/else-as-let-value.nu	error ElseOnNewLine: `else` cannot start a new statement
+reject/calls/else-in-subexpression.nu	error ElseOnNewLine: `else` cannot start a new statement
 reject/calls/else-on-new-line.nu	error ElseOnNewLine: `else` cannot start a new statement
 reject/calls/flag-equals-no-value.nu	error UnknownFlag: unknown flag
 reject/calls/flag-value-refused-by-type.nu	error Expected: expected int
